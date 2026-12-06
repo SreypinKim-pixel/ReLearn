@@ -2,11 +2,11 @@
   "name": "relearn",
   "version": "1.0.0",
   "description": "ReLearn - quiz and learning platform",
-  "main": "backend/server.js",
+  "main": "server.js",
   "type": "module",
   "scripts": {
-    "start": "node backend/server.js",
-    "dev": "node --watch backend/server.js"
+    "start": "node server.js",
+    "dev": "node --watch server.js"
   },
   "dependencies": {
     "bcrypt": "^6.0.0",

@@ -1,5 +1,4 @@
 
-
 import "dotenv/config";
 import express from "express";
 import path from "node:path";
@@ -321,7 +320,11 @@ app.post("/api/upload-pdf", upload.single("pdf"), async (req, res) => {
 // Serve Frontend
 // ==========================================
 
-app.use(express.static(path.join(__dirname, "..", "frontend")));
+// Local development: serve files from public/.
+// Vercel serves the public/ directory automatically.
+if (!process.env.VERCEL) {
+  app.use(express.static(path.join(__dirname, "public")));
+}
 
 // ==========================================
 // Error Handler
@@ -359,6 +362,12 @@ app.use((req, res) => {
 // Start Server
 // ==========================================
 
-app.listen(PORT, () => {
-  console.log(`ReLearn backend running at http://localhost:${PORT}`);
-});
+// Start a local server during development.
+// Vercel imports the exported Express app directly.
+if (!process.env.VERCEL) {
+  app.listen(PORT, () => {
+    console.log(`ReLearn backend running at http://localhost:${PORT}`);
+  });
+}
+
+export default app;
