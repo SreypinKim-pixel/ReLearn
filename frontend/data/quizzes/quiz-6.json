@@ -1,0 +1,86 @@
+{
+  "id": "quiz-6",
+  "title": "Quiz 6: Study Skills & Critical Thinking",
+  "subject": "Learning Science",
+  "difficulty": "Intermediate",
+  "questions": [
+    {
+      "id": "q1",
+      "topic": "Active Recall",
+      "question": "Which study technique has the strongest evidence for improving long-term retention?",
+      "options": [
+        "Re-reading highlighted notes multiple times in a row",
+        "Testing yourself from memory without looking at the answers first",
+        "Copying textbook sentences word for word",
+        "Studying only the night before an exam"
+      ],
+      "correctIndex": 1,
+      "explanation": "Active recall—retrieving information from memory through self-testing—strengthens memory pathways far more than passive re-reading."
+    },
+    {
+      "id": "q2",
+      "topic": "Spaced Repetition",
+      "question": "Why does spaced repetition work better than cramming?",
+      "options": [
+        "It eliminates the need to understand concepts",
+        "Reviewing material right as it begins to fade strengthens memory consolidation",
+        "It reduces total study time to zero",
+        "It only works for vocabulary lists"
+      ],
+      "correctIndex": 1,
+      "explanation": "Spacing study sessions over days forces the brain to reconstruct memories, dramatically slowing forgetting."
+    },
+    {
+      "id": "q3",
+      "topic": "Error Analysis",
+      "question": "What is the best step to take immediately after getting a quiz question wrong?",
+      "options": [
+        "Skip it and never look at it again",
+        "Read why your chosen answer was wrong and re-try it later",
+        "Memorize only the letter choice (e.g., B)",
+        "Delete your quiz history"
+      ],
+      "correctIndex": 1,
+      "explanation": "Understanding why a misconception occurred and re-testing the concept turns mistakes into durable learning."
+    },
+    {
+      "id": "q4",
+      "topic": "Information Literacy",
+      "question": "When reviewing AI-generated study explanations or summaries, what should a student do?",
+      "options": [
+        "Assume every detail is 100% accurate",
+        "Verify key facts against textbooks, lecture notes, or trusted sources",
+        "Never read explanations at all",
+        "Submit generated text without checking"
+      ],
+      "correctIndex": 1,
+      "explanation": "Automated tools can make mistakes or omit nuance, so cross-checking with authoritative course materials is essential."
+    },
+    {
+      "id": "q5",
+      "topic": "Metacognition",
+      "question": "What does metacognition mean in learning?",
+      "options": [
+        "Memorizing formulas faster",
+        "Monitoring and evaluating your own understanding and study strategies",
+        "Taking notes in multiple colors",
+        "Studying exclusively in groups"
+      ],
+      "correctIndex": 1,
+      "explanation": "Metacognition is 'thinking about your thinking'—noticing what you truly understand versus what needs more practice."
+    },
+    {
+      "id": "q6",
+      "topic": "Focus",
+      "question": "Why is interleaving (mixing related problem types) helpful during practice?",
+      "options": [
+        "It trains you to identify which strategy applies to each problem",
+        "It avoids solving harder questions",
+        "It keeps all questions identical",
+        "It removes the need for feedback"
+      ],
+      "correctIndex": 0,
+      "explanation": "Interleaving builds discrimination skills so you know not just how to solve a problem, but which method to choose."
+    }
+  ]
+}

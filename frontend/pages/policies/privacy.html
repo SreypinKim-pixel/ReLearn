@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — ReLearn</title>
+  <meta name="description" content="Learn what data ReLearn stores in your browser, how uploaded files are handled, and how to clear your progress." />
+  <link rel="icon" href="/assets/images/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+  <link rel="stylesheet" href="/css/pages.css" />
+</head>
+<body data-page="privacy">
+  <div id="site-header"></div>
+
+  <main class="page-section">
+    <div class="container" style="max-width: 880px;">
+      <div class="page-header">
+        <div>
+          <span class="page-badge">Policies &amp; Rules</span>
+          <h1>Privacy Policy</h1>
+          <p class="lead">An honest explanation of what ReLearn saves right now and where your data lives.</p>
+        </div>
+      </div>
+
+      <nav class="policy-tabs" aria-label="Policies & Rules navigation">
+        <a class="policy-tab" href="/pages/policies/terms.html">Terms of Use</a>
+        <a class="policy-tab active" href="/pages/policies/privacy.html" aria-current="page">Privacy Policy</a>
+        <a class="policy-tab" href="/pages/policies/guidelines.html">Student Guidelines</a>
+      </nav>
+
+      <article class="card policy-doc">
+        <section class="policy-block">
+          <h2>1. What Student Progress Data Is Stored</h2>
+          <p>
+            When you complete a quiz or practice a mistake on ReLearn, your browser stores:
+          </p>
+          <ul>
+            <li><strong>Quiz attempts:</strong> quiz ID, title, score, total questions, percentage, answer choices, and completion date.</li>
+            <li><strong>Mistake review records:</strong> questions you missed, your previous answer, retry count, and whether you answered correctly on retry.</li>
+          </ul>
+          <p style="margin-top: 8px;">
+            ReLearn does not currently require student accounts, logins, names, or email addresses.
+          </p>
+        </section>
+
+        <section class="policy-block">
+          <h2>2. Where Your Data Is Stored</h2>
+          <p>
+            All quiz progress and mistake records are saved locally inside your own web browser using
+            <code>localStorage</code> (keys <code>relearn_attempts_v1</code> and <code>relearn_mistakes_v1</code>).
+            This data is not currently synced to a remote database or shared across different devices or browsers.
+          </p>
+        </section>
+
+        <section class="policy-block">
+          <h2>3. Data Retention &amp; Uploaded PDFs</h2>
+          <p>
+            Because progress is stored in browser <code>localStorage</code>, it remains in your browser until you
+            clear it or clear your browser's site data.
+          </p>
+          <p style="margin-top: 8px;">
+            On the Upload PDF page, file selection and validation happen in your browser. Server-side PDF parsing and
+            storage are not implemented yet; clicking "Process PDF" sends a request to check <code>/api/upload-pdf</code>,
+            which currently returns a 404 response without saving your PDF on the server.
+          </p>
+        </section>
+
+        <section class="policy-block">
+          <h2>4. How to Reset or Clear Your Data</h2>
+          <p>
+            You can erase all saved quiz attempts and mistake history at any time from the
+            <a href="/pages/progress.html" style="color:var(--primary);font-weight:700;">My Progress</a> page,
+            through your browser's site data settings, or using the button below.
+          </p>
+          <div style="margin-top: 14px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center;">
+            <button type="button" class="btn btn-ghost" id="privacy-clear-btn">Clear My Browser Progress</button>
+            <span id="privacy-clear-status" style="font-size:0.9rem;color:var(--muted);"></span>
+          </div>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script type="module" src="/js/main.js"></script>
+  <script type="module">
+    import { clearAllProgress, getAttempts, getMistakes } from '/js/utils/storage.js';
+    const btn = document.getElementById('privacy-clear-btn');
+    const status = document.getElementById('privacy-clear-status');
+
+    const updateStatus = () => {
+      const a = getAttempts().length;
+      const m = getMistakes().length;
+      status.textContent = a === 0 && m === 0
+        ? 'No progress data is currently saved in this browser.'
+        : `Currently stored: ${a} quiz attempt(s) and ${m} mistake record(s).`;
+    };
+
+    updateStatus();
+    btn.addEventListener('click', () => {
+      clearAllProgress();
+      updateStatus();
+      status.textContent = 'Cleared! All quiz history and mistakes in this browser were removed.';
+    });
+  </script>
+</body>
+</html>

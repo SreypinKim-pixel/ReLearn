@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Choose Quiz — ReLearn</title>
+  <meta name="description" content="Choose a quiz and test your knowledge with ReLearn." />
+
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+  <link rel="stylesheet" href="/css/pages.css" />
+
+  <script type="module" src="/js/main.js"></script>
+  <script type="module" src="/js/pages/quizzes.js"></script>
+</head>
+
+<body data-page="quizzes">
+
+  <div id="site-header"></div>
+
+  <main class="page-section">
+    <div class="container">
+
+      <div class="page-heading">
+        <span class="stage-tag">Practice Zone</span>
+        <h1>Choose Your Quiz</h1>
+        <p>
+          Practice at your own pace, test your knowledge,
+          and learn from every mistake.
+        </p>
+      </div>
+
+      <section class="quiz-library">
+
+        <div class="quiz-library-header">
+          <div>
+            <h2>Available Quizzes</h2>
+            <p>Choose a subject and start practicing.</p>
+          </div>
+        </div>
+
+        <div class="quiz-filters" id="quiz-filters">
+          <button class="filter-tab active" data-filter="all" type="button">
+            All Quizzes
+          </button>
+
+          <button class="filter-tab" data-filter="completed" type="button">
+            Completed
+          </button>
+
+          <button class="filter-tab" data-filter="not-started" type="button">
+            Not Started
+          </button>
+        </div>
+
+        <div id="quizzes-container" aria-live="polite">
+          <p>Loading quizzes...</p>
+        </div>
+
+      </section>
+
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+</body>
+</html>

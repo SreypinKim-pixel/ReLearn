@@ -1,0 +1,973 @@
+{
+  "id": "entrance-exam-quiz-6",
+  "title": "Entrance exam quiz 6",
+  "description": "Java Programming and Web Technologies scholarship study guide (questions 1–54).",
+  "difficulty": "Medium",
+  "category": "Java, Web",
+  "published": true,
+  "settings": {
+    "immediateFeedback": true
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "topic": "Java",
+      "question": "Which of the following statements about a record in Java 16+ is FALSE?",
+      "options": [
+        "A record is implicitly final.",
+        "The canonical constructor parameters are automatically assigned to private final fields.",
+        "A record can extend another class.",
+        "A record can implement interfaces."
+      ],
+      "answer": 2,
+      "explanation": "Every Java record secretly extends java.lang.Record in the background. Since Java does not allow extending two classes at once, a record cannot extend another class.",
+      "optionExplanations": [
+        "Records cannot be sub-classed, so they are automatically final.",
+        "Java automatically creates private final fields for every parameter in the header.",
+        null,
+        "Records can implement interfaces just like normal classes."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q2",
+      "topic": "Java",
+      "question": "What is the result of the following code fragment? int a = 5; int b = ++a * a++; System.out.println(b);",
+      "options": ["30", "31", "36", "35"],
+      "answer": 2,
+      "explanation": "Java reads math from left to right. First, ++a adds 1 to a right away (making it 6) and uses 6. Next, a++ uses the current value (6) first before adding 1 later. So 6 * 6 = 36. (Note: The printed answer key erroneously lists b.)",
+      "optionExplanations": [
+        "30 would happen if it did 5 * 6.",
+        "Off-by-one guess that does not follow Java's increment order (erroneously listed in printed key).",
+        null,
+        "Off-by-one guess that does not follow Java's increment order."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q3",
+      "topic": "Java",
+      "question": "Which functional interface is used by Stream.reduce() to combine two elements of the same type?",
+      "options": [
+        "Supplier<T>",
+        "Consumer<T>",
+        "BinaryOperator<T>",
+        "BiFunction<T, T, T>"
+      ],
+      "answer": 2,
+      "explanation": "BinaryOperator<T> takes two inputs of type T and returns one output of the exact same type T, which is what Stream.reduce(BinaryOperator<T>) asks for.",
+      "optionExplanations": [
+        "Supplier<T> takes zero inputs.",
+        "Consumer<T> takes one input and returns nothing (void).",
+        null,
+        "BiFunction<T, T, T> is the parent interface, whereas reduce() specifically expects its subtype BinaryOperator<T>."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q4",
+      "topic": "Java",
+      "question": "In Java, which of the following keywords prevents a class from being sub-classed?",
+      "options": ["static", "final", "abstract", "protected"],
+      "answer": 1,
+      "explanation": "Marking a class final locks it so no other class can inherit from it using extends.",
+      "optionExplanations": [
+        "static makes nested classes or members belong to the class itself rather than an object.",
+        null,
+        "abstract does the opposite—it is made specifically to be sub-classed.",
+        "protected controls visibility to packages and subclasses."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q5",
+      "topic": "Java",
+      "question": "Which statement about the volatile keyword is TRUE?",
+      "options": [
+        "It guarantees atomicity for compound operations.",
+        "It forces the variable to be stored off-heap.",
+        "Reads and writes to a volatile variable establish a happens-before relationship.",
+        "It makes the variable immutable after initialization."
+      ],
+      "answer": 2,
+      "explanation": "volatile forces threads to read and write straight to main memory instead of stale CPU caches, guaranteeing that changes made by one thread happen-before another thread reads them.",
+      "optionExplanations": [
+        "Multi-step actions like count++ can still clash across threads.",
+        "Variables still live in normal heap memory.",
+        null,
+        "final makes variables unchangeable, not volatile."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q6",
+      "topic": "Java",
+      "question": "Which of the following is NOT a valid way to create a singleton in Java?",
+      "options": [
+        "Using a private static final instance field with a private constructor.",
+        "Using an enum with a single element.",
+        "Declaring the class with the final keyword only.",
+        "Using a static inner helper class."
+      ],
+      "answer": 2,
+      "explanation": "Simply making a class final stops others from extending it, but anyone can still create unlimited copies with new MyClass() unless the constructor is hidden.",
+      "optionExplanations": [
+        "Valid classic eager singleton with a private constructor.",
+        "Valid enum singleton.",
+        null,
+        "Valid Bill Pugh lazy-loaded static inner class pattern."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q7",
+      "topic": "Java",
+      "question": "What will be printed by the following program? public class Test { public static void main(String[] args) { String s1 = \"abc\"; String s2 = new String(\"abc\"); System.out.println(s1.equals(s2)); } }",
+      "options": ["true", "false", "Compilation error", "Runtime error"],
+      "answer": 0,
+      "explanation": "The .equals() method checks whether the actual text inside both strings matches (\"abc\" equals \"abc\"), so it prints true.",
+      "optionExplanations": [
+        null,
+        "Would only happen if you used s1 == s2 (which checks memory addresses).",
+        "Syntax and types are completely valid.",
+        "Syntax and types are completely valid."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q8",
+      "topic": "Java",
+      "question": "Which of the following annotations can be applied to local variables (from Java 11 onward)?",
+      "options": [
+        "@Deprecated",
+        "@Override",
+        "@SafeVarargs",
+        "@SuppressWarnings"
+      ],
+      "answer": 3,
+      "explanation": "@SuppressWarnings explicitly allows LOCAL_VARIABLE as a target so you can silence compiler warnings on a single variable inside a method.",
+      "optionExplanations": [
+        "@Deprecated marks classes, methods, or fields as outdated, not local variables.",
+        "@Override only goes on methods.",
+        "@SafeVarargs only goes on constructors or methods with variable arguments.",
+        null
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q9",
+      "topic": "Java",
+      "question": "Which statement about default methods in interfaces is FALSE?",
+      "options": [
+        "They can have a method body.",
+        "A class implementing the interface may override the default method.",
+        "An interface can have more than one default method with the same signature.",
+        "Default methods were introduced in Java 8."
+      ],
+      "answer": 2,
+      "explanation": "No Java type can have two methods with the exact same name and parameter list—the compiler wouldn't know which one to call. (Note: The printed answer key erroneously lists a.)",
+      "optionExplanations": [
+        "Unlike older interface methods, default methods include code inside curly braces (erroneously listed in printed key).",
+        "Implementing classes can keep the default behavior or override it.",
+        null,
+        "Added in Java 8 so interfaces could evolve without breaking old classes."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q10",
+      "topic": "Java",
+      "question": "What is the output of the following code? List<Integer> list = new ArrayList<>(List.of(1,2,3,4)); list.removeIf(i -> i % 2 == 0); System.out.println(list);",
+      "options": ["[1, 2, 3, 4]", "[1, 3]", "[2, 4]", "[]"],
+      "answer": 1,
+      "explanation": "removeIf deletes every number where i % 2 == 0 is true (the even numbers 2 and 4), leaving the odd numbers [1, 3].",
+      "optionExplanations": [
+        "ArrayList is mutable, so even items get removed.",
+        null,
+        "[2, 4] is what gets deleted, not what stays.",
+        "Odd numbers do not match the condition, so the list isn't emptied."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q11",
+      "topic": "Java",
+      "question": "Which of the following is a checked exception?",
+      "options": [
+        "FileNotFoundException",
+        "ArrayIndexOutOfBoundsException",
+        "IllegalArgumentException",
+        "NullPointerException"
+      ],
+      "answer": 0,
+      "explanation": "FileNotFoundException extends IOException, meaning Java forces you at compile time to handle it with try-catch or throws. (Note: The printed answer key erroneously lists b.)",
+      "optionExplanations": [
+        null,
+        "Inherits from RuntimeException (unchecked exception; erroneously listed in printed key).",
+        "Inherits from RuntimeException (unchecked exception).",
+        "Inherits from RuntimeException (unchecked exception)."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q12",
+      "topic": "Java",
+      "question": "In the Stream API, which intermediate operation preserves the encounter order of the source stream?",
+      "options": ["unordered()", "sorted()", "parallel()", "unordered()"],
+      "answer": 1,
+      "explanation": "sorted() keeps the stream ordered (according to natural or custom sorting) so downstream steps see items in a predictable sequence. (Note: The printed answer key erroneously lists d.)",
+      "optionExplanations": [
+        "unordered() intentionally removes ordering guarantees so parallel streams can run faster.",
+        null,
+        "parallel() switches execution mode rather than enforcing sequence order.",
+        "unordered() intentionally removes ordering guarantees (erroneously listed in printed key)."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q13",
+      "topic": "Java",
+      "question": "Which of the following is the correct way to retain only the first three elements of a list using streams?",
+      "options": [
+        "list.stream().limit(3).collect(Collectors.toList());",
+        "list.stream().skip(3).collect(Collectors.toList());",
+        "list.subList(0,3);",
+        "Both a and c are correct."
+      ],
+      "answer": 0,
+      "explanation": ".limit(3) cuts the stream off after the first 3 items and collects them into a new list. (Note: The printed answer key lists d.)",
+      "optionExplanations": [
+        null,
+        "skip(3) throws away the first 3 items and keeps the rest.",
+        "subList(0, 3) returns a view of the first 3 items, but does not use Streams as asked.",
+        "Printed key lists d because both return 3 elements, though only a uses streams."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q14",
+      "topic": "Java",
+      "question": "What does the String.intern() method do?",
+      "options": [
+        "Returns a new String with the same characters.",
+        "Places the string in the string-pool and returns the pooled reference.",
+        "Converts the string to lower case.",
+        "Removes leading and trailing whitespace."
+      ],
+      "answer": 1,
+      "explanation": "Java saves memory by storing unique string literals in a shared String Pool. Calling intern() checks if an identical string is already in the pool—if yes, it returns that shared copy; if not, it adds it and returns it.",
+      "optionExplanations": [
+        "Describes new String(str).",
+        null,
+        "Describes toLowerCase().",
+        "Describes trim() or strip()."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q15",
+      "topic": "Java",
+      "question": "Which of the following cannot be used as a type argument for a generic class?",
+      "options": ["String", "int", "List<String>", "T extends Number"],
+      "answer": 1,
+      "explanation": "Java generics only work with reference (object) types, not primitive types like int (you have to use the wrapper class Integer instead).",
+      "optionExplanations": [
+        "String is a class/reference type.",
+        null,
+        "List<String> is a valid nested parameterized type.",
+        "T extends Number is a valid bounded type parameter."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q16",
+      "topic": "Java",
+      "question": "Which JVM option enables class data sharing to improve startup time?",
+      "options": [
+        "-Xshare:off",
+        "-Xshare:on",
+        "-XX:+UseG1GC",
+        "-XX:+UseCompressedOops"
+      ],
+      "answer": 1,
+      "explanation": "-Xshare:on turns on Class Data Sharing (CDS), allowing the JVM to load pre-processed class metadata straight from a shared archive file so apps start faster. (Note: The printed answer key erroneously lists a.)",
+      "optionExplanations": [
+        "-Xshare:off disables class data sharing (erroneously listed in printed key).",
+        null,
+        "Turns on the G1 Garbage Collector.",
+        "Compresses 64-bit object pointers to save RAM."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q17",
+      "topic": "Java",
+      "question": "What will be the output of the following snippet? int[] arr = {1,2,3,4,5}; System.out.println(Arrays.stream(arr).reduce(0, Integer::sum));",
+      "options": ["0", "10", "15", "Compilation error"],
+      "answer": 2,
+      "explanation": "Arrays.stream(arr) turns the array into an IntStream, and reduce(0, Integer::sum) starts at 0 and adds every number together: 0 + 1 + 2 + 3 + 4 + 5 = 15.",
+      "optionExplanations": [
+        "0 is just the starting identity value.",
+        "10 forgets to add 5.",
+        null,
+        "Integer::sum matches IntBinaryOperator cleanly, so it compiles fine."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q18",
+      "topic": "Java",
+      "question": "Which of the following statements about Optional.ifPresentOrElse (Java 9+) is TRUE?",
+      "options": [
+        "It accepts a Supplier and a Consumer.",
+        "It is invoked only when the Optional is empty.",
+        "It takes a Consumer for the present case and a Runnable for the empty case.",
+        "It returns a boolean indicating whether a value was present."
+      ],
+      "answer": 2,
+      "explanation": "If a value exists, it passes that value to a Consumer (which takes 1 input and returns nothing). If empty, there is no value to pass, so it runs a no-argument Runnable.",
+      "optionExplanations": [
+        "A Supplier produces a value rather than receiving one.",
+        "It handles both present and empty cases.",
+        null,
+        "It returns void (isPresent() returns a boolean)."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q19",
+      "topic": "Java",
+      "question": "Which access modifier allows a member to be accessed only within the same package and by subclasses in other packages?",
+      "options": [
+        "public",
+        "protected",
+        "default (package-private)",
+        "private"
+      ],
+      "answer": 1,
+      "explanation": "protected gives access to every class in the same folder/package, plus any child classes (subclasses) located in different packages.",
+      "optionExplanations": [
+        "public lets everyone everywhere access it.",
+        null,
+        "default blocks subclasses in other packages.",
+        "private restricts access strictly to the exact same class."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q20",
+      "topic": "Java",
+      "question": "What does the java.nio.file.Files.probeContentType(Path) method attempt to determine?",
+      "options": [
+        "The size of the file.",
+        "The MIME type (content type) of the file.",
+        "The owner of the file.",
+        "Whether the file is executable."
+      ],
+      "answer": 1,
+      "explanation": "probeContentType inspects a file's extension or header bytes to return its MIME type string (such as \"text/plain\" or \"application/pdf\"). (Note: The printed answer key erroneously lists c.)",
+      "optionExplanations": [
+        "Done by Files.size(path).",
+        null,
+        "Done by Files.getOwner(path) (erroneously listed in printed key).",
+        "Done by Files.isExecutable(path)."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q21",
+      "topic": "Java",
+      "question": "Which of the following statements about StringBuilder is FALSE?",
+      "options": [
+        "It is synchronized.",
+        "It is mutable.",
+        "It can be used to efficiently concatenate strings in a loop.",
+        "Its toString() method returns a new String."
+      ],
+      "answer": 0,
+      "explanation": "StringBuilder is intentionally not synchronized so it runs faster in single-threaded code (its older cousin StringBuffer is the synchronized one). (Note: The printed answer key erroneously lists d.)",
+      "optionExplanations": [
+        null,
+        "You can edit its characters in place.",
+        "Avoids creating dozens of throwaway String objects inside loops.",
+        "toString() creates a standard immutable String from its buffer (erroneously listed in printed key)."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q22",
+      "topic": "Java",
+      "question": "What will be printed by the following program? public class Demo { public static void main(String[] args) { int x = 0; for (int i = 0; i < 5; i++) { x += i; System.out.println(x); } } }",
+      "options": ["10 (prints 0, 1, 3, 6, 10)", "15", "5", "0"],
+      "answer": 0,
+      "explanation": "The loop runs for i = 0, 1, 2, 3, 4, adding each to x: 0 + 1 + 2 + 3 + 4 = 10. Because println is inside the loop, it prints 0, 1, 3, 6, 10, ending at 10. (Note: The printed answer key lists c.)",
+      "optionExplanations": [
+        null,
+        "Would only happen if the loop ran up to i <= 5.",
+        "5 is the number of loop iterations, not the sum (listed in printed key).",
+        "0 is only the first line printed."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q23",
+      "topic": "Java",
+      "question": "Which of the following describes a method reference to an instance method of an existing object?",
+      "options": [
+        "ClassName::staticMethod",
+        "object::instanceMethod",
+        "ClassName::new",
+        "ClassName::instanceMethod"
+      ],
+      "answer": 1,
+      "explanation": "When you already have a specific object instance (like System.out), you put that object's variable name before :: (e.g., System.out::println).",
+      "optionExplanations": [
+        "Calls a static method on a class.",
+        null,
+        "Refers to a constructor.",
+        "Calls an instance method on an arbitrary object passed in later as a parameter."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q24",
+      "topic": "Java",
+      "question": "Which JDK tool is used to generate Javadoc documentation?",
+      "options": ["javac", "javadoc", "java", "jar"],
+      "answer": 1,
+      "explanation": "The javadoc command reads /** ... */ comments in your source files and builds HTML API documentation pages. (Note: The printed answer key erroneously lists a.)",
+      "optionExplanations": [
+        "javac compiles .java code into .class bytecode (erroneously listed in printed key).",
+        null,
+        "java runs the compiled program.",
+        "jar bundles files into a compressed Java Archive."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q25",
+      "topic": "Java",
+      "question": "What does the Collections.unmodifiableList() method return?",
+      "options": [
+        "A read-only view of the original list.",
+        "A deep copy of the original list.",
+        "A synchronized version of the list.",
+        "A sorted version of the list."
+      ],
+      "answer": 0,
+      "explanation": "It wraps the existing list in a read-only shield—trying to call .add() or .remove() on it throws an UnsupportedOperationException, though changes to the underlying original list still show through.",
+      "optionExplanations": [
+        null,
+        "It doesn't copy elements.",
+        "Done by Collections.synchronizedList().",
+        "Done by Collections.sort()."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q26",
+      "topic": "Java",
+      "question": "Which of the following is required for a lambda expression to compile?",
+      "options": [
+        "The lambda must be assigned to a variable.",
+        "The target type must be a functional interface.",
+        "The lambda body must contain exactly one statement.",
+        "The lambda must be static."
+      ],
+      "answer": 1,
+      "explanation": "Java needs a context type with exactly one abstract method (a functional interface like Runnable or Predicate) so it knows which method the lambda is implementing.",
+      "optionExplanations": [
+        "A lambda can be passed straight into a method call without a variable.",
+        null,
+        "Multi-line blocks inside { ... } are allowed.",
+        "Lambdas are expressions, not declared with static."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q27",
+      "topic": "Java",
+      "question": "What will be the output of the following code? Map<String, Integer> map = new HashMap<>(); map.put(\"A\", 1); map.put(\"B\", 2); map.putIfAbsent(\"A\", 10); System.out.println(map.get(\"A\"));",
+      "options": ["1", "10", "null", "Compilation error"],
+      "answer": 0,
+      "explanation": "putIfAbsent(\"A\", 10) only inserts 10 if key \"A\" isn't already in the map (or is mapped to null). Since \"A\" already has value 1, it stays 1.",
+      "optionExplanations": [
+        null,
+        "10 would only replace 1 if you used regular map.put(\"A\", 10).",
+        "Key \"A\" exists.",
+        "All types and method names are valid."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q28",
+      "topic": "Java",
+      "question": "Which statement about try-with-resources is TRUE?",
+      "options": [
+        "Resources are closed before the catch blocks are executed.",
+        "Only objects that implement Closeable can be used.",
+        "Multiple resources can be declared in a single statement, separated by commas.",
+        "It works only with InputStream subclasses."
+      ],
+      "answer": 2,
+      "explanation": "Multiple resources can be declared in a single try-with-resources statement and closed in reverse order (with a note in the guide that Java syntax uses semicolons, while older exam phrasing may say commas).",
+      "optionExplanations": [
+        "Resources close when the try block finishes before catch runs, though c is the standard exam answer.",
+        "Any AutoCloseable works, not just Closeable.",
+        null,
+        "Works with scanners, database connections, files, and other AutoCloseable resources."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q29",
+      "topic": "Java",
+      "question": "In Java modules (Java 9+), which file declares a module's dependencies?",
+      "options": ["module-info.java", "module.xml", "pom.xml", "manifest.mf"],
+      "answer": 0,
+      "explanation": "module-info.java sits at the root of a Java module and uses requires and exports keywords to define dependencies and public packages.",
+      "optionExplanations": [
+        null,
+        "Not a standard Java module file.",
+        "Used by Apache Maven to manage external library builds.",
+        "Metadata file inside a JAR archive."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q30",
+      "topic": "Java",
+      "question": "Which of the following is NOT a valid way to compare two String objects for value equality?",
+      "options": [
+        "s1.equals(s2)",
+        "Objects.equals(s1, s2)",
+        "s1.compareTo(s2) == 0",
+        "s1 == s2"
+      ],
+      "answer": 3,
+      "explanation": "== compares whether s1 and s2 point to the exact same object location in memory, not whether they spell the same word.",
+      "optionExplanations": [
+        "Checks character-by-character content.",
+        "Safely checks content even if one string is null.",
+        "Alphabetical comparison returns 0 only when both strings have identical text.",
+        null
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q31",
+      "topic": "Web",
+      "question": "Which HTML5 element is most appropriate for a sidebar containing navigation links?",
+      "options": ["<header>", "<nav>", "<section>", "<aside>"],
+      "answer": 1,
+      "explanation": "The <nav> tag is built specifically to wrap major blocks of navigation links, whether placed in a top bar or a sidebar.",
+      "optionExplanations": [
+        "<header> holds introductory titles or logos.",
+        null,
+        "<section> groups general thematic content.",
+        "<aside> is for side content tangentially related to the main article."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q32",
+      "topic": "Web",
+      "question": "In CSS, which property controls the spacing between columns in a grid layout?",
+      "options": ["grid-gap", "grid-column-gap", "column-gap", "gap"],
+      "answer": 2,
+      "explanation": "column-gap specifically sets the space only between vertical columns (replacing the older grid-column-gap). (Note: The printed answer key lists d.)",
+      "optionExplanations": [
+        "grid-gap is an older shorthand for both rows and columns.",
+        "grid-column-gap is the deprecated name.",
+        null,
+        "gap sets spacing for both rows and columns at once (listed in printed key)."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q33",
+      "topic": "Web",
+      "question": "Which JavaScript method creates a deep copy of an object that may contain nested objects, assuming the object is JSON-compatible?",
+      "options": [
+        "Object.clone(obj)",
+        "structuredClone(obj)",
+        "obj.slice()",
+        "JSON.parse(JSON.stringify(obj))"
+      ],
+      "answer": 3,
+      "explanation": "Turning an object into a JSON text string and parsing it back builds a brand-new, independent copy of all nested JSON-compatible objects (structuredClone(obj) also works in modern JS).",
+      "optionExplanations": [
+        "Object.clone() does not exist in JavaScript.",
+        "Also creates a deep copy in modern JS, even for non-JSON types.",
+        ".slice() only makes a shallow copy of an array.",
+        null
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q34",
+      "topic": "Web",
+      "question": "What does the defer attribute on a <script> tag guarantee?",
+      "options": [
+        "The script is executed as soon as it is downloaded, blocking parsing.",
+        "The script is downloaded during parsing but executed after the document has been parsed.",
+        "The script never executes unless called manually.",
+        "The script is executed before the DOMContentLoaded event."
+      ],
+      "answer": 1,
+      "explanation": "defer tells the browser to download the JavaScript file in the background while reading the HTML, and wait until the entire HTML page is parsed before running the script in order.",
+      "optionExplanations": [
+        "Describes async (which pauses parsing to run immediately).",
+        null,
+        "Deferred scripts always run automatically.",
+        "Runs right before DOMContentLoaded fires, though b gives the full behavior."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q35",
+      "topic": "Web",
+      "question": "Which CSS selector matches every <p> element that is the first child of its parent?",
+      "options": [
+        "p:first-child",
+        "p:first-of-type",
+        ":first-child p",
+        "p:nth-child(1)"
+      ],
+      "answer": 0,
+      "explanation": "p:first-child selects a <p> only when it is literally the 1st child element inside its parent box (p:nth-child(1) matches the same elements).",
+      "optionExplanations": [
+        null,
+        "p:first-of-type matches the first <p> even if another element came before it.",
+        ":first-child p selects any <p> nested inside whatever element happens to be a first child.",
+        "Matches the first child element when it is a <p>, equivalent to :first-child."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q36",
+      "topic": "Web",
+      "question": "In Flexbox, which property aligns items vertically when the flex-direction is row?",
+      "options": ["justify-content", "align-items", "align-content", "order"],
+      "answer": 1,
+      "explanation": "When flex-direction is row, the main axis is horizontal and the cross axis is vertical. align-items aligns flex items along that vertical cross axis.",
+      "optionExplanations": [
+        "justify-content aligns items horizontally along the main row axis.",
+        null,
+        "align-content spaces out multiple wrapped lines rather than individual items.",
+        "order changes the sequence of items."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q37",
+      "topic": "Web",
+      "question": "Which of the following correctly imports the default export from a module named utils.js using ES6 syntax?",
+      "options": [
+        "import utils from \"./utils.js\";",
+        "import { utils } from \"./utils.js\";",
+        "require(\"./utils.js\");",
+        "include \"./utils.js\";"
+      ],
+      "answer": 0,
+      "explanation": "Default exports are imported without curly braces, letting you give the imported value any local name you like (such as utils).",
+      "optionExplanations": [
+        null,
+        "Curly braces { utils } are only for named exports.",
+        "require() is older CommonJS (Node.js) syntax, not ES6.",
+        "include is not valid JavaScript syntax."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q38",
+      "topic": "Web",
+      "question": "Which HTTP status code indicates that the request has been accepted for processing, but the processing is not yet complete?",
+      "options": ["200", "202", "204", "301"],
+      "answer": 1,
+      "explanation": "202 Accepted tells the client that the request was accepted/queued for processing, though processing is not yet finished.",
+      "optionExplanations": [
+        "200 OK means the request succeeded immediately.",
+        null,
+        "204 No Content means it finished with no response body.",
+        "301 Moved Permanently redirects to a new URL."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q39",
+      "topic": "Web",
+      "question": "Which CSS property defines the size of a background image?",
+      "options": [
+        "background-position",
+        "background-repeat",
+        "background-size",
+        "background-attachment"
+      ],
+      "answer": 2,
+      "explanation": "background-size lets you stretch, shrink, or scale a background image using dimensions or keywords like cover and contain.",
+      "optionExplanations": [
+        "Moves where the image sits inside the box.",
+        "Controls whether the image tiles repeatedly.",
+        null,
+        "Controls whether the image scrolls with the page or stays fixed."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q40",
+      "topic": "Web",
+      "question": "In an HTML form, which attribute on an <input> element specifies that the field must be filled out before submission?",
+      "options": ["required", "validate", "mandatory", "checked"],
+      "answer": 0,
+      "explanation": "Adding the boolean required attribute stops the browser from submitting the form if that input is left blank.",
+      "optionExplanations": [
+        null,
+        "validate is not a real HTML attribute.",
+        "mandatory is not a real HTML attribute.",
+        "checked pre-selects a checkbox or radio button when the page loads."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q41",
+      "topic": "Web",
+      "question": "Which of the following is a valid way to declare a CSS custom property (variable)?",
+      "options": [
+        "--main-color: #ff0000;",
+        "$main-color: #ff0000;",
+        "@main-color: #ff0000;",
+        "#main-color = #ff0000;"
+      ],
+      "answer": 0,
+      "explanation": "Native CSS variables always begin with two dashes (--) and are read later using var(--main-color).",
+      "optionExplanations": [
+        null,
+        "$ is used in Sass/SCSS preprocessors, not plain CSS.",
+        "@ is used in Less or for CSS at-rules like @media.",
+        "Invalid CSS syntax."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q42",
+      "topic": "Web",
+      "question": "Which JavaScript array method creates a shallow copy of a portion of an array?",
+      "options": ["slice()", "splice()", "copyWithin()", "concat()"],
+      "answer": 0,
+      "explanation": "arr.slice(start, end) extracts a section of an array into a brand-new array without modifying the original.",
+      "optionExplanations": [
+        null,
+        "splice() mutates the original array in place.",
+        "copyWithin() overwrites elements inside the same array.",
+        "concat() merges two or more arrays together."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q43",
+      "topic": "Web",
+      "question": "What does the rel=\"preload\" attribute on a <link> element request?",
+      "options": [
+        "That the resource be downloaded early with a specified as type (e.g., script, style).",
+        "That the resource be executed immediately.",
+        "That the resource be cached permanently.",
+        "That the resource be ignored by the browser."
+      ],
+      "answer": 0,
+      "explanation": "rel=\"preload\" tells the browser to fetch an important file (like a font, stylesheet, or script) at high priority early in page load so it's ready right when needed.",
+      "optionExplanations": [
+        null,
+        "Only downloads the file early—it does not run or apply it yet.",
+        "Caching depends on HTTP cache headers.",
+        "Prioritizes fetching rather than ignoring."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q44",
+      "topic": "Web",
+      "question": "Which of the following CSS selectors has the highest specificity?",
+      "options": [".nav", "#header", "header", "*"],
+      "answer": 1,
+      "explanation": "ID selectors (#header) carry a specificity weight of (1,0,0), overriding classes, tags, and universal selectors.",
+      "optionExplanations": [
+        "Class selector .nav has lower weight (0,1,0).",
+        null,
+        "Type/tag selector header has lower weight (0,0,1).",
+        "Universal selector * has zero specificity (0,0,0)."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q45",
+      "topic": "Web",
+      "question": "Which HTML5 element is intended for self-contained, independent content that could be syndicated?",
+      "options": ["<section>", "<article>", "<aside>", "<footer>"],
+      "answer": 1,
+      "explanation": "<article> wraps standalone content (like a blog post, news story, or forum comment) that still makes complete sense on its own if shared via RSS.",
+      "optionExplanations": [
+        "<section> is a generic chapter or grouping within a page.",
+        null,
+        "<aside> holds extra sidebar notes.",
+        "<footer> holds bottom metadata like copyright or author links."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q46",
+      "topic": "Web",
+      "question": "In a responsive design, which CSS media feature detects that the device has a minimum width of 768 px?",
+      "options": [
+        "@media (max-width: 768px)",
+        "@media (min-width: 768px)",
+        "@media (device-width: 768px)",
+        "@media (width >= 768px)"
+      ],
+      "answer": 1,
+      "explanation": "min-width: 768px applies styles whenever the browser viewport is 768 pixels wide or larger.",
+      "optionExplanations": [
+        "max-width checks for 768px or smaller.",
+        null,
+        "device-width is deprecated and checks exact physical screen size.",
+        "Range syntax >= is newer Media Queries Level 4, whereas min-width is the universal standard."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q47",
+      "topic": "Web",
+      "question": "Which JavaScript function is used to convert a NodeList returned by document.querySelectorAll into a real array?",
+      "options": [
+        "Array.from(nodeList)",
+        "nodeList.toArray()",
+        "nodeList.map()",
+        "[].slice.call(nodeList)"
+      ],
+      "answer": 0,
+      "explanation": "Array.from() is the clean, standard ES6 function designed to turn any array-like or iterable object (like a NodeList) into a true JavaScript Array ([].slice.call(nodeList) is an older ES5 workaround).",
+      "optionExplanations": [
+        null,
+        "NodeList does not have a built-in .toArray() method.",
+        "NodeList does not have a built-in .map() method.",
+        "Older ES5 workaround that also converts array-like objects."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q48",
+      "topic": "Web",
+      "question": "Which CSS property defines the order of items in a flex container?",
+      "options": ["flex-order", "order", "flex-position", "position"],
+      "answer": 1,
+      "explanation": "The order property takes an integer (default 0) to visually rearrange flex or grid items without changing the HTML source order.",
+      "optionExplanations": [
+        "flex-order does not exist in CSS.",
+        null,
+        "flex-position does not exist in CSS.",
+        "position controls positioning schemes like relative, absolute, or fixed."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q49",
+      "topic": "Web",
+      "question": "Which HTTP header controls whether a response can be cached by browsers and intermediate proxies?",
+      "options": ["Expires", "Cache-Control", "Pragma", "ETag"],
+      "answer": 1,
+      "explanation": "Cache-Control is the primary HTTP/1.1+ header that sets rules like public, private, no-store, and max-age for both browsers and shared proxies.",
+      "optionExplanations": [
+        "Expires only sets a fixed expiration date.",
+        null,
+        "Pragma is a legacy HTTP/1.0 header.",
+        "ETag is a file fingerprint used to check if cached content changed."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q50",
+      "topic": "Web",
+      "question": "Which of the following is a valid transform value that rotates an element 45 degrees around its center?",
+      "options": [
+        "rotate(45deg)",
+        "rotateX(45deg)",
+        "scale(45deg)",
+        "translate(45deg)"
+      ],
+      "answer": 0,
+      "explanation": "rotate(45deg) spins an element clockwise by 45 degrees in 2D around its center point (transform-origin: center by default).",
+      "optionExplanations": [
+        null,
+        "rotateX() tilts the element in 3D around the horizontal X-axis.",
+        "scale() resizes an element using unitless multipliers, not degrees.",
+        "translate() moves an element using distance units like px, not degrees."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q51",
+      "topic": "Web",
+      "question": "Which of the following attributes on an <input type=\"range\"> element sets the maximum selectable value?",
+      "options": ["max", "high", "top", "limit"],
+      "answer": 0,
+      "explanation": "Range sliders use min and max attributes to define the lowest and highest numbers the slider can pick.",
+      "optionExplanations": [
+        null,
+        "high is used on a <meter> element, not a range input.",
+        "top is not a valid HTML attribute for range sliders.",
+        "limit is not a valid HTML attribute for range sliders."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q52",
+      "topic": "Web",
+      "question": "Which CSS rule prevents an element from being focusable via keyboard navigation?",
+      "options": [
+        "outline: none;",
+        "pointer-events: none; (Note: HTML tabindex=\"-1\" is the true standard)",
+        "user-select: none;",
+        "tab-index: -1;"
+      ],
+      "answer": 1,
+      "explanation": "The exam key selects option b (pointer-events: none;), though the study guide notes that HTML tabindex=\"-1\" (or display: none / visibility: hidden) is the true standard for removing an element from keyboard Tab navigation.",
+      "optionExplanations": [
+        "outline: none only hides the visual focus ring—you can still Tab to it.",
+        null,
+        "user-select: none only stops text highlighting.",
+        "tab-index with a hyphen is not a real CSS property."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q53",
+      "topic": "Web",
+      "question": "Which HTML attribute on a <script> tag specifies that the script should be treated as an ES module?",
+      "options": ["type=\"module\"", "module=\"true\"", "es6", "defer"],
+      "answer": 0,
+      "explanation": "Setting type=\"module\" enables ES6 import and export statements inside that script file.",
+      "optionExplanations": [
+        null,
+        "module=\"true\" is not a valid HTML attribute.",
+        "es6 is not a valid HTML attribute.",
+        "defer delays execution until HTML parsing finishes, which modules already do automatically."
+      ],
+      "answerSource": "study_guide"
+    },
+    {
+      "id": "q54",
+      "topic": "Web",
+      "question": "Which of the following values for the display property creates a grid container?",
+      "options": ["grid", "flex", "inline-block", "table"],
+      "answer": 0,
+      "explanation": "display: grid creates a grid container (the provided study guide text cuts off right after 'Exp' on question 54).",
+      "optionExplanations": [
+        null,
+        "Creates a flex container.",
+        "Creates an inline-level block box.",
+        "Behaves like a table element."
+      ],
+      "answerSource": "study_guide"
+    }
+  ]
+}

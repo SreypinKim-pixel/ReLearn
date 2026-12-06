@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Progress — ReLearn</title>
+  <meta name="description" content="Track your quiz scores, completion history, and focus areas on ReLearn." />
+  <link rel="icon" href="/assets/images/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+  <link rel="stylesheet" href="/css/pages.css" />
+</head>
+<body data-page="progress">
+  <div id="site-header"></div>
+
+  <main class="page-section">
+    <div class="container">
+      <div class="page-header">
+        <div>
+          <span class="page-badge">Learning Dashboard</span>
+          <h1>My Progress</h1>
+          <p class="lead">Your quiz attempts, scores, and practice areas saved in this browser.</p>
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;" id="progress-header-actions">
+          <a class="btn btn-primary" href="/pages/quizzes.html">Take a Quiz</a>
+        </div>
+      </div>
+
+      <div id="progress-root" aria-live="polite">
+        <div class="state-card">
+          <div class="spinner" aria-hidden="true"></div>
+          <p>Loading your progress...</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script type="module" src="/js/main.js"></script>
+  <script type="module" src="/js/pages/progress.js"></script>
+</body>
+</html>

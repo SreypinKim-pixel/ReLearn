@@ -1,0 +1,1103 @@
+{
+  "id": "entrance-exam-quiz-1",
+  "title": "Entrance exam quiz 1",
+  "description": "Java, Web, SQL, and Networking final examination basic concepts and syntax test.",
+  "difficulty": "Easy",
+  "category": "Java, Web, SQL, Networking",
+  "published": true,
+  "settings": {
+    "immediateFeedback": true
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "topic": "Java",
+      "question": "Which keyword is used to create an object in Java?",
+      "options": ["create", "alloc", "new", "object"],
+      "answer": 2,
+      "explanation": "The 'new' keyword allocates memory on the heap and invokes the class constructor to create an object instance.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q2",
+      "topic": "Java",
+      "question": "Which of the following is NOT a feature of Java?",
+      "options": ["Object-oriented", "Platform independent", "Secure", "Pointer-based"],
+      "answer": 3,
+      "explanation": "Java eliminates explicit pointer arithmetic to enhance memory security and simplicity.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q3",
+      "topic": "Java",
+      "question": "What is the size of int data type in Java?",
+      "options": ["8 bits", "16 bits", "32 bits", "64 bits"],
+      "answer": 2,
+      "explanation": "In Java, primitive int is strictly 32 bits (4 bytes) regardless of hardware platform.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q4",
+      "topic": "Java",
+      "question": "Which method is the entry point of a Java program?",
+      "options": ["run()", "start()", "main()", "init()"],
+      "answer": 2,
+      "explanation": "The JVM executes public static void main(String[] args) as the starting point of application execution.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q5",
+      "topic": "Java",
+      "question": "Which keyword is used to inherit a class?",
+      "options": ["this", "super", "extends", "implements"],
+      "answer": 2,
+      "explanation": "The 'extends' keyword establishes single inheritance between a child class and a parent class.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q6",
+      "topic": "Java",
+      "question": "Which access modifier allows access only within the same class?",
+      "options": ["public", "protected", "default", "private"],
+      "answer": 3,
+      "explanation": "Private restricts access exclusively to members of the defining class.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q7",
+      "topic": "Java",
+      "question": "Which exception occurs when dividing by zero?",
+      "options": ["IOException", "ArithmeticException", "NullPointerException", "NumberFormatException"],
+      "answer": 1,
+      "explanation": "Integer division by zero causes the JVM to throw an ArithmeticException at runtime.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q8",
+      "topic": "Java",
+      "question": "What is JVM?",
+      "options": ["Java Virtual Method", "Java Variable Machine", "Java Virtual Machine", "Joint Virtual Memory"],
+      "answer": 2,
+      "explanation": "JVM (Java Virtual Machine) interprets and executes compiled Java bytecode.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q9",
+      "topic": "Java",
+      "question": "Which keyword is used to handle exceptions?",
+      "options": ["throw", "throws", "try", "All of the above"],
+      "answer": 3,
+      "explanation": "throw, throws, try, catch, and finally are all used in Java exception handling.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q10",
+      "topic": "Java",
+      "question": "Which data type is used to store true or false?",
+      "options": ["int", "boolean", "char", "float"],
+      "answer": 1,
+      "explanation": "The boolean primitive type holds true or false values.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q11",
+      "topic": "Java",
+      "question": "Which loop executes at least once?",
+      "options": ["for", "while", "do-while", "foreach"],
+      "answer": 2,
+      "explanation": "A do-while loop evaluates its boolean condition after the loop body executes.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q12",
+      "topic": "Java",
+      "question": "Which operator is used to compare two values?",
+      "options": ["=", "==", "!=", "equals"],
+      "answer": 1,
+      "explanation": "The relational operator '==' checks equality between primitives or reference addresses.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q13",
+      "topic": "Java",
+      "question": "What is the default value of instance variables?",
+      "options": ["null/0/false", "undefined", "depends on datatype", "garbage"],
+      "answer": 2,
+      "explanation": "Default values depend on datatype (0 for numeric, false for boolean, null for object references).",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q14",
+      "topic": "Java",
+      "question": "Which keyword refers to current object?",
+      "options": ["super", "this", "self", "object"],
+      "answer": 1,
+      "explanation": "The 'this' keyword explicitly references the active instance object.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q15",
+      "topic": "Java",
+      "question": "Which of the following is a checked exception?",
+      "options": ["ArithmeticException", "NullPointerException", "IOException", "ArrayIndexOutOfBoundsException"],
+      "answer": 2,
+      "explanation": "IOException inherits directly from Exception (not RuntimeException) and must be caught or declared.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q16",
+      "topic": "Java",
+      "question": "Which collection allows duplicate elements?",
+      "options": ["Set", "Map", "List", "TreeSet"],
+      "answer": 2,
+      "explanation": "List implementations preserve insertion sequence and allow duplicate items.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q17",
+      "topic": "Java",
+      "question": "Which access modifier provides the widest access?",
+      "options": ["private", "protected", "default", "public"],
+      "answer": 3,
+      "explanation": "Public components are accessible from any package or class.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q18",
+      "topic": "Java",
+      "question": "What does OOP stand for?",
+      "options": ["Object Oriented Programming", "Object Operating Protocol", "Open Operation Program", "Object Output Process"],
+      "answer": 0,
+      "explanation": "OOP stands for Object-Oriented Programming.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q19",
+      "topic": "Java",
+      "question": "Which concept allows method overloading?",
+      "options": ["Encapsulation", "Polymorphism", "Inheritance", "Abstraction"],
+      "answer": 1,
+      "explanation": "Method overloading is compile-time (static) polymorphism.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q20",
+      "topic": "Java",
+      "question": "Which keyword prevents inheritance?",
+      "options": ["static", "constant", "final", "private"],
+      "answer": 2,
+      "explanation": "Applying 'final' to a class prevents any subclassing.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q21",
+      "topic": "Java",
+      "question": "Which package contains Scanner class?",
+      "options": ["java.io", "java.util", "java.lang", "java.net"],
+      "answer": 1,
+      "explanation": "Scanner is part of java.util.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q22",
+      "topic": "Java",
+      "question": "What is the parent class of all Java classes?",
+      "options": ["System", "Class", "Object", "Main"],
+      "answer": 2,
+      "explanation": "java.lang.Object is the root superclass of every Java class.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q23",
+      "topic": "Java",
+      "question": "Which keyword is used to define a constant?",
+      "options": ["static", "final", "const", "immutable"],
+      "answer": 1,
+      "explanation": "The 'final' modifier prevents variable reassignment.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q24",
+      "topic": "Java",
+      "question": "Which operator is used for logical AND?",
+      "options": ["&", "&&", "|", "||"],
+      "answer": 1,
+      "explanation": "'&&' is short-circuit logical AND.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q25",
+      "topic": "Java",
+      "question": "Which method is used to start a thread?",
+      "options": ["start()", "run()", "execute()", "init()"],
+      "answer": 0,
+      "explanation": "start() allocates thread call stacks before calling run().",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q26",
+      "topic": "Java",
+      "question": "Which block always executes?",
+      "options": ["try", "catch", "throw", "finally"],
+      "answer": 3,
+      "explanation": "The finally block executes guaranteed cleanup code.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q27",
+      "topic": "Java",
+      "question": "Which keyword is used to inherit an interface?",
+      "options": ["extends", "implements", "inherit", "interface"],
+      "answer": 1,
+      "explanation": "Classes use 'implements' to satisfy interface method contracts.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q28",
+      "topic": "Java",
+      "question": "What is method overloading?",
+      "options": ["Same name, different parameters", "Same name, same parameters", "Different name, same parameters", "Multiple classes"],
+      "answer": 0,
+      "explanation": "Overloading allows multiple methods in one class to share a name with distinct parameter lists.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q29",
+      "topic": "Java",
+      "question": "Which keyword exits a loop immediately?",
+      "options": ["continue", "stop", "exit", "break"],
+      "answer": 3,
+      "explanation": "'break' terminates current loop control flow instantly.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q30",
+      "topic": "Java",
+      "question": "Which type casting happens automatically?",
+      "options": ["Narrowing", "Explicit", "Widening", "Manual"],
+      "answer": 2,
+      "explanation": "Widening casting converts smaller data types into larger compatible target types automatically.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q31",
+      "topic": "Web",
+      "question": "What does HTML stand for?",
+      "options": ["Hyper Text Markup Language", "High Text Machine Language", "Hyperlink Text Mark Language", "Home Tool Markup Language"],
+      "answer": 0,
+      "explanation": "HTML stands for Hyper Text Markup Language.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q32",
+      "topic": "Web",
+      "question": "Which HTML tag creates a hyperlink?",
+      "options": ["<link>", "<a>", "<href>", "<url>"],
+      "answer": 1,
+      "explanation": "Anchor <a> tags instantiate document hyperlinks.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q33",
+      "topic": "Web",
+      "question": "Which tag is used to insert an image?",
+      "options": ["<image>", "<img>", "<src>", "<picture>"],
+      "answer": 1,
+      "explanation": "<img> embeds image assets into pages.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q34",
+      "topic": "Web",
+      "question": "Which tag creates an ordered list?",
+      "options": ["<ul>", "<ol>", "<li>", "<list>"],
+      "answer": 1,
+      "explanation": "<ol> creates numbered ordered lists.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q35",
+      "topic": "Web",
+      "question": "Which HTML tag creates a checkbox?",
+      "options": ["<input type=\"check\">", "<checkbox>", "<input type=\"checkbox\">", "<check>"],
+      "answer": 2,
+      "explanation": "<input type=\"checkbox\"> renders standard checkboxes.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q36",
+      "topic": "Web",
+      "question": "Which HTML element is block-level?",
+      "options": ["<span>", "<b>", "<i>", "<div>"],
+      "answer": 3,
+      "explanation": "<div> elements take full available width and break onto new lines.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q37",
+      "topic": "Web",
+      "question": "What does CSS stand for?",
+      "options": ["Cascading Style Sheets", "Computer Style Sheets", "Creative Style System", "Color Style Syntax"],
+      "answer": 0,
+      "explanation": "CSS stands for Cascading Style Sheets.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q38",
+      "topic": "Web",
+      "question": "Which CSS property changes text color?",
+      "options": ["background", "font-style", "color", "align"],
+      "answer": 2,
+      "explanation": "The 'color' property sets text foreground color.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q39",
+      "topic": "Web",
+      "question": "Which CSS property hides an element but keeps space?",
+      "options": ["display: none", "visibility: hidden", "opacity: 0", "overflow: hidden"],
+      "answer": 1,
+      "explanation": "visibility: hidden hides rendering while preserving box layout geometry.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q40",
+      "topic": "Web",
+      "question": "Which CSS position is default?",
+      "options": ["absolute", "relative", "fixed", "static"],
+      "answer": 3,
+      "explanation": "HTML elements default to static positioning.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q41",
+      "topic": "Web",
+      "question": "Which symbol selects an ID in CSS?",
+      "options": [".", "#", "*", "&"],
+      "answer": 1,
+      "explanation": "The '#' character prefix specifies ID selectors.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q42",
+      "topic": "Web",
+      "question": "Which symbol selects a class?",
+      "options": ["#", "*", ".", "@"],
+      "answer": 2,
+      "explanation": "The '.' character prefix specifies class selectors.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q43",
+      "topic": "Web",
+      "question": "Which tag is used for external CSS?",
+      "options": ["<css>", "<style>", "<link>", "<script>"],
+      "answer": 2,
+      "explanation": "<link rel=\"stylesheet\"> imports external stylesheets.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q44",
+      "topic": "Web",
+      "question": "Which property changes font size?",
+      "options": ["text-size", "font-size", "size", "font"],
+      "answer": 1,
+      "explanation": "font-size dictates text sizing.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q45",
+      "topic": "Web",
+      "question": "Which unit is relative?",
+      "options": ["px", "em", "cm", "mm"],
+      "answer": 1,
+      "explanation": "'em' units scale dynamically relative to font sizes.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q46",
+      "topic": "Web",
+      "question": "Which JavaScript keyword declares a variable?",
+      "options": ["int", "var", "string", "let"],
+      "answer": 1,
+      "explanation": "var and let declare JS variables (var is classic function scope).",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q47",
+      "topic": "Web",
+      "question": "Which operator compares value and type?",
+      "options": ["==", "=", "===", "!="],
+      "answer": 2,
+      "explanation": "Strict equality '===' verifies value and type identity without type coercion.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q48",
+      "topic": "Web",
+      "question": "How do you write a comment in JavaScript?",
+      "options": ["<!-- -->", "//", "/* */", "##"],
+      "answer": 1,
+      "explanation": "'//' starts single-line comments in JavaScript.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q49",
+      "topic": "Web",
+      "question": "Which function outputs to console?",
+      "options": ["print()", "echo()", "console.log()", "log.print()"],
+      "answer": 2,
+      "explanation": "console.log() writes output messages to runtime diagnostic logs.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q50",
+      "topic": "Web",
+      "question": "Which loop runs at least once?",
+      "options": ["for", "while", "do-while", "foreach"],
+      "answer": 2,
+      "explanation": "do-while loops execute body statements before testing conditions.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q51",
+      "topic": "Web",
+      "question": "Which event occurs when a button is clicked?",
+      "options": ["onchange", "onhover", "onclick", "onpress"],
+      "answer": 2,
+      "explanation": "The onclick event handler captures mouse click events on HTML elements.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q52",
+      "topic": "SQL",
+      "question": "What does SQL stand for?",
+      "options": ["Structured Query Language", "Sequential Query Language", "Simple Question Language", "System Query Logic"],
+      "answer": 0,
+      "explanation": "SQL stands for Structured Query Language.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q53",
+      "topic": "SQL",
+      "question": "Which command retrieves data?",
+      "options": ["GET", "FETCH", "SELECT", "SHOW"],
+      "answer": 2,
+      "explanation": "SELECT queries database tables to return data rows.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q54",
+      "topic": "SQL",
+      "question": "Which clause filters rows?",
+      "options": ["GROUP BY", "ORDER BY", "WHERE", "HAVING"],
+      "answer": 2,
+      "explanation": "WHERE filters dataset records prior to grouping.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q55",
+      "topic": "SQL",
+      "question": "Which keyword sorts results?",
+      "options": ["ALIGN", "SORT", "ORDER BY", "GROUP"],
+      "answer": 2,
+      "explanation": "ORDER BY arranges return records in defined sequence.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q56",
+      "topic": "SQL",
+      "question": "Which function returns number of rows?",
+      "options": ["SUM()", "AVG()", "COUNT()", "MAX()"],
+      "answer": 2,
+      "explanation": "COUNT() tallies the number of rows matching query criteria.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q57",
+      "topic": "SQL",
+      "question": "Which command removes all rows but keeps table structure?",
+      "options": ["DELETE", "DROP", "REMOVE", "TRUNCATE"],
+      "answer": 3,
+      "explanation": "TRUNCATE clears table row storage pages rapidly while leaving table schema intact.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q58",
+      "topic": "SQL",
+      "question": "Which SQL constraint ensures unique values?",
+      "options": ["PRIMARY KEY", "UNIQUE", "FOREIGN KEY", "CHECK"],
+      "answer": 1,
+      "explanation": "UNIQUE prevents duplicated data entries within a table column.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q59",
+      "topic": "SQL",
+      "question": "Which clause groups rows?",
+      "options": ["GROUP BY", "ORDER BY", "WHERE", "JOIN"],
+      "answer": 0,
+      "explanation": "GROUP BY aggregates rows sharing common column values.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q60",
+      "topic": "SQL",
+      "question": "Which join returns matching rows only?",
+      "options": ["LEFT JOIN", "RIGHT JOIN", "FULL JOIN", "INNER JOIN"],
+      "answer": 3,
+      "explanation": "INNER JOIN filters out rows that lack matching key records in both join tables.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q61",
+      "topic": "SQL",
+      "question": "Which statement deletes specific rows?",
+      "options": ["DROP", "DELETE", "REMOVE", "TRUNCATE"],
+      "answer": 1,
+      "explanation": "DELETE removes specific table rows subject to WHERE filter conditions.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "ai-suggested"
+    },
+    {
+      "id": "q62",
+      "topic": "SQL",
+      "question": "Which clause is used to filter records in a SQL query?",
+      "options": ["FILTER", "WHERE", "HAVING", "CONDITION"],
+      "answer": 1,
+      "explanation": "Filters rows prior to grouping or aggregation.",
+      "optionExplanations": [
+        null,
+        null,
+        "Used specifically to filter aggregated group results after GROUP BY.",
+        "Non-existent SQL row filter keywords."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q63",
+      "topic": "SQL",
+      "question": "What does the INSERT INTO statement do?",
+      "options": [
+        "Updates existing records",
+        "Adds new records to a table",
+        "Creates a new table",
+        "Deletes records from a table"
+      ],
+      "answer": 1,
+      "explanation": "Appends new rows into specified target database table.",
+      "optionExplanations": [
+        "Performed via SQL UPDATE.",
+        null,
+        "Performed via SQL CREATE TABLE.",
+        "Performed via SQL DELETE FROM."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q64",
+      "topic": "SQL",
+      "question": "Which SQL keyword is used to sort the result set?",
+      "options": ["SORT BY", "ORDER BY", "ARRANGE BY", "GROUP BY"],
+      "answer": 1,
+      "explanation": "Orders query output ascending (`ASC`) or descending (`DESC`).",
+      "optionExplanations": [
+        null,
+        null,
+        "Invalid SQL keywords.",
+        "Aggregates records into summary rows."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q65",
+      "topic": "SQL",
+      "question": "What is the purpose of the GROUP BY clause?",
+      "options": [
+        "To group rows that have the same values in specified columns into summary rows",
+        "To select unique records",
+        "To order the results alphabetically",
+        "To join two tables together"
+      ],
+      "answer": 0,
+      "explanation": "Aggregates data across identical column values for functions like `SUM()`, `COUNT()`.",
+      "optionExplanations": [
+        null,
+        "Done using SELECT DISTINCT.",
+        "Done using ORDER BY.",
+        "Done using JOIN clauses."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q66",
+      "topic": "SQL",
+      "question": "Which type of join returns all records when there is a match in either the left or right table?",
+      "options": ["INNER JOIN", "LEFT JOIN", "RIGHT JOIN", "FULL OUTER JOIN"],
+      "answer": 3,
+      "explanation": "Retains all records from both tables, filling unmatched sides with NULLs.",
+      "optionExplanations": [
+        "Returns matching records in both tables only.",
+        "Returns all left table records and matching right table records.",
+        "Returns all right table records and matching left table records.",
+        null
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q67",
+      "topic": "SQL",
+      "question": "Which SQL function is used to count the number of rows?",
+      "options": ["COUNT()", "SUM()", "TOTAL()", "NUMBER()"],
+      "answer": 0,
+      "explanation": "Aggregate function counting total dataset records matching query criteria.",
+      "optionExplanations": [
+        null,
+        "Calculates total numeric sum of values in a column.",
+        null,
+        "Non-existent standard SQL functions."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q68",
+      "topic": "SQL",
+      "question": "What does the DELETE statement do?",
+      "options": [
+        "Removes the table structure",
+        "Deletes the database",
+        "Removes rows from a table",
+        "Erases specific columns"
+      ],
+      "answer": 2,
+      "explanation": "Removes specific data rows matching WHERE filters.",
+      "optionExplanations": [
+        "Removes table structure: Done via DROP TABLE.",
+        "Deletes database: Done via DROP DATABASE.",
+        null,
+        "Erases specific columns: Done via ALTER TABLE DROP COLUMN."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q69",
+      "topic": "SQL",
+      "question": "Which constraint ensures that a column cannot have NULL values?",
+      "options": ["NOT NULL", "UNIQUE", "PRIMARY KEY", "FOREIGN KEY"],
+      "answer": 0,
+      "explanation": "Explicitly restricts a column from storing missing/NULL values.",
+      "optionExplanations": [
+        null,
+        "Prevents duplicates, but allows NULL entries.",
+        "Combines UNIQUE and NOT NULL, but specific single column nullability constraint keyword is `NOT NULL`.",
+        "Enforces referential integrity linking to another table."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q70",
+      "topic": "SQL",
+      "question": "What is the correct syntax to update a record in a table?",
+      "options": [
+        "UPDATE table_name SET column1 = value1 WHERE condition;",
+        "MODIFY table_name SET column1 = value1;",
+        "EDIT table_name COLUMN column1 value1;",
+        "SAVE table_name SET column1 = value1;"
+      ],
+      "answer": 0,
+      "explanation": "Standard SQL DML `UPDATE table SET column = value WHERE condition;`.",
+      "optionExplanations": [
+        null,
+        null,
+        null,
+        "Invalid SQL keywords (`MODIFY`, `EDIT`, `SAVE` are not DML table update statements)."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q71",
+      "topic": "Networking",
+      "question": "Which TCP flag is used to gracefully terminate a connection?",
+      "options": ["SYN", "FIN", "RST", "ACK"],
+      "answer": 1,
+      "explanation": "Finish flag requests graceful close of connection stream.",
+      "optionExplanations": [
+        "Synchronize flag used to initiate connections (3-way handshake).",
+        null,
+        "Reset flag aborts connections immediately due to errors.",
+        "Acknowledgment flag confirming data packet receipt."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q72",
+      "topic": "Networking",
+      "question": "The default subnet mask for a Class C network is:",
+      "options": ["255.0.0.0", "255.255.0.0", "255.255.255.0", "255.255.255.255"],
+      "answer": 2,
+      "explanation": "Class C allocates 24 network bits (/24) and 8 host bits.",
+      "optionExplanations": [
+        "Class A default mask (/8).",
+        "Class B default mask (/16).",
+        null,
+        "Single host broadcast/loopback mask (/32)."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q73",
+      "topic": "Networking",
+      "question": "Which port number is officially assigned to the Simple Mail Transfer Protocol (SMTP)?",
+      "options": ["20", "25", "53", "110"],
+      "answer": 1,
+      "explanation": "Default plain text port for SMTP email routing.",
+      "optionExplanations": [
+        "FTP Data Transfer port.",
+        null,
+        "DNS service port.",
+        "POP3 incoming mail port."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q74",
+      "topic": "Networking",
+      "question": "In the OSI model, which layer provides routing and logical addressing?",
+      "options": ["Data Link layer", "Network layer", "Transport layer", "Session layer"],
+      "answer": 1,
+      "explanation": "Network layer (Layer 3) — Manages IP logical addressing and packet routing.",
+      "optionExplanations": [
+        "Layer 2, manages physical MAC addresses and frame switching.",
+        null,
+        "Layer 4, manages end-to-end ports and connection reliability (TCP/UDP).",
+        "Layer 5, manages active communication sessions."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q75",
+      "topic": "Networking",
+      "question": "A MAC address is 48 bits long. How many hexadecimal digits are required to represent it?",
+      "options": ["12", "16", "24", "48"],
+      "answer": 0,
+      "explanation": "12 digits — Each hex digit represents 4 bits. `48 bits / 4 bits = 12` hex digits (e.g. `00:1A:2B:3C:4D:5E`).",
+      "optionExplanations": [
+        null,
+        "Number of hex digits in 64-bit address.",
+        "Total bits in Organizationally Unique Identifier (OUI) half.",
+        "Total length in bits, not hex characters."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q76",
+      "topic": "Networking",
+      "question": "Which of the following IP addresses is a broadcast address for the subnet 192.168.10.0/24?",
+      "options": ["192.168.10.0", "192.168.10.255", "192.168.10.1", "192.168.9.255"],
+      "answer": 1,
+      "explanation": "Last address in a /24 subnet is reserved for broadcast messaging.",
+      "optionExplanations": [
+        "Network ID address.",
+        null,
+        "Typically assigned as router gateway IP.",
+        "Broadcast address for subnet 192.168.9.0/24."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q77",
+      "topic": "Networking",
+      "question": "The TCP/IP model's Application layer corresponds to which layers of the OSI model?",
+      "options": [
+        "Only OSI Application layer",
+        "OSI Application, Presentation, and Session layers",
+        "OSI Transport and Application layers",
+        "OSI Network and Data Link layers"
+      ],
+      "answer": 1,
+      "explanation": "OSI Layers 5, 6, and 7 (Session, Presentation, Application) are merged into the single TCP/IP Application layer.",
+      "optionExplanations": [
+        null,
+        null,
+        null,
+        "Incorrect OSI-to-TCP/IP model mappings."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q78",
+      "topic": "Networking",
+      "question": "Which well-known port is used by the Telnet protocol?",
+      "options": ["23", "21", "22", "25"],
+      "answer": 0,
+      "explanation": "Port 23 — Assigned default port for unencrypted Telnet CLI sessions.",
+      "optionExplanations": [
+        null,
+        "FTP Control command port.",
+        "Encrypted SSH terminal session port.",
+        "SMTP email service port."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q79",
+      "topic": "Networking",
+      "question": "What does the \"/16\" notation indicate in the IPv4 address 172.16.0.0/16?",
+      "options": [
+        "16 host bits are available",
+        "The subnet mask is 255.255.0.0",
+        "The network contains 16 subnets",
+        "The address is a /16-bit IPv6 address"
+      ],
+      "answer": 1,
+      "explanation": "The subnet mask is 255.255.0.0 — CIDR prefix length specifies 16 leading 1-bits in mask (255.255.0.0).",
+      "optionExplanations": [
+        "While 16 bits remain for hosts (`32 - 16 = 16`), `/16` explicitly specifies network bits.",
+        null,
+        null,
+        "Incorrect interpretations of CIDR subnet notation."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q80",
+      "topic": "Networking",
+      "question": "Which layer of the OSI model is responsible for error detection using CRC?",
+      "options": ["Physical layer", "Data Link layer", "Network layer", "Transport layer"],
+      "answer": 1,
+      "explanation": "Data Link layer (Layer 2) — Appends Cyclic Redundancy Check (CRC) to Frame Check Sequence (FCS) trailers.",
+      "optionExplanations": [
+        "Transmits raw bits over cables without frame checking.",
+        null,
+        "Uses IP header checksums, not CRC frame trailers.",
+        "Uses TCP segment checksums."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q81",
+      "topic": "Networking",
+      "question": "In Ethernet, what is the purpose of the frame check sequence (FCS)?",
+      "options": [
+        "Identify the source MAC address",
+        "Detect transmission errors",
+        "Indicate the frame's priority",
+        "Provide flow control"
+      ],
+      "answer": 1,
+      "explanation": "Detect transmission errors — Contains 4-byte CRC value to verify frame data corruption.",
+      "optionExplanations": [
+        "Identified by Ethernet Source Address header field.",
+        null,
+        "Controlled via 802.1Q VLAN tag priority flags.",
+        "Managed by TCP or 802.3x flow control pause frames."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q82",
+      "topic": "Networking",
+      "question": "Which of the following is a reserved/well-known port number?",
+      "options": ["1023", "1024", "49151", "65535"],
+      "answer": 0,
+      "explanation": "1023 — Well-known system ports range from 0 to 1023.",
+      "optionExplanations": [
+        null,
+        "Range 1024 to 49151 represents Registered User Ports.",
+        null,
+        "Dynamic/Private client ephemeral port ceiling."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q83",
+      "topic": "Networking",
+      "question": "An IPv4 address 10.0.0.0/8 belongs to which address class?",
+      "options": ["Class A", "Class B", "Class C", "Class D"],
+      "answer": 0,
+      "explanation": "Class A — First octet range 1 to 126 (10.x.x.x is private Class A space).",
+      "optionExplanations": [
+        null,
+        "First octet ranges from 128 to 191.",
+        "First octet ranges from 192 to 223.",
+        "Multicast address space ranging from 224 to 239."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q84",
+      "topic": "Networking",
+      "question": "Which protocol translates a domain name to an IP address?",
+      "options": ["DHCP", "ARP", "DNS", "FTP"],
+      "answer": 2,
+      "explanation": "DNS — Domain Name System resolves human domain names to IP addresses.",
+      "optionExplanations": [
+        "Dynamically assigns IP addresses to client hosts.",
+        "Resolves IP network addresses to local physical MAC hardware addresses.",
+        null,
+        "Protocol for transferring files between hosts."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q85",
+      "topic": "Networking",
+      "question": "Which statement about a subnet mask is TRUE?",
+      "options": [
+        "It can be larger than the IP address it masks.",
+        "It determines the number of possible subnets and hosts per subnet.",
+        "It is only used in IPv6 networks.",
+        "It is the same for every network regardless of size."
+      ],
+      "answer": 1,
+      "explanation": "Mask bit length splits IP into Network ID vs Host ID space.",
+      "optionExplanations": [
+        "Mask length is strictly identical (32 bits for IPv4).",
+        null,
+        "Subnet masks are foundational to IPv4 networks.",
+        "Subnet masks vary dynamically based on required network sizing."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q86",
+      "topic": "Networking",
+      "question": "Which TCP flag(s) are set in a packet that acknowledges receipt of data but does not contain data itself?",
+      "options": ["SYN", "FIN", "ACK", "RST"],
+      "answer": 2,
+      "explanation": "ACK — Pure Acknowledgment packet carrying ACK flag set.",
+      "optionExplanations": [
+        "Connection initiation request flag.",
+        "Graceful disconnect termination request flag.",
+        null,
+        "Emergency connection reset flag."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q87",
+      "topic": "Networking",
+      "question": "The term \"port forwarding\" is most closely associated with which device?",
+      "options": ["Switch", "Router", "Hub", "Bridge"],
+      "answer": 1,
+      "explanation": "Router — NAT routers forward external WAN port traffic to internal LAN IP ports.",
+      "optionExplanations": [
+        "Layer 2 device that forwards frames based on MAC addresses.",
+        null,
+        "Layer 1 multiport repeater with no routing capability.",
+        "Layer 2 device connecting network segments."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q88",
+      "topic": "Networking",
+      "question": "Which layer of the OSI model is responsible for end-to-end encryption and decryption (e.g., SSL/TLS)?",
+      "options": ["Presentation layer", "Session layer", "Transport layer", "Application layer"],
+      "answer": 0,
+      "explanation": "Presentation layer (Layer 6) — Handles data formatting, syntax translation, compression, and encryption/decryption.",
+      "optionExplanations": [
+        null,
+        "Establishes, maintains, and terminates application dialog sessions.",
+        "Handles segmentation, flow control, and reliable delivery (TCP/UDP).",
+        "Provides network interfaces directly for end-user software applications."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q89",
+      "topic": "Networking",
+      "question": "A device with MAC address 00-1A-2B-3C-4D-5E receives a frame addressed to FF-FF-FF-FF-FF-FF. What type of frame is this?",
+      "options": ["Unicast", "Multicast", "Broadcast", "Anycast"],
+      "answer": 2,
+      "explanation": "Broadcast — `FF-FF-FF-FF-FF-FF` is the universal Layer 2 Ethernet broadcast address targeting all hosts.",
+      "optionExplanations": [
+        "Frame addressed to one specific individual host MAC.",
+        "Frame addressed to a subscribed group (first byte LSB set to 1).",
+        null,
+        "Routing technique delivering packets to nearest destination in group."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q90",
+      "topic": "Networking",
+      "question": "Which of the following best describes the function of the Internet layer in the TCP/IP model?",
+      "options": [
+        "Provides physical transmission of bits",
+        "Handles logical addressing and routing of packets",
+        "Manages end-to-end reliability and flow control",
+        "Offers application-specific services like email and web browsing"
+      ],
+      "answer": 1,
+      "explanation": "Corresponds to OSI Layer 3 (Network Layer), responsible for IP addressing and packet routing across networks.",
+      "optionExplanations": [
+        "Function of Network Access / Physical layer.",
+        null,
+        "Function of Transport layer (TCP).",
+        "Function of Application layer."
+      ],
+      "answerSource": "pdf"
+    }
+  ]
+}

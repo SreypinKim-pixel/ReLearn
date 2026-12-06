@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Relearn My Mistakes — ReLearn</title>
+  <meta name="description" content="Review questions you answered incorrectly, read explanations, and practice again." />
+  <link rel="icon" href="/assets/images/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+  <link rel="stylesheet" href="/css/pages.css" />
+</head>
+<body data-page="relearn">
+  <div id="site-header"></div>
+
+  <main class="page-section">
+    <div class="container">
+      <div class="page-header">
+        <div>
+          <span class="page-badge">Mistake Review</span>
+          <h1>Relearn My Mistakes</h1>
+          <p class="lead">Every question you miss in a quiz is saved here. Review the explanation and practice again until it clicks.</p>
+        </div>
+        <a class="btn btn-ghost" href="/pages/quizzes.html">Choose a Quiz</a>
+      </div>
+
+      <div id="mistakes-summary"></div>
+
+      <div class="filter-bar" id="mistakes-filter-bar" hidden>
+        <div class="filter-tabs" id="mistake-filters" role="group" aria-label="Filter mistakes">
+          <button type="button" class="filter-tab active" data-filter="needs-review">Needs Review</button>
+          <button type="button" class="filter-tab" data-filter="improved">Improved</button>
+          <button type="button" class="filter-tab" data-filter="all">All Mistakes</button>
+        </div>
+      </div>
+
+      <div id="mistakes-container" aria-live="polite"></div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script type="module" src="/js/main.js"></script>
+  <script type="module" src="/js/pages/relearn.js"></script>
+</body>
+</html>

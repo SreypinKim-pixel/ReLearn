@@ -1,0 +1,66 @@
+{
+  "id": "quiz-2",
+  "title": "Quiz 2: JavaScript Essentials",
+  "subject": "Programming",
+  "difficulty": "Beginner",
+  "questions": [
+    {
+      "id": "q1",
+      "topic": "Variables",
+      "question": "Which keyword declares a variable whose binding cannot be reassigned?",
+      "options": ["var", "let", "const", "static"],
+      "correctIndex": 2,
+      "explanation": "const creates a read-only reference to a value, preventing reassignment of the variable name."
+    },
+    {
+      "id": "q2",
+      "topic": "Arrays",
+      "question": "Which Array method creates a new array containing only elements that pass a test function?",
+      "options": ["map()", "filter()", "forEach()", "reduce()"],
+      "correctIndex": 1,
+      "explanation": "Array.prototype.filter() returns a shallow copy containing elements for which the callback returns true."
+    },
+    {
+      "id": "q3",
+      "topic": "Equality",
+      "question": "What does the strict equality operator (===) check compared to (==)?",
+      "options": [
+        "It converts both values to strings first",
+        "It checks both value and type without type coercion",
+        "It only works on numbers",
+        "It compares memory addresses for primitives"
+      ],
+      "correctIndex": 1,
+      "explanation": "=== compares both value and data type directly without implicit type conversion."
+    },
+    {
+      "id": "q4",
+      "topic": "DOM Manipulation",
+      "question": "Which method attaches an event handler to an HTML element without overwriting existing handlers?",
+      "options": ["element.on()", "element.addEventListener()", "element.attach()", "document.listen()"],
+      "correctIndex": 1,
+      "explanation": "addEventListener() registers a callback for an event type and allows multiple listeners on the same element."
+    },
+    {
+      "id": "q5",
+      "topic": "JSON",
+      "question": "Which JavaScript method converts a JSON string into a JavaScript object?",
+      "options": ["JSON.stringify()", "JSON.parse()", "JSON.decode()", "Object.fromJSON()"],
+      "correctIndex": 1,
+      "explanation": "JSON.parse() parses a JSON string into a JavaScript value or object, while JSON.stringify() converts an object into a JSON string."
+    },
+    {
+      "id": "q6",
+      "topic": "Async JavaScript",
+      "question": "What does the await keyword do inside an async function?",
+      "options": [
+        "Blocks the entire browser UI thread",
+        "Pauses execution of the async function until the Promise settles",
+        "Converts a synchronous loop into parallel threads",
+        "Retries failed network requests automatically"
+      ],
+      "correctIndex": 1,
+      "explanation": "await suspends execution inside that async function until the Promise resolves or rejects, without freezing the browser."
+    }
+  ]
+}

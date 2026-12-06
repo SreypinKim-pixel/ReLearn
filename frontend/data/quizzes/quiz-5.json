@@ -1,0 +1,56 @@
+{
+  "id": "quiz-5",
+  "title": "Quiz 5: Biology & Earth Science",
+  "subject": "Science",
+  "difficulty": "Beginner",
+  "questions": [
+    {
+      "id": "q1",
+      "topic": "Cell Biology",
+      "question": "Which organelle is primarily responsible for producing cellular energy (ATP) in eukaryotic cells?",
+      "options": ["Ribosome", "Mitochondrion", "Golgi apparatus", "Lysosome"],
+      "correctIndex": 1,
+      "explanation": "Mitochondria carry out cellular respiration to generate ATP, the cell's main energy currency."
+    },
+    {
+      "id": "q2",
+      "topic": "Photosynthesis",
+      "question": "Which gas do plants primarily absorb from the air during photosynthesis?",
+      "options": ["Nitrogen", "Oxygen", "Carbon dioxide", "Argon"],
+      "correctIndex": 2,
+      "explanation": "Plants take in carbon dioxide (CO₂) and water, using light energy to form glucose and release oxygen."
+    },
+    {
+      "id": "q3",
+      "topic": "Earth's Atmosphere",
+      "question": "Which gas makes up the largest percentage (~78%) of Earth's atmosphere?",
+      "options": ["Oxygen", "Nitrogen", "Carbon dioxide", "Water vapor"],
+      "correctIndex": 1,
+      "explanation": "Dry air in Earth's atmosphere is roughly 78% nitrogen, 21% oxygen, and 1% other gases."
+    },
+    {
+      "id": "q4",
+      "topic": "Water Cycle",
+      "question": "What is the process called when liquid water turns into water vapor?",
+      "options": ["Condensation", "Precipitation", "Evaporation", "Infiltration"],
+      "correctIndex": 2,
+      "explanation": "Evaporation occurs when liquid water absorbs heat energy and changes into gas (water vapor)."
+    },
+    {
+      "id": "q5",
+      "topic": "Ecology",
+      "question": "In a food chain, organisms that make their own food using sunlight are called:",
+      "options": ["Decomposers", "Producers", "Primary consumers", "Scavengers"],
+      "correctIndex": 1,
+      "explanation": "Producers (autotrophs), such as plants and algae, convert solar energy into chemical energy."
+    },
+    {
+      "id": "q6",
+      "topic": "Genetics",
+      "question": "What molecule carries genetic instructions in most living organisms?",
+      "options": ["Glucose", "DNA", "Hemoglobin", "Cellulose"],
+      "correctIndex": 1,
+      "explanation": "DNA (deoxyribonucleic acid) stores the hereditary genetic code for growth, development, and function."
+    }
+  ]
+}

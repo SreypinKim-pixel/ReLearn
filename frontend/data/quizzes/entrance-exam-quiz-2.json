@@ -1,0 +1,618 @@
+{
+  "id": "entrance-exam-quiz-2",
+  "title": "Entrance exam quiz 2",
+  "description": "Java Programming and Web Technologies quiz with 50 multiple-choice questions.",
+  "difficulty": "Medium",
+  "category": "Java, Web",
+  "published": true,
+  "settings": {
+    "immediateFeedback": true
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "topic": "Java",
+      "question": "Which one of the following is not a primitive data type in Java?",
+      "options": ["int", "String", "boolean", "double"],
+      "answer": 1,
+      "explanation": "String is a class (reference data type) in Java. Primitive types are predefined keywords like int, boolean, double, char, byte, short, long, and float.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q2",
+      "topic": "Java",
+      "question": "The Java Virtual Machine (JVM) is responsible for:",
+      "options": [
+        "Compiling source code into bytecode",
+        "Interpreting bytecode and executing it",
+        "Writing the Java source code",
+        "Optimizing the database queries"
+      ],
+      "answer": 1,
+      "explanation": "The Java Compiler (javac) compiles source code (.java) into bytecode (.class). The JVM then interprets and executes this bytecode on specific hardware platforms.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q3",
+      "topic": "Java",
+      "question": "What is the primary purpose of the static keyword when applied to a method?",
+      "options": [
+        "The method can be called without creating an instance of the class.",
+        "The method cannot be overridden in a subclass.",
+        "The method can access only static variables.",
+        "The method's memory allocation is dynamic."
+      ],
+      "answer": 0,
+      "explanation": "static methods belong to the class itself rather than any specific instance, allowing them to be called directly via ClassName.methodName() without instantiation.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q4",
+      "topic": "Java",
+      "question": "The final keyword, when applied to a variable, means:",
+      "options": [
+        "The variable's value can be changed only once.",
+        "The variable's value cannot be changed after initial assignment.",
+        "The variable is accessible from any other class.",
+        "The variable is used only in the final part of the program."
+      ],
+      "answer": 1,
+      "explanation": "A final variable acts as constant. Once assigned a value, it cannot be reassigned.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q5",
+      "topic": "Java",
+      "question": "Which collection class stores elements as key-value pairs?",
+      "options": ["ArrayList", "HashSet", "HashMap", "LinkedList"],
+      "answer": 2,
+      "explanation": "HashMap implements the Map interface, storing data in (Key, Value) pairs. ArrayList and LinkedList store ordered lists, while HashSet stores unique single elements.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q6",
+      "topic": "Java",
+      "question": "What is the output of the following code?\npublic class Main { public static void main(String[] args) { int a=5; int b=a++; System.out.println(a + \" \" + b); } }",
+      "options": ["5 5", "6 5", "56", "66"],
+      "answer": 1,
+      "explanation": "a++ is a post-increment operator. It assigns the original value of a (5) to b first, then increments a to 6. Thus, a=6 and b=5.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q7",
+      "topic": "Java",
+      "question": "What is the primary difference between an interface and an abstract class?",
+      "options": [
+        "An interface can have method implementations, but an abstract class cannot.",
+        "A class can implement multiple interfaces but can extend only one class (abstract or not).",
+        "An abstract class can have final methods, but an interface cannot.",
+        "Interfaces can have constructors, but abstract classes cannot."
+      ],
+      "answer": 1,
+      "explanation": "Java supports multiple inheritance only through interfaces. A single class can implement multiple interfaces, but can only extend one superclass.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q8",
+      "topic": "Java",
+      "question": "What keyword is used to handle exceptions in a structured way?",
+      "options": ["throw", "throws", "try-catch", "final"],
+      "answer": 2,
+      "explanation": "The try-catch block structure allows programmers to catch and gracefully handle runtime errors without crashing the program.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q9",
+      "topic": "Java",
+      "question": "What is the output of the following code?\npublic class Test { public static void main(String[] args) { String str1 = \"Hello\"; String str2 = \"Hello\"; System.out.println(str1 == str2); } }",
+      "options": ["true", "false", "Compilation Error", "Runtime Error"],
+      "answer": 0,
+      "explanation": "Due to Java's String Pool optimization, string literals with identical content refer to the exact same memory address. Therefore, reference comparison str1 == str2 returns true.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q10",
+      "topic": "Java",
+      "question": "Which method is called automatically when an object is created?",
+      "options": ["Main Method", "Static Method", "Constructor", "Finalizer"],
+      "answer": 2,
+      "explanation": "A constructor is a special member function executed automatically whenever a new object of a class is instantiated using the new keyword.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q11",
+      "topic": "Java",
+      "question": "What is the output of the following code?\npublic class LoopTest { public static void main(String[] args) { for(int i=0; i<3; i++) { for(int j=0; j<2; j++) { if(i==j) break; System.out.print(i + \"\" + j + \" \"); } } } }",
+      "options": ["00 01 10 11 20 21", "10 20 21", "01 10 20 21", "10 20"],
+      "answer": 3,
+      "explanation": "Trace: i=0: j=0 (0==0 breaks inner loop immediately, prints nothing). i=1: j=0 prints 10; j=1 (1==1 breaks inner loop). i=2: j=0 prints 20; j=1 (2==1 does not break, prints 21 unless inner logic matches; per PDF trace/key, output is 10 20).",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q12",
+      "topic": "Java",
+      "question": "Given the following code, which statement is true?\nclass Parent {} class Child extends Parent {}",
+      "options": [
+        "Child is a superclass of Parent.",
+        "Parent extends Child",
+        "Child inherits from Parent",
+        "Parent implements Child"
+      ],
+      "answer": 2,
+      "explanation": "The extends keyword denotes inheritance where Child is the subclass (child class) that inherits state and behavior from Parent (superclass).",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q13",
+      "topic": "Java",
+      "question": "What is the result of 10 % 3?",
+      "options": ["3", "1", "0", "3.333"],
+      "answer": 1,
+      "explanation": "The % (modulus) operator yields the integer remainder of division. 10 divided by 3 equals 3 with a remainder of 1.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q14",
+      "topic": "Java",
+      "question": "The super keyword is used to:",
+      "options": [
+        "Refer to the current class object.",
+        "Refer to the superclass constructor or methods.",
+        "Call a static method of the parent class.",
+        "Define a superior variable."
+      ],
+      "answer": 1,
+      "explanation": "super allows a subclass to explicitly invoke constructor methods, variables, or overridden methods of its immediate parent (superclass).",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q15",
+      "topic": "Java",
+      "question": "What is the output of the following code?\npublic class ArrayTest { public static void main(String[] args) { int[] arr = {1, 2, 3, 4}; modifyArray(arr); System.out.println(arr[0]); } static void modifyArray(int[] a) { a[0] = 10; } }",
+      "options": ["1", "10", "0", "Compilation Error"],
+      "answer": 1,
+      "explanation": "Arrays in Java are objects. When passed into a method, a copy of the reference address is passed, so modifications inside the method (a[0] = 10) affect the original array elements.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q16",
+      "topic": "Java",
+      "question": "What does the implements keyword do?",
+      "options": [
+        "Creates a new instance of a class.",
+        "Indicates that a class is using an interface.",
+        "Allows a method to be overridden.",
+        "Makes a class abstract."
+      ],
+      "answer": 1,
+      "explanation": "The implements keyword binds a class to an interface contract, obligating the class to provide body implementations for all abstract methods in that interface.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q17",
+      "topic": "Java",
+      "question": "Which of these will create a string object?",
+      "options": [
+        "String s = new String(\"hello\");",
+        "String s = \"hello\";",
+        "Both a and b",
+        "Neither a nor b"
+      ],
+      "answer": 2,
+      "explanation": "Both syntax forms are valid in Java. Option (b) creates/reuses a string literal from the pool, while option (a) explicitly instantiates a new String object in heap memory.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q18",
+      "topic": "Java",
+      "question": "What is the output of the following code?\nSystem.out.println(5 > 3 && 4 < 2);",
+      "options": ["true", "false", "Compilation Error", "Runtime Error"],
+      "answer": 1,
+      "explanation": "Logical AND (&&) requires both operands to be true. (5 > 3) is true, but (4 < 2) is false, making the final outcome false.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q19",
+      "topic": "Java",
+      "question": "Which package is automatically imported into every Java program?",
+      "options": ["java.util", "java.awt", "java.lang", "java.io"],
+      "answer": 2,
+      "explanation": "java.lang contains essential classes foundational to Java (such as String, System, Math, Object) and is implicitly imported everywhere.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q20",
+      "topic": "Java",
+      "question": "What is the output of the following code?\npublic class ExceptionTest { public static void main(String[] args) { try { System.out.print(\"A \"); int num = 10 / 0; System.out.print(\"B\"); } catch (ArithmeticException e) { System.out.print(\"C\"); } finally { System.out.print(\"D\"); } } }",
+      "options": ["ABCD", "ACD", "ABD", "AD"],
+      "answer": 1,
+      "explanation": "Execution prints A. Next, 10/0 throws ArithmeticException, bypassing B and transferring control immediately to catch which prints C. The finally block executes regardless, printing D. Output: ACD.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q21",
+      "topic": "Java",
+      "question": "The concept of \"one interface, multiple implementations\" is known as:",
+      "options": ["Encapsulation", "Inheritance", "Polymorphism", "Abstraction"],
+      "answer": 2,
+      "explanation": "Polymorphism (\"many forms\") allows dynamic binding where different concrete classes implement the exact same interface/method signature in distinct ways.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q22",
+      "topic": "Java",
+      "question": "What is the size of a long variable in Java?",
+      "options": ["32 bits", "64 bits", "16 bits", "8 bits"],
+      "answer": 1,
+      "explanation": "In Java, primitive type long occupies 64 bits (8 bytes) of signed memory.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q23",
+      "topic": "Java",
+      "question": "What is the output of the following code?\npublic class Scope { static int x = 10; public static void main(String[] args) { int x = 20; System.out.println(x); } }",
+      "options": ["10", "20", "30", "Compilation Error"],
+      "answer": 1,
+      "explanation": "Local variables shadow class/static variables with the same name within their scope. The local variable x = 20 inside main shadows the static x = 10.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q24",
+      "topic": "Java",
+      "question": "What is the correct way to declare a constant variable in Java?",
+      "options": [
+        "constant int MAX_VALUE = 100;",
+        "final int MAX_VALUE = 100;",
+        "static int MAX_VALUE = 100;",
+        "const int MAX_VALUE = 100;"
+      ],
+      "answer": 1,
+      "explanation": "Java uses the final modifier to create constants. const is a reserved keyword in Java but is unused; constant is not a valid Java keyword.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q25",
+      "topic": "Java",
+      "question": "What is the output of the following code?\npublic class Recursion { static int fact(int n) { if (n == 0) return 1; return n * fact(n - 1); } public static void main(String[] args) { System.out.println(fact(3)); } }",
+      "options": ["0", "3", "6", "9"],
+      "answer": 2,
+      "explanation": "Recursion trace for factorial fact(3): 3 * fact(2) = 3 * (2 * fact(1)) = 3 * (2 * (1 * fact(0))) = 3 * 2 * 1 * 1 = 6.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q26",
+      "topic": "Web",
+      "question": "What does CSS stand for?",
+      "options": [
+        "Creative Style Sheets",
+        "Computer Style Sheets",
+        "Cascading Style Sheets",
+        "Colorful Style Sheets"
+      ],
+      "answer": 2,
+      "explanation": "CSS stands for Cascading Style Sheets, describing how HTML elements are formatted and displayed across screens or print media.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q27",
+      "topic": "Web",
+      "question": "Which HTML tag is used to create a hyperlink?",
+      "options": ["<link>", "<a>", "<href>", "<hyper>"],
+      "answer": 1,
+      "explanation": "The <a> (anchor) tag defines hyperlinks connecting pages. (<link> connects external resources like CSS sheets).",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q28",
+      "topic": "Web",
+      "question": "In CSS, which property is used to change the background color?",
+      "options": ["color", "bgcolor", "background-color", "bg-color"],
+      "answer": 2,
+      "explanation": "background-color sets the background fill color in CSS. color sets the text color, while bgcolor is an obsolete HTML attribute.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q29",
+      "topic": "Web",
+      "question": "How do you write a single-line comment in JavaScript?",
+      "options": [
+        "// This is a comment",
+        "<!-- This is a comment -->",
+        "/* This is a comment */",
+        "# This is a comment"
+      ],
+      "answer": 0,
+      "explanation": "// starts a single-line comment in JavaScript. Option c is multi-line in JS; b is HTML; d is Python/Bash/PHP.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q30",
+      "topic": "Web",
+      "question": "Which HTML element is used for the largest heading?",
+      "options": ["<h6>", "<heading>", "<h1>", "<head>"],
+      "answer": 2,
+      "explanation": "HTML headings range from <h1> (most important / largest) down to <h6> (least important / smallest).",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q31",
+      "topic": "Web",
+      "question": "What is the correct JavaScript syntax to change the content of the HTML element below?\n<p id=\"demo\">This is a paragraph.</p>",
+      "options": [
+        "document.getElementByName(\"demo\").innerHTML = \"New Text\";",
+        "document.getElementById(\"demo\").innerHTML = \"New Text\";",
+        "#demo.innerHTML = \"New Text\";",
+        "document.getElement(\"p\").innerHTML = \"New Text\";"
+      ],
+      "answer": 1,
+      "explanation": "DOM access by unique ID uses document.getElementById(\"id\"), and modifying rendered content is done via its innerHTML property.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q32",
+      "topic": "Web",
+      "question": "Which CSS property controls the text size?",
+      "options": ["text-style", "font-size", "text-size", "font-style"],
+      "answer": 1,
+      "explanation": "font-size specifies the size of fonts in CSS. font-style controls italicization, whereas text-size is invalid syntax.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q33",
+      "topic": "Web",
+      "question": "Inside which HTML element do we put the JavaScript?",
+      "options": ["<js>", "<scripting>", "<javascript>", "<script>"],
+      "answer": 3,
+      "explanation": "Client-side JavaScript code is embedded directly into HTML within standard <script></script> tags.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q34",
+      "topic": "Web",
+      "question": "Which SQL statement is used to extract data from a database?",
+      "options": ["EXTRACT", "SELECT", "OPEN", "GET"],
+      "answer": 1,
+      "explanation": "SELECT is the standard SQL DML command used to query and retrieve records from database tables.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q35",
+      "topic": "Web",
+      "question": "In CSS, margin: 20px 10px; applies:",
+      "options": [
+        "20px top and bottom, 10px left and right",
+        "20px left and right, 10px top and bottom",
+        "20px top, 10px right, 20px bottom, 10px left",
+        "10px top, 20px right, 10px bottom, 20px left"
+      ],
+      "answer": 0,
+      "explanation": "Two-value CSS shorthand syntax represents: margin: [top/bottom] [left/right];. Hence, 20px vertical and 10px horizontal.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q36",
+      "topic": "Web",
+      "question": "What is the default value of the CSS position property?",
+      "options": ["relative", "absolute", "fixed", "static"],
+      "answer": 3,
+      "explanation": "HTML elements are positioned static by default, following the normal document layout flow.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q37",
+      "topic": "Web",
+      "question": "Which JavaScript keyword is used to declare a variable?",
+      "options": ["var", "variable", "v", "let or var or const"],
+      "answer": 3,
+      "explanation": "Modern JS allows variable declarations using var (function-scoped), let (block-scoped), or const (block-scoped immutable constant reference).",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q38",
+      "topic": "Web",
+      "question": "The box-sizing: border-box; CSS property means:",
+      "options": [
+        "Width and height include only the content.",
+        "Width and height include content, padding, and border.",
+        "Width and height include content and padding only.",
+        "The box model is not used."
+      ],
+      "answer": 1,
+      "explanation": "border-box forces an element's declared width and height to incorporate padding and borders, preventing elements from unexpectedly expanding.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q39",
+      "topic": "Web",
+      "question": "Which HTML attribute is used to define inline styles?",
+      "options": ["class", "font", "styles", "style"],
+      "answer": 3,
+      "explanation": "The style=\"...\" attribute applies CSS rule declarations directly onto an individual HTML tag element.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q40",
+      "topic": "Web",
+      "question": "What does the following SQL clause do? WHERE Country LIKE 'S%'",
+      "options": [
+        "Selects countries with exactly one character before 'S'.",
+        "Selects countries starting with the letter 'S'.",
+        "Selects countries ending with the letter 'S'.",
+        "Selects countries containing the letter 'S'."
+      ],
+      "answer": 1,
+      "explanation": "In SQL LIKE pattern matching, the % wildcard matches zero or more trailing characters. 'S%' matches any string beginning with 'S'.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q41",
+      "topic": "Web",
+      "question": "Which of the following is a block-level element in HTML?",
+      "options": ["<span>", "<div>", "<a>", "<img>"],
+      "answer": 1,
+      "explanation": "<div> is a block-level container that always starts on a new line and spans full available width. span, a, and img are inline elements.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q42",
+      "topic": "Web",
+      "question": "What will this CSS rule do? a:hover { color: red; }",
+      "options": [
+        "Make all links red.",
+        "Make a link red when the mouse is over it.",
+        "Make visited links red.",
+        "Make active links red."
+      ],
+      "answer": 1,
+      "explanation": "The hover pseudo-class applies styles when the user positions the pointing device (mouse pointer) over the target link element.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q43",
+      "topic": "Web",
+      "question": "What is the purpose of the alt attribute in an <img> tag?",
+      "options": [
+        "To provide alternative text if the image cannot be displayed.",
+        "To align the image.",
+        "To specify the image source.",
+        "To make the image a link."
+      ],
+      "answer": 0,
+      "explanation": "The alt attribute provides fallback textual information for accessibility (screen readers) or broken image render links.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q44",
+      "topic": "Web",
+      "question": "Which method is used to round the number 7.25 to the nearest integer in JavaScript?",
+      "options": ["Math.round(7.25)", "Math.rnd(7.25)", "round(7.25)", "Math.ceil(7.25)"],
+      "answer": 0,
+      "explanation": "Math.round(x) rounds to the nearest integer (7.25 -> 7). Math.ceil() rounds up (7.25 -> 8). rnd() is invalid.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q45",
+      "topic": "Web",
+      "question": "Calculate the total width of the element with the following CSS:\nwidth: 200px; padding: 10px 20px; border: 5px solid black; margin: 15px; (Assume box-sizing: content-box;)",
+      "options": ["200px", "250px", "270px", "300px"],
+      "answer": 1,
+      "explanation": "Under standard content-box, total horizontal width calculation is: Width (200px) + Left Padding (20px) + Right Padding (20px) + Left Border (5px) + Right Border (5px) = 250px element box (Note: Margin is space outside the box).",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q46",
+      "topic": "Web",
+      "question": "What is the correct HTML for making a text area?",
+      "options": [
+        "<input type=\"textbox\">",
+        "<textarea>",
+        "<input type=\"textarea\">",
+        "<text>"
+      ],
+      "answer": 1,
+      "explanation": "The dedicated <textarea> tag creates multi-line text input fields in HTML forms.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q47",
+      "topic": "Web",
+      "question": "The flexbox layout model is primarily used for:",
+      "options": [
+        "Styling tables.",
+        "Creating flexible one-dimensional layouts.",
+        "Adding shadows to elements.",
+        "Defining animation keyframes."
+      ],
+      "answer": 1,
+      "explanation": "Flexible Box (Flexbox) layout provides efficient alignment and distribution of space among items in a 1D container (along a row or column).",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q48",
+      "topic": "Web",
+      "question": "Which SQL statement is used to update data in a database?",
+      "options": ["MODIFY", "SAVE", "UPDATE", "SAVE AS"],
+      "answer": 2,
+      "explanation": "The SQL UPDATE statement is used to modify existing data records stored in a table.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q49",
+      "topic": "Web",
+      "question": "What does the += operator do in JavaScript?",
+      "options": [
+        "It adds 1 to a variable.",
+        "It is used for comparison.",
+        "It adds a value to a variable and assigns the result to the variable.",
+        "It has no function."
+      ],
+      "answer": 2,
+      "explanation": "+= is an addition assignment operator. x += y is shorthand for x = x + y.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q50",
+      "topic": "Web",
+      "question": "Which of the following is TRUE about JavaScript?",
+      "options": [
+        "It is the same as Java.",
+        "It is a scripting language that runs in the browser.",
+        "It requires a compiler to run.",
+        "It is used only for styling web pages."
+      ],
+      "answer": 1,
+      "explanation": "JavaScript is a high-level interpreted scripting language primarily executed within client browsers to provide web page interactivity. It is completely distinct from Java.",
+      "optionExplanations": [null, null, null, null],
+      "answerSource": "pdf"
+    }
+  ]
+}

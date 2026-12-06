@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Admin Login — ReLearn</title>
+  <meta name="description" content="Secure administrator login for ReLearn." />
+
+  <link rel="icon" href="/assets/images/logo.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+  <link rel="stylesheet" href="/css/admin.css" />
+</head>
+
+<body class="admin-login-body">
+
+  <main class="admin-login-page">
+    <div class="admin-login-container">
+
+      <!-- Welcome panel -->
+      <section class="admin-welcome-panel">
+        <a href="/" class="admin-panel-logo" aria-label="ReLearn home">
+          <img src="/assets/images/logo.svg" alt="ReLearn logo" />
+          <span>ReLearn</span>
+        </a>
+
+        <div class="admin-panel-content">
+          <span class="admin-panel-eyebrow">WELCOME BACK</span>
+
+          <h1>Your learning space,<br />managed with ease.</h1>
+
+          <p>
+            Keep ReLearn organized, manage learning content,
+            and help students grow one step at a time.
+          </p>
+        </div>
+
+        <div class="admin-panel-decoration" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </section>
+
+      <!-- Login form -->
+      <section class="admin-form-panel">
+        <div class="admin-form-content">
+
+          <div class="admin-form-symbol">
+            <img src="/assets/images/logo.svg" alt="" />
+          </div>
+
+          <span class="admin-form-eyebrow">ADMINISTRATION</span>
+
+          <h2>Welcome back!</h2>
+
+          <p class="admin-form-description">
+            Sign in to access your ReLearn administration dashboard.
+          </p>
+
+          <form id="login-form">
+
+            <div class="admin-form-group">
+              <label for="admin-username">Username</label>
+              <input
+                type="text"
+                id="admin-username"
+                name="username"
+                placeholder="Enter your username"
+                autocomplete="username"
+                required
+              />
+            </div>
+
+            <div class="admin-form-group">
+              <label for="admin-password">Password</label>
+              <input
+                type="password"
+                id="admin-password"
+                name="password"
+                placeholder="Enter your password"
+                autocomplete="current-password"
+                required
+              />
+            </div>
+
+            <button type="submit" class="admin-login-button">
+              <span>Sign In</span>
+              <span aria-hidden="true">→</span>
+            </button>
+
+          </form>
+
+          <div
+            id="login-error"
+            class="admin-login-error"
+            role="alert"
+            aria-live="polite"
+            hidden
+          ></div>
+
+          <div class="admin-form-divider">
+            <span>RELEARN ADMINISTRATION</span>
+          </div>
+
+          <p class="admin-form-footer">
+            Secure access for authorized administrators only.
+          </p>
+
+          <a href="/" class="admin-back-link">
+            ← Back to ReLearn
+          </a>
+
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <script src="/js/admin.js"></script>
+</body>
+</html>

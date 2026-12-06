@@ -1,0 +1,124 @@
+{
+  "quizzes": [
+    {
+      "id": "entrance-exam-quiz-1",
+      "number": 1,
+      "title": "Entrance exam quiz 1",
+      "subject": "Java, Web, SQL, Networking",
+      "description": "Java, Web, SQL, and Networking final examination basic concepts and syntax test.",
+      "difficulty": "Easy",
+      "questionCount": 90,
+      "file": "entrance-exam-quiz-1.json"
+    },
+    {
+      "id": "entrance-exam-quiz-2",
+      "number": 2,
+      "title": "Entrance exam quiz 2",
+      "subject": "Java, Web",
+      "description": "Java Programming and Web Technologies quiz with 50 multiple-choice questions.",
+      "difficulty": "Medium",
+      "questionCount": 50,
+      "file": "entrance-exam-quiz-2.json"
+    },
+    {
+      "id": "entrance-exam-quiz-3",
+      "number": 3,
+      "title": "Entrance exam quiz 3",
+      "subject": "SQL, Networking",
+      "description": "SQL queries, joins, constraints, and Computer Networking fundamentals.",
+      "difficulty": "Easy",
+      "questionCount": 29,
+      "file": "entrance-exam-quiz-3.json"
+    },
+    {
+      "id": "entrance-exam-quiz-4",
+      "number": 4,
+      "title": "Entrance exam quiz 4",
+      "subject": "Java, Web, SQL, Networking",
+      "description": "Java, Web Technologies, SQL, and Computer Networking practice exam (62 questions).",
+      "difficulty": "Medium",
+      "questionCount": 62,
+      "file": "entrance-exam-quiz-4.json"
+    },
+    {
+      "id": "entrance-exam-quiz-5",
+      "number": 5,
+      "title": "Entrance exam quiz 5",
+      "subject": "Java, Web, SQL, Networking",
+      "description": "Java, Web Technologies, SQL, and Computer Networking practice exam (63 questions).",
+      "difficulty": "Medium",
+      "questionCount": 63,
+      "file": "entrance-exam-quiz-5.json"
+    },
+    {
+      "id": "entrance-exam-quiz-6",
+      "number": 6,
+      "title": "Entrance exam quiz 6",
+      "subject": "Java, Web",
+      "description": "Java Programming and Web Technologies scholarship study guide (questions 1–54).",
+      "difficulty": "Medium",
+      "questionCount": 54,
+      "file": "entrance-exam-quiz-6.json"
+    },
+    {
+      "id": "quiz-1",
+      "number": 7,
+      "title": "Quiz 1: Web Fundamentals (HTML & CSS)",
+      "subject": "Web Development",
+      "description": "Practice semantic HTML tags, document structure, CSS selectors, and responsive layout basics.",
+      "difficulty": "Beginner",
+      "questionCount": 6,
+      "file": "quiz-1.json"
+    },
+    {
+      "id": "quiz-2",
+      "number": 8,
+      "title": "Quiz 2: JavaScript Essentials",
+      "subject": "Programming",
+      "description": "Test your understanding of variables, arrays, functions, DOM events, and asynchronous basics.",
+      "difficulty": "Beginner",
+      "questionCount": 6,
+      "file": "quiz-2.json"
+    },
+    {
+      "id": "quiz-3",
+      "number": 9,
+      "title": "Quiz 3: Computer Science Basics",
+      "subject": "Computer Science",
+      "description": "Review binary representation, algorithms, data structures, and how the internet delivers pages.",
+      "difficulty": "Intermediate",
+      "questionCount": 6,
+      "file": "quiz-3.json"
+    },
+    {
+      "id": "quiz-4",
+      "number": 10,
+      "title": "Quiz 4: Mathematics & Logic",
+      "subject": "Mathematics",
+      "description": "Strengthen core algebra, percentages, probability, and logical reasoning skills.",
+      "difficulty": "Intermediate",
+      "questionCount": 6,
+      "file": "quiz-4.json"
+    },
+    {
+      "id": "quiz-5",
+      "number": 11,
+      "title": "Quiz 5: Biology & Earth Science",
+      "subject": "Science",
+      "description": "Explore cell structure, photosynthesis, ecosystems, and Earth's atmosphere.",
+      "difficulty": "Beginner",
+      "questionCount": 6,
+      "file": "quiz-5.json"
+    },
+    {
+      "id": "quiz-6",
+      "number": 12,
+      "title": "Quiz 6: Study Skills & Critical Thinking",
+      "subject": "Learning Science",
+      "description": "Apply spaced repetition, active recall, note-taking strategies, and evaluating sources.",
+      "difficulty": "Intermediate",
+      "questionCount": 6,
+      "file": "quiz-6.json"
+    }
+  ]
+}

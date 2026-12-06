@@ -1,0 +1,1113 @@
+{
+  "id": "entrance-exam-quiz-4",
+  "title": "Entrance exam quiz 4",
+  "description": "Java, Web Technologies, SQL, and Computer Networking practice exam (62 questions).",
+  "difficulty": "Medium",
+  "category": "Java, Web, SQL, Networking",
+  "published": true,
+  "settings": {
+    "immediateFeedback": true
+  },
+  "questions": [
+    {
+      "id": "q29",
+      "topic": "Java",
+      "question": "What is the correct way to create a thread-safe list?",
+      "options": [
+        "List<String> list = new ArrayList<>();",
+        "List<String> list = new Vector<>();",
+        "List<String> list = new LinkedList<>();",
+        "List<String> list = new HashMap<>();"
+      ],
+      "answer": 1,
+      "explanation": "Vector is a legacy synchronized (thread-safe) List implementation. (Modern alternative: Collections.synchronizedList() or CopyOnWriteArrayList).",
+      "optionExplanations": [
+        "ArrayList: Not thread-safe.",
+        null,
+        "LinkedList: Not thread-safe.",
+        "HashMap: Type mismatch — HashMap implements Map, not List."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q30",
+      "topic": "Java",
+      "question": "What is the output of the following code? Stream.of(\"apple\", \"banana\", \"avocado\") .filter(s -> s.startsWith(\"a\")) .map(String::toUpperCase) .forEach(System.out::println);",
+      "options": [
+        "APPLE AVOCADO",
+        "apple avocado",
+        "APPLE BANANA AVOCADO",
+        "APPLE"
+      ],
+      "answer": 0,
+      "explanation": "filter retains \"apple\" and \"avocado\"; map converts them to uppercase.",
+      "optionExplanations": [
+        null,
+        "Output if map(String::toUpperCase) step was omitted.",
+        "Output if filter step was omitted.",
+        "Output if stream short-circuited after first match."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q31",
+      "topic": "Web",
+      "question": "Which HTML tag is used to define the main content of a document?",
+      "options": ["<main>", "<content>", "<body>", "<section>"],
+      "answer": 0,
+      "explanation": "Semantic HTML5 tag for central dominant content unique to the document.",
+      "optionExplanations": [
+        null,
+        "<content>: Obsolete / Non-standard HTML element.",
+        "<body>: Container for all visible web page elements, including headers, navs, and footers.",
+        "<section>: Generic thematic block grouping within a document."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q32",
+      "topic": "Web",
+      "question": "Which CSS property is used to control the space between the border and the outer elements?",
+      "options": ["padding", "margin", "spacing", "border-space"],
+      "answer": 1,
+      "explanation": "Exterior spacing outside the border boundary of an element.",
+      "optionExplanations": [
+        "padding: Interior spacing between element content and its border.",
+        null,
+        null,
+        "Non-standard CSS properties."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q33",
+      "topic": "Web",
+      "question": "How do you create a JavaScript array?",
+      "options": [
+        "var arr = (1,2,3);",
+        "var arr = [1, 2, 3];",
+        "var arr = {1, 2, 3};",
+        "var arr = \"1,2,3\";"
+      ],
+      "answer": 1,
+      "explanation": "Square brackets `[]` define array literals in JavaScript.",
+      "optionExplanations": [
+        "Parentheses define grouping/tuples, invalid array syntax.",
+        null,
+        "Curly braces `{}` define object literals or sets, invalid array syntax.",
+        "Defines a primitive string literal."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q34",
+      "topic": "Web",
+      "question": "Which HTML5 tag is used for side content, like a sidebar?",
+      "options": ["<div>", "<header>", "<nav>", "<aside>"],
+      "answer": 3,
+      "explanation": "Semantic HTML5 tag for indirectly related sidebar content.",
+      "optionExplanations": [
+        "<div>: Non-semantic generic block wrapper.",
+        "<header>: Introductory banner content.",
+        "<nav>: Main navigation links section.",
+        null
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q35",
+      "topic": "Web",
+      "question": "What does the clear property in CSS do?",
+      "options": [
+        "Clears the floating elements on the left, right, or both sides",
+        "Makes an element transparent",
+        "Removes the border of an element",
+        "Clears the browser's cache"
+      ],
+      "answer": 0,
+      "explanation": "Prevents an element from wrapping next to floated elements (`clear: left | right | both`).",
+      "optionExplanations": [
+        null,
+        "Controlled via opacity: 0 or visibility: hidden.",
+        "Controlled via border: none.",
+        "Browser cache cannot be cleared via CSS properties."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q36",
+      "topic": "Web",
+      "question": "Which JavaScript method is used to select the first element that matches a CSS selector?",
+      "options": [
+        "document.getElementById()",
+        "document.querySelector()",
+        "document.querySelectorAll()",
+        "document.getElementsByClassName()"
+      ],
+      "answer": 1,
+      "explanation": "Returns the FIRST matching DOM element for a CSS selector.",
+      "optionExplanations": [
+        "Selects specifically by ID string, not general CSS selectors.",
+        null,
+        "Returns a static NodeList of ALL matching elements.",
+        "Returns an HTMLCollection of all elements matching a class string."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q37",
+      "topic": "Web",
+      "question": "What is the purpose of the title attribute in HTML?",
+      "options": [
+        "To define the main title of the document",
+        "To provide additional information about an element (often shown as a tooltip)",
+        "To link a stylesheet",
+        "To create a title for a table"
+      ],
+      "answer": 1,
+      "explanation": "Renders hover tooltip advisory info on HTML elements.",
+      "optionExplanations": [
+        "Main document title uses the <title> tag inside <head>.",
+        null,
+        "Linking stylesheets uses <link rel=\"stylesheet\">.",
+        "Table titles use the <caption> tag."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q38",
+      "topic": "Web",
+      "question": "Which CSS rule makes an element's border rounded?",
+      "options": [
+        "border-radius: 10px;",
+        "border-style: round;",
+        "border-round: 10px;",
+        "corner-radius: 10px;"
+      ],
+      "answer": 0,
+      "explanation": "border-radius: 10px; — Standard CSS property for rounding outer border corners.",
+      "optionExplanations": [
+        null,
+        null,
+        null,
+        "Non-existent CSS rules/values."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q39",
+      "topic": "Web",
+      "question": "What will console.log(0.1 + 0.2 === 0.3) output in JavaScript?",
+      "options": ["true", "false", "undefined", "NaN"],
+      "answer": 1,
+      "explanation": "IEEE 754 floating-point arithmetic precision issue: 0.1 + 0.2 yields 0.30000000000000004, so 0.30000000000000004 === 0.3 is false.",
+      "optionExplanations": [
+        "true: Common logic mistake ignoring floating-point binary representation.",
+        null,
+        null,
+        "Comparison yields valid boolean false."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q40",
+      "topic": "Web",
+      "question": "The transform CSS property can be used for:",
+      "options": [
+        "Rotating, scaling, skewing, or translating an element",
+        "Changing the element's font",
+        "Animating the color of an element",
+        "Creating a 3D model"
+      ],
+      "answer": 0,
+      "explanation": "Modifies 2D/3D visual rendering space (rotate(), scale(), translate(), skew()).",
+      "optionExplanations": [
+        null,
+        "Font specified via font-family.",
+        "Color animation handled via transition or @keyframes on color property.",
+        "Complex 3D modeling uses WebGL/Three.js, not simple CSS transform property."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q41",
+      "topic": "Web",
+      "question": "Which HTML tag is used to create a description list?",
+      "options": ["<ul>", "<ol>", "<dl>", "<list>"],
+      "answer": 2,
+      "explanation": "Description List container (encloses <dt> terms and <dd> descriptions).",
+      "optionExplanations": [
+        "<ul>: Unordered bulleted list.",
+        "<ol>: Ordered numbered list.",
+        null,
+        "<list>: Invalid HTML tag."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q42",
+      "topic": "Web",
+      "question": "What is the correct way to apply CSS so that all elements with class \"note\" have a yellow background?",
+      "options": [
+        ".note { background-color: yellow; }",
+        "#note { background-color: yellow; }",
+        "note { background-color: yellow; }",
+        "<class=\"note\" style=\"background-color: yellow\">"
+      ],
+      "answer": 0,
+      "explanation": "Period prefix . denotes class selectors.",
+      "optionExplanations": [
+        null,
+        "Hash prefix # denotes unique ID selectors.",
+        "Targets element tag type <note>.",
+        "Malformed inline HTML style attribute."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q43",
+      "topic": "Web",
+      "question": "Which JavaScript keyword declares a constant, block-scoped variable?",
+      "options": ["var", "let", "const", "static"],
+      "answer": 2,
+      "explanation": "Block-scoped declaration whose reference assignment cannot be reassigned.",
+      "optionExplanations": [
+        "var: Function-scoped re-assignable variable.",
+        "let: Block-scoped re-assignable variable.",
+        null,
+        "static: Class property modifier in Object-Oriented JS, not variable scope declaration."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q44",
+      "topic": "Web",
+      "question": "What is the primary purpose of the HTML <link> tag?",
+      "options": [
+        "To create a hyperlink",
+        "To link to external resources like stylesheets",
+        "To link JavaScript files",
+        "To define a relationship between two documents"
+      ],
+      "answer": 1,
+      "explanation": "Connects external resources such as stylesheets.",
+      "optionExplanations": [
+        "Hyperlinks created via <a href=\"...\"> anchor tags.",
+        null,
+        "JS files linked via <script src=\"...\">.",
+        "Too vague compared to primary web resource linking function."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q45",
+      "topic": "Web",
+      "question": "Which CSS property controls the order of flex items?",
+      "options": ["order", "flex-order", "flex-direction", "align-items"],
+      "answer": 0,
+      "explanation": "Accepts integer values defining visual display sequence of flex items.",
+      "optionExplanations": [
+        null,
+        "flex-order: Non-existent CSS property.",
+        "flex-direction: Sets main layout axis orientation (row/column).",
+        "align-items: Aligns items along cross axis."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q46",
+      "topic": "Web",
+      "question": "What is the difference between null and undefined in JavaScript?",
+      "options": [
+        "undefined means a variable is declared but has no value; null is an assigned value meaning \"no value\".",
+        "They are identical.",
+        "null is used for objects, undefined for primitives.",
+        "undefined is a type, null is an object."
+      ],
+      "answer": 0,
+      "explanation": "undefined indicates an uninitialized/missing value by default, whereas null is an explicit assignment representing empty value state.",
+      "optionExplanations": [
+        null,
+        "False — `null == undefined` is true, but `null === undefined` is false.",
+        null,
+        "Incorrect structural descriptions."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q47",
+      "topic": "Web",
+      "question": "Which HTML element defines a header for a table?",
+      "options": ["<thead>", "<th>", "<header>", "<theader>"],
+      "answer": 0,
+      "explanation": "<thead> groups table header rows (while <th> defines individual header cells inside rows).",
+      "optionExplanations": [
+        null,
+        "<th>: Individual header cell within a table row.",
+        "<header>: Structural banner tag for web pages, not table structures.",
+        "<theader>: Non-existent HTML tag."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q48",
+      "topic": "Web",
+      "question": "What does the display: inline-block; property do?",
+      "options": [
+        "The element is inline but can have width and height set.",
+        "The element is a block-level element that flows inline.",
+        "The element is hidden.",
+        "The element is a block-level element that starts on a new line."
+      ],
+      "answer": 0,
+      "explanation": "Flows horizontally inline with surrounding content while accepting explicit width/height styling.",
+      "optionExplanations": [
+        null,
+        "Confusing inversion of inline layout properties.",
+        "Hidden state controlled via display: none.",
+        "Standard display: block behavior."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q49",
+      "topic": "Web",
+      "question": "What is the purpose of the JSON.parse() method in JavaScript?",
+      "options": [
+        "To convert a JavaScript object into a JSON string",
+        "To parse a JSON string and convert it into a JavaScript object",
+        "To stringify a JavaScript array",
+        "To parse XML data"
+      ],
+      "answer": 1,
+      "explanation": "Deserializes valid JSON string text into a JavaScript Object / Array memory structure.",
+      "optionExplanations": [
+        "Performed using JSON.stringify().",
+        null,
+        "Performed using JSON.stringify().",
+        "XML parsing performed using DOMParser."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q50",
+      "topic": "Web",
+      "question": "Which CSS unit is relative to 1% of the height of the viewport?",
+      "options": ["vw", "vh", "%", "em"],
+      "answer": 1,
+      "explanation": "Viewport Height (1vh = 1% of current browser window height).",
+      "optionExplanations": [
+        "vw: Viewport Width (1vw = 1% of browser window width).",
+        null,
+        "%: Relative percentage of immediate parent container dimensions.",
+        "em: Relative to font-size of element or parent."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q51",
+      "topic": "Web",
+      "question": "What is the correct HTML for creating a radio button group where only one can be selected?",
+      "options": [
+        "<input type=\"radio\" name=\"gender\"> <input type=\"radio\" name=\"gender\">",
+        "<input type=\"checkbox\" name=\"gender\"> ...",
+        "<input type=\"radio\" name=\"gender1\"> <input type=\"radio\" name=\"gender2\">",
+        "<radio name=\"gender\"> ..."
+      ],
+      "answer": 0,
+      "explanation": "Sharing identical `name=\"gender\"` attributes groups radio inputs so selecting one deselects others.",
+      "optionExplanations": [
+        null,
+        "Checkboxes allow multi-selection, not single radio grouping.",
+        "Different name attributes create distinct independent radio controls.",
+        "Invalid HTML tag."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q52",
+      "topic": "Web",
+      "question": "Which JavaScript loop is used to iterate over the values of an iterable object (like an array)?",
+      "options": ["for...in", "for...of", "for", "while"],
+      "answer": 1,
+      "explanation": "Iterates through element VALUES of iterable objects (Array, Map, Set).",
+      "optionExplanations": [
+        "for...in: Iterates over property KEYS/indexes of an object.",
+        null,
+        "for: Traditional index counter loop.",
+        "while: Conditional evaluation loop."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q53",
+      "topic": "Web",
+      "question": "What does the justify-content property define in a flex container?",
+      "options": [
+        "The alignment of items along the cross axis",
+        "The alignment of items along the main axis",
+        "The direction of the main axis",
+        "The wrapping behavior"
+      ],
+      "answer": 1,
+      "explanation": "Aligns and distributes space along the main axis (e.g. flex-start, center, space-between).",
+      "optionExplanations": [
+        "Aligned along cross axis via align-items.",
+        null,
+        "Axis direction set via flex-direction.",
+        "Wrapping behavior set via flex-wrap."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q54",
+      "topic": "Web",
+      "question": "Which HTML attribute is used to specify that an input field must be filled out?",
+      "options": ["required", "placeholder", "validate", "important"],
+      "answer": 0,
+      "explanation": "Boolean HTML attribute preventing form submission if field is empty.",
+      "optionExplanations": [
+        null,
+        "placeholder: Displays hint text inside empty input field.",
+        null,
+        "Non-existent HTML attributes."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q55",
+      "topic": "Web",
+      "question": "What is the default value of the display property for a <div> element?",
+      "options": ["inline", "block", "inline-block", "flex"],
+      "answer": 1,
+      "explanation": "`<div>` defaults to block display (takes 100% available width and breaks to new line).",
+      "optionExplanations": [
+        "inline: Default for elements like <span>, <a>.",
+        null,
+        null,
+        "Modern explicit CSS layout display values."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q56",
+      "topic": "Web",
+      "question": "What will the following JavaScript code output? let a = { name: \"John\" }; let b = a; b.name = \"Jane\"; console.log(a.name);",
+      "options": ["John", "Jane", "undefined", "Error"],
+      "answer": 1,
+      "explanation": "Objects are assigned by reference. b points to the same object in memory as a. Mutating b.name modifies a.name.",
+      "optionExplanations": [
+        "John: Would occur if b was a shallow copy (e.g., {...a}).",
+        null,
+        null,
+        "Valid JS code execution."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q57",
+      "topic": "Web",
+      "question": "In CSS, which selector has higher specificity: class or #id?",
+      "options": [
+        ".class",
+        "#id",
+        "They are equal",
+        "It depends on the order in the stylesheet"
+      ],
+      "answer": 1,
+      "explanation": "ID selectors carry specificity weighting of (1-0-0), overriding class selectors (0-1-0).",
+      "optionExplanations": [
+        null,
+        null,
+        "Incorrect specificity hierarchy.",
+        "Stylesheet order resolves ties between selectors of EQUAL specificity only."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q58",
+      "topic": "Web",
+      "question": "What is the purpose of the HTML <meta charset=\"UTF-8\"> tag?",
+      "options": [
+        "To define keywords for search engines",
+        "To set the character encoding for the document",
+        "To provide a description of the page",
+        "To refresh the page"
+      ],
+      "answer": 1,
+      "explanation": "Sets UTF-8 character encoding, ensuring correct display of international characters and symbols.",
+      "optionExplanations": [
+        "Defined via <meta name=\"keywords\">.",
+        null,
+        "Defined via <meta name=\"description\">.",
+        "Defined via <meta http-equiv=\"refresh\">."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q59",
+      "topic": "Web",
+      "question": "Which method is used to add one or more elements to the beginning of an array in JavaScript?",
+      "options": ["array.push()", "array.pop()", "array.unshift()", "array.shift()"],
+      "answer": 2,
+      "explanation": "Prepends elements to array start.",
+      "optionExplanations": [
+        "array.push(): Appends elements to array end.",
+        "array.pop(): Removes last element from array end.",
+        null,
+        "array.shift(): Removes first element from array start."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q60",
+      "topic": "Web",
+      "question": "What does the animation property in CSS require?",
+      "options": [
+        "A defined @keyframes rule",
+        "A transition rule",
+        "A transform rule",
+        "A JavaScript function"
+      ],
+      "answer": 0,
+      "explanation": "CSS animations bind elements to keyframe rules that specify intermediate property states.",
+      "optionExplanations": [
+        null,
+        null,
+        "Separate CSS properties (transitions, transforms) often used alongside, but not required by `animation`.",
+        "Pure CSS animations run declaratively without JavaScript."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q61",
+      "topic": "SQL",
+      "question": "Which SQL clause is used to combine rows from two or more tables?",
+      "options": ["UNION", "JOIN", "MERGE", "COMBINE"],
+      "answer": 1,
+      "explanation": "Combines columns from related tables horizontally based on key fields.",
+      "optionExplanations": [
+        "UNION: Combines query result sets vertically (appends rows).",
+        null,
+        "MERGE: Performs conditional INSERT/UPDATE/DELETE operations.",
+        "COMBINE: Non-existent SQL keyword."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q62",
+      "topic": "SQL",
+      "question": "Which function is used to return the highest value in a column?",
+      "options": ["MAX()", "HIGH()", "TOP()", "MAXIMUM()"],
+      "answer": 0,
+      "explanation": "Standard SQL aggregate function returning maximum numerical/alphabetical value.",
+      "optionExplanations": [
+        null,
+        null,
+        "TOP(): T-SQL clause limiting row output count (e.g., SELECT TOP 10), not an aggregate value function.",
+        "Non-existent SQL functions."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q63",
+      "topic": "SQL",
+      "question": "What does the ALTER TABLE statement do?",
+      "options": [
+        "Deletes a table",
+        "Modifies the structure of an existing table",
+        "Alters the data inside a table",
+        "Creates a new table"
+      ],
+      "answer": 1,
+      "explanation": "DDL statement modifying table schema (adding/dropping/modifying columns/constraints).",
+      "optionExplanations": [
+        "Performed via DROP TABLE.",
+        null,
+        "Modifying data records is performed via UPDATE.",
+        "Performed via CREATE TABLE."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q64",
+      "topic": "SQL",
+      "question": "Which keyword is used to select unique values from a column?",
+      "options": ["UNIQUE", "DISTINCT", "DIFFERENT", "ONLY"],
+      "answer": 1,
+      "explanation": "`SELECT DISTINCT column` filters out duplicate output values.",
+      "optionExplanations": [
+        "UNIQUE: Table DDL constraint preventing duplicate column entries.",
+        null,
+        null,
+        "Non-existent SQL query keywords."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q65",
+      "topic": "SQL",
+      "question": "What is the purpose of the HAVING clause?",
+      "options": [
+        "To filter groups after the GROUP BY clause",
+        "To filter rows before they are grouped",
+        "To specify which rows to select",
+        "To have a condition"
+      ],
+      "answer": 0,
+      "explanation": "Filters aggregated group results after GROUP BY (e.g. HAVING COUNT(*) > 5).",
+      "optionExplanations": [
+        null,
+        null,
+        "Filtering raw individual rows before grouping is performed by the WHERE clause.",
+        null
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q66",
+      "topic": "SQL",
+      "question": "Which type of join returns all records from the left table and the matched records from the right table?",
+      "options": ["INNER JOIN", "LEFT JOIN", "RIGHT JOIN", "FULL JOIN"],
+      "answer": 1,
+      "explanation": "Retains 100% of rows from left table, filling unmatched right fields with NULLs.",
+      "optionExplanations": [
+        "INNER JOIN: Returns matching records in both tables only.",
+        null,
+        "RIGHT JOIN: Retains all right table records and matching left records.",
+        "FULL JOIN: Retains all records from both tables."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q67",
+      "topic": "SQL",
+      "question": "Which SQL statement is used to delete a database?",
+      "options": [
+        "DELETE DATABASE",
+        "DROP DATABASE",
+        "REMOVE DATABASE",
+        "TRUNCATE DATABASE"
+      ],
+      "answer": 1,
+      "explanation": "DDL command deleting database structure and files permanently.",
+      "optionExplanations": [
+        "DELETE: DML statement for deleting table rows.",
+        null,
+        "REMOVE: Non-existent SQL keyword.",
+        "TRUNCATE: Empties rows from a table while keeping table structure."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q68",
+      "topic": "SQL",
+      "question": "What does the UNION operator do?",
+      "options": [
+        "Combines the result sets of two or more SELECT statements (removes duplicates)",
+        "Joins two tables horizontally",
+        "Adds new rows to a table",
+        "Combines columns from two tables"
+      ],
+      "answer": 0,
+      "explanation": "Combines multiple SELECT result sets vertically into a single set, deduplicating records. (Use `UNION ALL` to keep duplicates).",
+      "optionExplanations": [
+        null,
+        null,
+        "Done via INSERT INTO.",
+        "Horizontal column joining performed via JOIN syntax."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q69",
+      "topic": "SQL",
+      "question": "Which constraint uniquely identifies each record in a table?",
+      "options": ["NOT NULL", "UNIQUE", "PRIMARY KEY", "FOREIGN KEY"],
+      "answer": 2,
+      "explanation": "Uniquely identifies each record row in a table (strictly UNIQUE + NOT NULL).",
+      "optionExplanations": [
+        "NOT NULL: Ensures column values cannot be empty/null.",
+        "UNIQUE: Ensures all values differ, but allows NULL entries.",
+        null,
+        "FOREIGN KEY: Maintains relational link referencing primary key of another table."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q70",
+      "topic": "SQL",
+      "question": "What is the correct syntax to add a new column to an existing table?",
+      "options": [
+        "ALTER TABLE table_name ADD column_name datatype;",
+        "MODIFY TABLE table_name ADD COLUMN column_name;",
+        "UPDATE TABLE table_name INSERT column_name;",
+        "ADD COLUMN column_name TO table_name;"
+      ],
+      "answer": 0,
+      "explanation": "Standard SQL DDL `ALTER TABLE table_name ADD column_name datatype;`.",
+      "optionExplanations": [
+        null,
+        null,
+        null,
+        "Invalid SQL syntax combinations."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q71",
+      "topic": "Networking",
+      "question": "Which layer of the TCP/IP model corresponds to the Transport layer of the OSI model?",
+      "options": [
+        "Network layer",
+        "Transport layer",
+        "Internet layer",
+        "Application layer"
+      ],
+      "answer": 1,
+      "explanation": "Both models share the exact same layer name and function for end-to-end transport (TCP/UDP).",
+      "optionExplanations": [
+        null,
+        null,
+        "Internet layer in TCP/IP maps directly to OSI Network layer (Layer 3).",
+        "Application layer in TCP/IP maps to OSI Session, Presentation, and Application layers (Layers 5-7)."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q72",
+      "topic": "Networking",
+      "question": "What is the default port number for HTTPS?",
+      "options": ["20", "21", "80", "443"],
+      "answer": 3,
+      "explanation": "Standard port for encrypted HTTP over TLS/SSL (HTTPS).",
+      "optionExplanations": [
+        "Port 20: FTP Data transfer.",
+        "Port 21: FTP Command control.",
+        "Port 80: Unencrypted HTTP web traffic.",
+        null
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q73",
+      "topic": "Networking",
+      "question": "In IPv4, which class uses the default subnet mask 255.255.0.0?",
+      "options": ["Class A", "Class B", "Class C", "Class D"],
+      "answer": 1,
+      "explanation": "Allocates 16 network bits (/16 prefix), yielding default mask 255.255.0.0.",
+      "optionExplanations": [
+        "Class A: Default mask 255.0.0.0 (/8).",
+        null,
+        "Class C: Default mask 255.255.255.0 (/24).",
+        "Class D: Multicast addressing space (no default subnet mask)."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q74",
+      "topic": "Networking",
+      "question": "Which of the following MAC address formats is syntactically correct?",
+      "options": [
+        "001A.2B3C.4D5E",
+        "00-1A-2B-3C-4D-5E",
+        "00:1A:2B:3C:4D",
+        "001A2B3C4D5E"
+      ],
+      "answer": 1,
+      "explanation": "00-1A-2B-3C-4D-5E — Standard hyphen-separated 6-byte (12 hex digit) MAC format. (Option a is Cisco format; official answer key highlights b).",
+      "optionExplanations": [
+        null,
+        null,
+        "Incomplete — Contains only 5 hex pairs (10 digits) instead of 6 pairs (12 digits).",
+        "Unformatted continuous string of hex characters without standard delimiting."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q75",
+      "topic": "Networking",
+      "question": "How many usable host addresses are available in a /28 IPv4 subnet?",
+      "options": ["12", "14", "16", "30"],
+      "answer": 1,
+      "explanation": "Host bits = `32 - 28 = 4 bits`. Total IP blocks = `2^4 = 16`. Subtracting 2 (Network ID and Broadcast IP) leaves `16 - 2 = 14 usable hosts`.",
+      "optionExplanations": [
+        "12: Incorrect subnet calculation.",
+        null,
+        "16: Total block size including unusable network & broadcast addresses.",
+        "30: Usable hosts for a /27 subnet (`2^5 - 2 = 30`)."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q76",
+      "topic": "Networking",
+      "question": "Which protocol provides reliable, connection-oriented communication?",
+      "options": ["UDP", "ICMP", "TCP", "IGMP"],
+      "answer": 2,
+      "explanation": "Uses 3-way handshake, sequence numbers, and retransmissions for reliable delivery.",
+      "optionExplanations": [
+        "UDP: Unreliable, connectionless protocol prioritizing speed over delivery guarantees.",
+        "ICMP: Network layer diagnostic error reporting protocol (e.g. `ping`).",
+        null,
+        "IGMP: Network layer protocol managing IP multicast group memberships."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q77",
+      "topic": "Networking",
+      "question": "In TCP/UDP, a port number of 0 is reserved for:",
+      "options": [
+        "System processes",
+        "Broadcast traffic",
+        "Reserved (cannot be used by applications)",
+        "Dynamic (ephemeral) ports"
+      ],
+      "answer": 2,
+      "explanation": "Port 0 is wildcard/reserved in network socket APIs and cannot be bound by application services.",
+      "optionExplanations": [
+        "System ports use range 1–1023.",
+        "Layer 2/3 addresses handle broadcast, not port numbers.",
+        null,
+        "Dynamic ephemeral ports use range 49152–65535."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q78",
+      "topic": "Networking",
+      "question": "At which OSI layer does an Ethernet switch primarily operate?",
+      "options": [
+        "Physical layer (Layer 1)",
+        "Data Link layer (Layer 2)",
+        "Network layer (Layer 3)",
+        "Transport layer (Layer 4)"
+      ],
+      "answer": 1,
+      "explanation": "Standard switches forward frames using hardware MAC address tables.",
+      "optionExplanations": [
+        "Physical layer: Hubs and repeaters operate at Layer 1.",
+        null,
+        "Network layer: Routers (and Layer 3 switches) operate at Layer 3 using IP addresses.",
+        "Transport layer: Firewalls and load balancers operate at Layer 4 (using ports)."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q79",
+      "topic": "Networking",
+      "question": "The purpose of a subnet mask is to:",
+      "options": [
+        "Identify the network portion of an IP address",
+        "Provide encryption for data packets",
+        "Assign a default gateway automatically",
+        "Translate domain names to IP addresses"
+      ],
+      "answer": 0,
+      "explanation": "Mask bit boundary separates the Network ID portion from Host ID portion in an IP address.",
+      "optionExplanations": [
+        null,
+        "Packet encryption performed via IPsec / TLS.",
+        "Dynamic IP configuration performed via DHCP.",
+        "Domain name translation performed via DNS."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q80",
+      "topic": "Networking",
+      "question": "Which well-known port is assigned to the DNS service?",
+      "options": ["25", "53", "110", "143"],
+      "answer": 1,
+      "explanation": "Standard port for Domain Name System queries (UDP/TCP).",
+      "optionExplanations": [
+        "Port 25: SMTP email routing.",
+        null,
+        "Port 110: POP3 email retrieval.",
+        "Port 143: IMAP email management."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q81",
+      "topic": "Networking",
+      "question": "In the TCP/IP model, which layer is responsible for logical (IP) addressing?",
+      "options": [
+        "Link layer",
+        "Internet layer",
+        "Transport layer",
+        "Application layer"
+      ],
+      "answer": 1,
+      "explanation": "Encapsulates packets into IP datagrams and manages logical IP routing.",
+      "optionExplanations": [
+        "Link layer: Handles physical MAC addressing and framing.",
+        null,
+        "Transport layer: Handles port numbers and segment delivery (TCP/UDP).",
+        "Application layer: Handles user services (HTTP, FTP, SMTP)."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q82",
+      "topic": "Networking",
+      "question": "A MAC address is usually represented as:",
+      "options": [
+        "Six groups of two hexadecimal digits separated by colons (e.g., 00:1A:2B:3C:4D:5E)",
+        "Four groups of decimal numbers separated by dots",
+        "Eight groups of binary digits separated by hyphens",
+        "A single 12-digit decimal number"
+      ],
+      "answer": 0,
+      "explanation": "48-bit hex representation (6 octets of hexadecimal digits).",
+      "optionExplanations": [
+        null,
+        "Represents IPv4 dot-decimal format (e.g. 192.168.1.1).",
+        null,
+        "Incorrect formatting descriptions."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q83",
+      "topic": "Networking",
+      "question": "Which of the following IP addresses belongs to a private network?",
+      "options": ["8.8.8.8", "172.16.45.10", "192.0.2.1", "203.0.113.5"],
+      "answer": 1,
+      "explanation": "Falls squarely inside RFC 1918 Class B Private IP range (172.16.0.0 to 172.31.255.255).",
+      "optionExplanations": [
+        "8.8.8.8: Public IP address (Google Primary DNS).",
+        null,
+        "192.0.2.1: Public/Documentation IP block TEST-NET-1.",
+        "203.0.113.5: Public IP address."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q84",
+      "topic": "Networking",
+      "question": "What does the acronym CIDR stand for?",
+      "options": [
+        "Central Internet Data Routing",
+        "Classful Inter-Domain Routing",
+        "Classless Inter-Domain Routing",
+        "Common Integrated Data Router"
+      ],
+      "answer": 2,
+      "explanation": "Classless Inter-Domain Routing replaced legacy classful networking (Class A/B/C) to enable flexible IP allocation via variable prefix lengths (e.g. /24).",
+      "optionExplanations": [
+        null,
+        "Classful...: Inverted — CIDR specifically eliminated classful restrictions.",
+        null,
+        "Non-existent networking acronyms."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q85",
+      "topic": "Networking",
+      "question": "Which OSI layer is responsible for end-to-end error recovery and flow control?",
+      "options": [
+        "Session layer",
+        "Transport layer",
+        "Network layer",
+        "Data Link layer"
+      ],
+      "answer": 1,
+      "explanation": "Manages end-to-end segment reliability, sliding window flow control, and error recovery (TCP).",
+      "optionExplanations": [
+        "Session layer: Manages session connections and checkpoints between applications.",
+        null,
+        "Network layer: Manages packet routing across hops (best-effort delivery).",
+        "Data Link layer: Manages hop-to-hop frame delivery between adjacent nodes, not true end-to-end host communication."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q86",
+      "topic": "Networking",
+      "question": "Which port range is considered \"ephemeral\" (dynamic) for client applications on most modern OSes?",
+      "options": ["0-1023", "1024-49151", "49152-65535", "65536-70000"],
+      "answer": 2,
+      "explanation": "49152-65535 is the officially assigned IANA dynamic/ephemeral client port range.",
+      "optionExplanations": [
+        "0-1023: Well-Known System Server Ports.",
+        "1024-49151: Registered User Ports.",
+        null,
+        "Out of bounds — TCP/UDP ports max out at 16 bits (65535)."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q87",
+      "topic": "Networking",
+      "question": "In IPv6, how many bits are used for the address space?",
+      "options": ["32 bits", "64 bits", "128 bits", "256 bits"],
+      "answer": 2,
+      "explanation": "IPv6 uses 128-bit addresses (represented as 8 groups of 4 hex digits).",
+      "optionExplanations": [
+        "32 bits: IPv4 address length.",
+        "64 bits: Interface ID half of IPv6 address.",
+        null,
+        "256 bits: Double the standard IPv6 address size."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q88",
+      "topic": "Networking",
+      "question": "A host has IP address 10.0.0.1 with subnet mask 255.0.0.0. Which of the following addresses is in the same network?",
+      "options": ["10.255.255.250", "11.0.0.5", "10.1.2.3", "Both a and c"],
+      "answer": 3,
+      "explanation": "Subnet mask 255.0.0.0 (/8) requires only the first octet to match `10.x.x.x`. Both `10.255.255.250` and `10.1.2.3` start with `10.`.",
+      "optionExplanations": [
+        null,
+        "11.0.0.5: Belongs to network `11.0.0.0/8`, a completely different network.",
+        null,
+        null
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q89",
+      "topic": "Networking",
+      "question": "The ARP (Address Resolution Protocol) operates at which OSI layer?",
+      "options": [
+        "Application layer",
+        "Transport layer",
+        "Network layer",
+        "Data Link layer"
+      ],
+      "answer": 3,
+      "explanation": "Maps Layer 3 IP addresses to Layer 2 physical MAC Ethernet addresses. (Official exam key classifies ARP at Layer 2).",
+      "optionExplanations": [
+        "Application layer: User application protocols (HTTP, FTP).",
+        "Transport layer: Host communications (TCP, UDP).",
+        "Network layer: Manages IP routing datagrams.",
+        null
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q90",
+      "topic": "Networking",
+      "question": "Which statement about TCP's three-way handshake is FALSE?",
+      "options": [
+        "It uses SYN, SYN-ACK, and ACK segments.",
+        "It establishes initial sequence numbers for both sides.",
+        "It guarantees that data will be delivered before the handshake completes.",
+        "It provides a reliable way to open a connection."
+      ],
+      "answer": 2,
+      "explanation": "Application data transmission occurs after the three-way handshake establishes the connection, not before it completes.",
+      "optionExplanations": [
+        null,
+        null,
+        null,
+        "All True — Handshake relies on SYN -> SYN-ACK -> ACK, synchronizes sequence numbers, and establishes reliable connection state."
+      ],
+      "answerSource": "pdf"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "relearn",
+  "version": "1.0.0",
+  "description": "ReLearn - quiz and learning platform",
+  "main": "backend/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node --watch backend/server.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.3",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.5.0",
+    "pdfjs-dist": "^6.5.438"
+  }
+}

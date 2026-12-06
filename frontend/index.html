@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ReLearn – Learning is Where it All Begins.</title>
+  <meta name="description" content="Practice quizzes, understand your mistakes, and get better every day." />
+  <link rel="icon" href="/assets/images/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+  <link rel="stylesheet" href="/css/home.css" />
+</head>
+<body data-page="home">
+  <div id="site-header"></div>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="badge">Your personal learning space</span>
+          <h1>Learn faster with <span>Relearn.</span></h1>
+          <p class="lead">Your personal learning space. Practice, understand your mistakes, and become better every day.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="/pages/upload.html">Upload PDF</a>
+            <a class="btn btn-ghost" href="/pages/quizzes.html">Choose a Quiz</a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <img src="/assets/images/totoro.jpg" alt="Totoro, your learning companion" />
+          <span class="hero-bubble">Hi! Ready to practice?</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick access -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Learning Dashboard</h2>
+        <div class="feature-grid">
+          <a class="feature-card is-primary" href="/pages/upload.html">
+            <span class="feature-icon" id="ic-upload"></span>
+            <h3>Upload PDF</h3>
+            <p>Turn your study materials into interactive quizzes.</p>
+            <span class="feature-link">Open →</span>
+          </a>
+          <a class="feature-card" href="/pages/quizzes.html">
+            <span class="feature-icon" id="ic-clipboard"></span>
+            <h3>Choose Quiz</h3>
+            <p>Practice using the available quizzes (Quiz 1–6).</p>
+            <span class="feature-link">Open →</span>
+          </a>
+          <a class="feature-card" href="/pages/relearn.html">
+            <span class="feature-icon" id="ic-brain"></span>
+            <h3>Relearn My Mistakes</h3>
+            <p>Review questions you previously answered incorrectly.</p>
+            <span class="feature-link">Open →</span>
+          </a>
+          <a class="feature-card" href="/pages/progress.html">
+            <span class="feature-icon" id="ic-chart"></span>
+            <h3>My Progress</h3>
+            <p>Track your scores, learning history, and improvement.</p>
+            <span class="feature-link">Open →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Assistant -->
+    <section class="section">
+      <div class="container">
+        <div class="assist-card">
+          <img src="/assets/images/totoro.jpg" alt="Totoro tutor" />
+          <div>
+            <h2>Need a little help?</h2>
+            <p>Ask your Totoro tutor anytime!</p>
+          </div>
+          <button class="btn btn-light" data-open-assistant>Open Assistant</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script type="module" src="/js/main.js"></script>
+  <script type="module">
+    import { icon } from '/js/components/icons.js';
+    ['upload', 'clipboard', 'brain', 'chart'].forEach((n) => {
+      document.getElementById('ic-' + n).innerHTML = icon(n);
+    });
+  </script>
+</body>
+</html>

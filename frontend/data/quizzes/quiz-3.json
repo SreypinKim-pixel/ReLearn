@@ -1,0 +1,66 @@
+{
+  "id": "quiz-3",
+  "title": "Quiz 3: Computer Science Basics",
+  "subject": "Computer Science",
+  "difficulty": "Intermediate",
+  "questions": [
+    {
+      "id": "q1",
+      "topic": "Binary",
+      "question": "What is the decimal value of the binary number 1010?",
+      "options": ["8", "10", "12", "14"],
+      "correctIndex": 1,
+      "explanation": "Binary 1010 equals (1 × 8) + (0 × 4) + (1 × 2) + (0 × 1) = 10."
+    },
+    {
+      "id": "q2",
+      "topic": "Data Structures",
+      "question": "Which data structure follows the Last-In, First-Out (LIFO) principle?",
+      "options": ["Queue", "Stack", "Hash Table", "Linked List"],
+      "correctIndex": 1,
+      "explanation": "A stack pushes and pops items from the top, so the last item added is the first one removed."
+    },
+    {
+      "id": "q3",
+      "topic": "Algorithms",
+      "question": "Why is binary search faster than linear search on a large sorted list?",
+      "options": [
+        "It checks every element twice",
+        "It eliminates half of the remaining items on each comparison",
+        "It works only on unsorted lists",
+        "It uses extra random guesses"
+      ],
+      "correctIndex": 1,
+      "explanation": "Binary search divides the search interval in half at each step, achieving O(log n) time complexity."
+    },
+    {
+      "id": "q4",
+      "topic": "Networking",
+      "question": "What is the main role of DNS (Domain Name System)?",
+      "options": [
+        "Encrypting passwords in localStorage",
+        "Translating human-readable domain names into IP addresses",
+        "Compressing images on web pages",
+        "Running JavaScript on the server"
+      ],
+      "correctIndex": 1,
+      "explanation": "DNS acts like the internet's address book, mapping domain names such as example.com to numeric IP addresses."
+    },
+    {
+      "id": "q5",
+      "topic": "HTTP",
+      "question": "Which HTTP status code indicates that a requested resource was not found?",
+      "options": ["200", "301", "404", "500"],
+      "correctIndex": 2,
+      "explanation": "404 Not Found means the server could not locate the requested resource."
+    },
+    {
+      "id": "q6",
+      "topic": "Storage",
+      "question": "How many bits are in 1 byte?",
+      "options": ["4", "8", "16", "32"],
+      "correctIndex": 1,
+      "explanation": "One byte consists of 8 bits, capable of representing 256 distinct values (0 to 255)."
+    }
+  ]
+}

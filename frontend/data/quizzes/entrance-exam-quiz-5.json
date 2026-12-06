@@ -1,0 +1,1098 @@
+{
+  "id": "entrance-exam-quiz-5",
+  "title": "Entrance exam quiz 5",
+  "description": "Java, Web Technologies, SQL, and Computer Networking practice exam (63 questions).",
+  "difficulty": "Medium",
+  "category": "Java, Web, SQL, Networking",
+  "published": true,
+  "settings": {
+    "immediateFeedback": true
+  },
+  "questions": [
+    {
+      "id": "q28",
+      "topic": "Java",
+      "question": "Which of the following is the correct way to start a thread using a lambda expression?",
+      "options": [
+        "new Thread(() -> runTask()).start();",
+        "Thread t = new Thread(() -> { runTask(); });",
+        "new Thread(runTask).start();",
+        "Thread.start(() -> runTask());"
+      ],
+      "answer": 0,
+      "explanation": "Passes a Runnable lambda to Thread and calls .start() to begin execution on a new thread.",
+      "optionExplanations": [
+        null,
+        "Creates the Thread object but never calls .start().",
+        "runTask is not a valid expression/reference without call syntax or lambda.",
+        "Thread.start() is not a static method taking a lambda."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q29",
+      "topic": "Java",
+      "question": "In a switch expression (Java 14+), which symbol separates the case label(s) from the result?",
+      "options": [":", "->", "=>", "="],
+      "answer": 1,
+      "explanation": "Arrow syntax (case ... ->) separates switch labels from expressions or blocks without fall-through.",
+      "optionExplanations": [
+        ":: Traditional switch statement colon label (which can fall through or use yield in switch expressions).",
+        null,
+        "=>: Used in languages like JavaScript/C#, not Java switch expressions.",
+        "=: Assignment operator."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q30",
+      "topic": "Java",
+      "question": "Which of the following statements about the ClassLoader hierarchy is FALSE?",
+      "options": [
+        "The bootstrap class loader loads core Java classes.",
+        "The system (application) class loader loads classes from the classpath.",
+        "Custom class loaders must extend java.lang.ClassLoader.",
+        "A child class loader can delegate loading to its parent after attempting to load the class itself."
+      ],
+      "answer": 3,
+      "explanation": "By default, Java uses a parent-delegation model: a class loader delegates to its parent first before attempting to load the class itself.",
+      "optionExplanations": [
+        null,
+        null,
+        null,
+        "A child class loader delegates to its parent first rather than after attempting to load the class itself."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q31",
+      "topic": "Web",
+      "question": "Which HTML5 element is used to embed interactive content such as games or simulations?",
+      "options": ["<embed>", "<object>", "<canvas>", "<svg>"],
+      "answer": 2,
+      "explanation": "Provides a bitmap drawing surface manipulated via JavaScript, commonly used for 2D/WebGL games and simulations.",
+      "optionExplanations": [
+        "<embed>: Embeds external content or media plugins.",
+        "<object>: Embeds external resources like PDFs, media, or plugins.",
+        null,
+        "<svg>: Defines scalable vector graphics using XML elements."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q32",
+      "topic": "Web",
+      "question": "In CSS, which property controls the spacing between the border and the content of an element?",
+      "options": ["margin", "padding", "gap", "border-spacing"],
+      "answer": 1,
+      "explanation": "Clears space inside the element between its content area and its border.",
+      "optionExplanations": [
+        "margin: Creates space outside the element's border.",
+        null,
+        "gap: Controls spacing between grid/flex tracks/items.",
+        "border-spacing: Controls spacing between adjacent table cell borders when border-collapse is separate."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q33",
+      "topic": "Web",
+      "question": "Which JavaScript expression creates a deep copy of an object (assuming JSON-serializable values)?",
+      "options": [
+        "Object.clone()",
+        "JSON.parse(JSON.stringify(obj))",
+        "obj.copy()",
+        "Object.assign({}, obj)"
+      ],
+      "answer": 1,
+      "explanation": "Serializes to a JSON string and parses back into a new object with nested JSON-compatible values copied.",
+      "optionExplanations": [
+        "Object.clone(): Not a standard JavaScript method.",
+        null,
+        "obj.copy(): Not a built-in method on plain objects.",
+        "Object.assign({}, obj): Performs only a shallow copy (nested objects still share references)."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q34",
+      "topic": "Web",
+      "question": "What is the purpose of the async attribute on a <script> tag?",
+      "options": [
+        "Execute the script after the page finishes loading.",
+        "Download the script without blocking HTML parsing and execute when ready.",
+        "Prevent the script from being cached.",
+        "Defer execution until the DOMContentLoaded event."
+      ],
+      "answer": 1,
+      "explanation": "Fetches the script in parallel while parsing HTML, then pauses HTML parsing to execute as soon as the download completes.",
+      "optionExplanations": [
+        null,
+        null,
+        "Caching is controlled via HTTP cache headers, not async.",
+        "Closer to defer behavior (which waits until HTML parsing completes before DOMContentLoaded)."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q35",
+      "topic": "Web",
+      "question": "Which CSS selector selects every odd-numbered child element?",
+      "options": [
+        ":odd",
+        ":nth-child(odd)",
+        ":nth-of-type(2n+1)",
+        ":first-child"
+      ],
+      "answer": 2,
+      "explanation": ":nth-of-type(2n+1) matches every odd-indexed sibling of that element type (2n+1 yields 1, 3, 5...).",
+      "optionExplanations": [
+        ":odd: Not a standard CSS pseudo-class selector.",
+        ":nth-child(odd): Also selects odd-numbered children regardless of element type (key marks c).",
+        null,
+        ":first-child: Selects only the very first child element."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q36",
+      "topic": "Web",
+      "question": "In Flexbox, which property defines the direction of the main axis?",
+      "options": [
+        "flex-direction",
+        "flex-wrap",
+        "justify-content",
+        "align-items"
+      ],
+      "answer": 0,
+      "explanation": "flex-direction sets main axis direction to row, row-reverse, column, or column-reverse.",
+      "optionExplanations": [
+        null,
+        "flex-wrap: Controls whether flex items wrap onto multiple lines.",
+        "justify-content: Aligns items along the main axis.",
+        "align-items: Aligns items along the cross axis."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q37",
+      "topic": "Web",
+      "question": "Which of the following is the correct way to declare a constant in ES6?",
+      "options": [
+        "const PI = 3.14;",
+        "let PI = 3.14;",
+        "var PI = 3.14;",
+        "constant PI = 3.14;"
+      ],
+      "answer": 0,
+      "explanation": "const declares a block-scoped constant binding in ES6+.",
+      "optionExplanations": [
+        null,
+        "let: Declares a block-scoped variable that can be reassigned.",
+        "var: Declares a function/global-scoped variable that can be reassigned.",
+        "constant: Not a valid JavaScript keyword."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q38",
+      "topic": "Web",
+      "question": "What does the rel=\"noopener\" attribute do when added to an <a> tag with target=\"_blank\"?",
+      "options": [
+        "Prevents the new page from accessing the original page via window.opener.",
+        "Opens the link in a new browser window instead of a tab.",
+        "Forces the link to open in incognito mode.",
+        "Disables the link after the first click."
+      ],
+      "answer": 0,
+      "explanation": "Sets window.opener to null in the opened page, mitigating tabnabbing security risks.",
+      "optionExplanations": [
+        null,
+        null,
+        null,
+        "None of these are controlled by rel=\"noopener\"."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q39",
+      "topic": "Web",
+      "question": "Which HTTP status code indicates that the request has succeeded and a new resource was created?",
+      "options": ["200", "201", "202", "204"],
+      "answer": 1,
+      "explanation": "Standard success response when a request (typically POST/PUT) creates a new resource.",
+      "optionExplanations": [
+        "200: OK — General successful request.",
+        null,
+        "202: Accepted — Request accepted for processing, not yet completed.",
+        "204: No Content — Request succeeded with no response body returned."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q40",
+      "topic": "Web",
+      "question": "In a CSS @media rule, which feature specifies high-resolution (retina) displays?",
+      "options": [
+        "min-resolution: 2dppx",
+        "max-resolution: 1dppx",
+        "-webkit-min-device-pixel-ratio: 2",
+        "resolution: high"
+      ],
+      "answer": 2,
+      "explanation": "-webkit-min-device-pixel-ratio: 2 targets high-DPI/Retina displays with at least 2 physical pixels per CSS pixel (as well as min-resolution: 2dppx in standard media queries).",
+      "optionExplanations": [
+        "Standard resolution media feature (2 dots per pixel).",
+        "Targets standard/low-resolution displays (at most 1dppx).",
+        null,
+        "high is not a valid keyword value for resolution."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q41",
+      "topic": "Web",
+      "question": "Which attribute is used to associate a <label> with an <input> element?",
+      "options": [
+        "for attribute on <label>",
+        "id attribute on <label>",
+        "name attribute on <input>",
+        "class attribute on <input>"
+      ],
+      "answer": 0,
+      "explanation": "Matches the target <input> element's id attribute to link label and control.",
+      "optionExplanations": [
+        null,
+        "id on <label> uniquely identifies the label itself, not the target input.",
+        "name identifies form data keys during submission.",
+        "class groups elements for styling or scripting."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q42",
+      "topic": "Web",
+      "question": "Which of the following JavaScript expressions returns a Promise that resolves after 2 seconds?",
+      "options": [
+        "setTimeout(() => Promise.resolve(), 2000)",
+        "new Promise(r => setTimeout(r, 2000))",
+        "Promise.delay(2000)",
+        "async function() { await 2000; }"
+      ],
+      "answer": 1,
+      "explanation": "Wraps setTimeout inside a Promise executor and calls resolve (r) after 2000 ms.",
+      "optionExplanations": [
+        "setTimeout returns a timer ID, not a Promise.",
+        null,
+        "Promise.delay is not a built-in JavaScript method.",
+        "Awaiting a raw number 2000 resolves immediately without waiting 2 seconds."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q43",
+      "topic": "Web",
+      "question": "Which CSS property adds a shadow to a box?",
+      "options": [
+        "box-shadow",
+        "text-shadow",
+        "shadow",
+        "filter: drop-shadow()"
+      ],
+      "answer": 0,
+      "explanation": "box-shadow adds shadow effects around an element's frame/box.",
+      "optionExplanations": [
+        null,
+        "text-shadow: Adds shadow to text characters, not the box itself.",
+        "shadow: Not a standard CSS property.",
+        "filter: drop-shadow(): Applies a filter shadow along alpha/shape contours."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q44",
+      "topic": "Web",
+      "question": "In the DOM, which expression removes a child element from its parent?",
+      "options": [
+        "node.delete()",
+        "node.removeChild(node)",
+        "node.parentNode.removeChild(node)",
+        "node.detach()"
+      ],
+      "answer": 2,
+      "explanation": "Calls removeChild on the element's parent node passing node as the child to remove.",
+      "optionExplanations": [
+        null,
+        "Calling removeChild(node) on node itself would only work if node were its own child.",
+        null,
+        "Not standard DOM removal methods (modern DOM uses node.remove())."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q45",
+      "topic": "Web",
+      "question": "Which of these is a valid way to import a module in ES6?",
+      "options": [
+        "import {foo} from \"./module.js\";",
+        "require(\"./module.js\").foo;",
+        "include \"./module.js\"",
+        "using \"./module.js\""
+      ],
+      "answer": 0,
+      "explanation": "Standard ES6 module named import syntax.",
+      "optionExplanations": [
+        null,
+        "CommonJS (Node.js) require() syntax, not ES6 module import.",
+        null,
+        "Not JavaScript module import keywords."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q46",
+      "topic": "Web",
+      "question": "Which attribute defines the character encoding of an HTML document?",
+      "options": ["charset", "encoding", "type", "lang"],
+      "answer": 0,
+      "explanation": "Used in <meta charset=\"UTF-8\"> to specify character encoding.",
+      "optionExplanations": [
+        null,
+        "encoding: Not the HTML <meta> encoding attribute.",
+        "type: Specifies MIME/media type or input/button type.",
+        "lang: Specifies the primary language of the element/document (e.g., lang=\"en\")."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q47",
+      "topic": "Web",
+      "question": "In CSS Grid, which property defines how many columns (and their sizes) the grid has?",
+      "options": [
+        "grid-template-columns",
+        "grid-columns",
+        "grid-auto-columns",
+        "grid-column-count"
+      ],
+      "answer": 0,
+      "explanation": "grid-template-columns defines explicit column tracks and sizes in a CSS Grid container.",
+      "optionExplanations": [
+        null,
+        null,
+        "grid-auto-columns: Defines sizing for implicitly created extra column tracks.",
+        "Not standard CSS Grid properties."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q48",
+      "topic": "Web",
+      "question": "What does preloading/prefetching a resource indicate?",
+      "options": [
+        "Load the resource as soon as possible, before it is needed.",
+        "Load the resource only after the first navigation.",
+        "Prevent the resource from being cached.",
+        "Defer loading until the user interacts with the page."
+      ],
+      "answer": 0,
+      "explanation": "Instructs the browser to fetch the resource early so it is ready when needed.",
+      "optionExplanations": [
+        null,
+        null,
+        null,
+        "Do not describe early resource fetching/preloading."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q49",
+      "topic": "Web",
+      "question": "Which JavaScript array method does not modify the original array but returns a new array?",
+      "options": ["push()", "splice()", "map()", "pop()"],
+      "answer": 2,
+      "explanation": "Creates and returns a new array with transformed elements without mutating the original array.",
+      "optionExplanations": [
+        "push(): Mutates the array by adding elements to the end.",
+        "splice(): Mutates the array by removing/replacing/inserting elements in place.",
+        null,
+        "pop(): Mutates the array by removing the last element."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q50",
+      "topic": "Web",
+      "question": "Which CSS selector targets an element with both the classes card and active?",
+      "options": [".card .active", ".card#active", ".card.active", "card.active"],
+      "answer": 2,
+      "explanation": "Chained class selectors without spaces match a single element having both classes.",
+      "optionExplanations": [
+        ".card .active: Matches an .active element inside a .card element.",
+        ".card#active: Matches an element with class card and ID active.",
+        null,
+        "card.active: Matches a <card> tag with class active."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q51",
+      "topic": "Web",
+      "question": "Which of the following is NOT a valid HTTP request method?",
+      "options": ["GET", "POST", "FETCH", "DELETE"],
+      "answer": 2,
+      "explanation": "fetch() is a JavaScript Web API for making requests, not an HTTP method verb.",
+      "optionExplanations": [
+        null,
+        null,
+        null,
+        "Standard HTTP request methods (GET retrieves, POST submits/creates, DELETE removes)."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q52",
+      "topic": "Web",
+      "question": "In an SVG image, which element defines a rectangle?",
+      "options": ["<circle>", "<rect>", "<ellipse>", "<line>"],
+      "answer": 1,
+      "explanation": "Draws a rectangle in SVG using attributes like x, y, width, and height.",
+      "optionExplanations": [
+        "<circle>: Draws a circle defined by center coordinates and radius r.",
+        null,
+        "<ellipse>: Draws an oval/ellipse with horizontal and vertical radii rx and ry.",
+        "<line>: Draws a straight line segment between two points."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q53",
+      "topic": "Web",
+      "question": "Which property of the Canvas RenderingContext2D object sets the color used for stroke operations?",
+      "options": ["fillStyle", "strokeStyle", "color", "lineColor"],
+      "answer": 1,
+      "explanation": "Sets the color, gradient, or pattern used for outlines/strokes on the canvas.",
+      "optionExplanations": [
+        "fillStyle: Sets the fill color/style used inside shapes.",
+        null,
+        null,
+        "Not properties of CanvasRenderingContext2D."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q54",
+      "topic": "Web",
+      "question": "Which attribute on a <script> tag downloads in parallel and executes after HTML parsing finishes (before DOMContentLoaded)?",
+      "options": ["async", "defer", "module", "nomodule"],
+      "answer": 1,
+      "explanation": "Downloads asynchronously without blocking HTML parsing and executes in document order after parsing completes.",
+      "optionExplanations": [
+        "async: Executes as soon as downloaded, potentially before HTML parsing finishes.",
+        null,
+        "module: Marks script as an ES module (deferred by default).",
+        "nomodule: Fallback script for browsers that do not support ES modules."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q55",
+      "topic": "Web",
+      "question": "Which of the following values for the CSS display property creates a flex container?",
+      "options": ["block", "inline", "flex", "grid"],
+      "answer": 2,
+      "explanation": "Turns an element into a block-level flex container for its direct children.",
+      "optionExplanations": [
+        "block: Standard block layout box.",
+        "inline: Standard inline layout box.",
+        null,
+        "grid: Creates a CSS Grid layout container."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q56",
+      "topic": "Web",
+      "question": "What does the Content-Type: application/json header indicate?",
+      "options": [
+        "The request body is HTML.",
+        "The response body is plain text.",
+        "The body contains JSON data.",
+        "The body contains XML data."
+      ],
+      "answer": 2,
+      "explanation": "Specifies that the HTTP payload is formatted as JSON.",
+      "optionExplanations": [
+        "HTML content type is typically text/html.",
+        "Plain text content type is text/plain.",
+        null,
+        "XML content type is typically application/xml or text/xml."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q57",
+      "topic": "Web",
+      "question": "Which JavaScript operator performs strict equality (both value and type)?",
+      "options": ["==", "===", "=", "!="],
+      "answer": 1,
+      "explanation": "Compares both value and data type without performing type coercion.",
+      "optionExplanations": [
+        "==: Loose equality operator (performs type coercion).",
+        null,
+        "=: Assignment operator.",
+        "!=: Loose inequality operator."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q58",
+      "topic": "Web",
+      "question": "In CSS, which property determines how the background image is tiled/repeated?",
+      "options": [
+        "background-repeat",
+        "background-size",
+        "background-position",
+        "background-clip"
+      ],
+      "answer": 0,
+      "explanation": "background-repeat controls whether and how a background image repeats (repeat, no-repeat, repeat-x, repeat-y).",
+      "optionExplanations": [
+        null,
+        "background-size: Controls dimensions/scaling of the background image (e.g., cover, contain).",
+        "background-position: Controls starting position of the background image.",
+        "background-clip: Controls how far the background (color or image) extends within the box."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q59",
+      "topic": "Web",
+      "question": "Which HTML5 element is intended for self-contained content that could be syndicated (e.g., a blog entry)?",
+      "options": ["<section>", "<article>", "<aside>", "<nav>"],
+      "answer": 1,
+      "explanation": "Represents a self-contained composition such as a blog post, news story, or forum post.",
+      "optionExplanations": [
+        "<section>: Groups related content thematically within a document.",
+        null,
+        "<aside>: Content tangentially related to surrounding content (such as a sidebar).",
+        "<nav>: Container for major navigation links."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q60",
+      "topic": "Web",
+      "question": "Which of the following RESTful conventions is incorrect?",
+      "options": [
+        "Use GET /users to retrieve a list of users.",
+        "Use POST /users to create a new user.",
+        "Use PUT /users/{id} to partially update a user.",
+        "Use DELETE /users/{id} to remove a user."
+      ],
+      "answer": 2,
+      "explanation": "PUT typically replaces/updates a full resource, whereas PATCH is used for partial updates.",
+      "optionExplanations": [
+        null,
+        null,
+        null,
+        "Standard RESTful conventions for reading a collection, creating a resource, and deleting a resource by ID."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q61",
+      "topic": "SQL",
+      "question": "Which clause is used to restrict the rows returned by a SELECT statement?",
+      "options": ["HAVING", "WHERE", "GROUP BY", "ORDER BY"],
+      "answer": 1,
+      "explanation": "Filters individual rows based on specified conditions before grouping or aggregation.",
+      "optionExplanations": [
+        "HAVING: Filters groups after GROUP BY aggregation.",
+        null,
+        "GROUP BY: Groups rows with matching column values.",
+        "ORDER BY: Sorts the resulting rows."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q62",
+      "topic": "SQL",
+      "question": "What does the COUNT(*) function count?",
+      "options": [
+        "All non-NULL values in a column.",
+        "All rows including those with NULL values.",
+        "Only rows where the column is NULL.",
+        "Distinct values in a column."
+      ],
+      "answer": 1,
+      "explanation": "Counts every row matching the query regardless of NULLs in columns.",
+      "optionExplanations": [
+        "Describes COUNT(column_name), which ignores NULLs in that column.",
+        null,
+        "Would require filtering with WHERE column_name IS NULL.",
+        "Requires COUNT(DISTINCT column_name)."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q63",
+      "topic": "SQL",
+      "question": "Which SQL statement adds a new column named email to the customers table?",
+      "options": [
+        "ALTER TABLE customers ADD COLUMN email VARCHAR(255);",
+        "UPDATE customers SET email = ...;",
+        "INSERT INTO customers (email) VALUES (NULL);",
+        "MODIFY TABLE customers ADD email VARCHAR(255);"
+      ],
+      "answer": 0,
+      "explanation": "Standard DDL syntax for adding a column to an existing table.",
+      "optionExplanations": [
+        null,
+        "Updates existing row data, not table structure.",
+        "Inserts a new row into existing columns.",
+        "MODIFY TABLE is invalid SQL syntax."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q64",
+      "topic": "SQL",
+      "question": "Which keyword is used to remove duplicate rows from a SELECT result?",
+      "options": ["UNIQUE", "DISTINCT", "GROUP BY", "HAVING"],
+      "answer": 1,
+      "explanation": "Eliminates duplicate rows from the output of a SELECT query.",
+      "optionExplanations": [
+        "UNIQUE: Constraint used in table definitions, not a query deduplication keyword.",
+        null,
+        "GROUP BY: Groups rows for aggregation (can also collapse identical group keys).",
+        "HAVING: Filters grouped rows."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q65",
+      "topic": "SQL",
+      "question": "Which of the following is a valid INNER JOIN syntax?",
+      "options": [
+        "SELECT * FROM A INNER JOIN B ON A.id = B.id;",
+        "SELECT ... FROM A, B WHERE A.id = B.id;",
+        "SELECT * FROM A LEFT JOIN B;",
+        "SELECT * FROM A RIGHT OUTER B;"
+      ],
+      "answer": 0,
+      "explanation": "Explicit ANSI INNER JOIN syntax with an ON join condition.",
+      "optionExplanations": [
+        null,
+        "Older comma-separated implicit join syntax (and missing *).",
+        "LEFT JOIN requires an ON or USING condition.",
+        "Missing the JOIN keyword (RIGHT OUTER JOIN ... ON ...)."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q66",
+      "topic": "SQL",
+      "question": "In SQL, which of the following aggregates returns the maximum value of a column?",
+      "options": ["MAX()", "MIN()", "SUM()", "AVG()"],
+      "answer": 0,
+      "explanation": "Returns the highest value in a set of values.",
+      "optionExplanations": [
+        null,
+        "MIN(): Returns the lowest/minimum value.",
+        "SUM(): Returns the total sum of numeric values.",
+        "AVG(): Returns the average (mean) of numeric values."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q67",
+      "topic": "SQL",
+      "question": "Which statement creates a view named active_orders that shows only orders with status = 'ACTIVE'?",
+      "options": [
+        "CREATE VIEW active_orders AS SELECT * FROM orders WHERE status = 'ACTIVE';",
+        "CREATE TABLE active_orders AS SELECT * FROM orders WHERE status = 'ACTIVE';",
+        "ALTER VIEW active_orders ADD SELECT * FROM orders WHERE status = 'ACTIVE';",
+        "INSERT INTO active_orders SELECT * FROM orders WHERE status = 'ACTIVE';"
+      ],
+      "answer": 0,
+      "explanation": "Defines a virtual table backed by the query.",
+      "optionExplanations": [
+        null,
+        "Creates a physical table copy (CTAS), not a view.",
+        "Invalid view syntax.",
+        "Inserts rows into an existing table/view."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q68",
+      "topic": "SQL",
+      "question": "Which command deletes all rows from the logs table while keeping the table structure?",
+      "options": [
+        "DROP TABLE logs;",
+        "TRUNCATE TABLE logs;",
+        "DELETE FROM logs;",
+        "REMOVE FROM logs;"
+      ],
+      "answer": 1,
+      "explanation": "Quickly removes all rows and deallocates data pages while preserving the table structure. (DELETE FROM logs; also deletes all rows but logs individual row deletions).",
+      "optionExplanations": [
+        "DROP TABLE logs;: Removes the entire table definition and data.",
+        null,
+        "DELETE FROM logs;: Deletes all rows row-by-row while keeping table structure.",
+        "REMOVE FROM logs;: Not valid SQL syntax."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q69",
+      "topic": "SQL",
+      "question": "Which constraint ensures that each value in a column is unique and cannot be NULL?",
+      "options": ["PRIMARY KEY", "UNIQUE", "NOT NULL", "CHECK"],
+      "answer": 0,
+      "explanation": "Enforces both uniqueness and non-nullability (NOT NULL) to uniquely identify each row.",
+      "optionExplanations": [
+        null,
+        "UNIQUE: Ensures uniqueness, though multiple NULLs may be allowed depending on DBMS rules.",
+        "NOT NULL: Disallows NULL values but does not enforce uniqueness.",
+        "CHECK: Enforces a boolean condition on column values."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q70",
+      "topic": "SQL",
+      "question": "Which SQL clause is used to group rows that have the same values in specified columns?",
+      "options": ["GROUP BY", "ORDER BY", "HAVING", "DISTINCT"],
+      "answer": 0,
+      "explanation": "Collects identical values into groups so aggregate functions can summarize each group.",
+      "optionExplanations": [
+        null,
+        "ORDER BY: Sorts output rows.",
+        "HAVING: Filters grouped rows.",
+        "DISTINCT: Removes duplicate result rows."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q71",
+      "topic": "Networking",
+      "question": "Which TCP flag is used to acknowledge receipt of data packets?",
+      "options": ["SYN", "FIN", "RST", "ACK"],
+      "answer": 3,
+      "explanation": "Acknowledgment flag confirming receipt of sequence numbers/segments.",
+      "optionExplanations": [
+        "SYN: Synchronize flag used to initiate a TCP connection.",
+        "FIN: Finish flag used to gracefully close a connection half.",
+        "RST: Reset flag used to abruptly abort/reset a connection.",
+        null
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q72",
+      "topic": "Networking",
+      "question": "The default subnet mask for a Class B network is:",
+      "options": ["255.0.0.0", "255.255.0.0", "255.255.255.0", "255.255.255.255"],
+      "answer": 1,
+      "explanation": "Class B uses 16 network bits (/16) by default.",
+      "optionExplanations": [
+        "255.0.0.0: Default mask for Class A (/8).",
+        null,
+        "255.255.255.0: Default mask for Class C (/24).",
+        "255.255.255.255: 32-bit host/broadcast mask (/32)."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q73",
+      "topic": "Networking",
+      "question": "Which port number is officially assigned to the Domain Name System (DNS) service?",
+      "options": ["21", "53", "80", "443"],
+      "answer": 1,
+      "explanation": "DNS uses port 53 (both UDP for standard queries and TCP for zone transfers/large responses).",
+      "optionExplanations": [
+        "21: FTP control port.",
+        null,
+        "80: HTTP web traffic port.",
+        "443: HTTPS encrypted web traffic port."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q74",
+      "topic": "Networking",
+      "question": "In the OSI model, which layer is responsible for end-to-end reliability and flow control?",
+      "options": ["Network", "Data Link", "Transport", "Session"],
+      "answer": 2,
+      "explanation": "Provides segmentation, flow control, error recovery, and reliable delivery (e.g., TCP).",
+      "optionExplanations": [
+        "Network: Layer 3 — Logical IP addressing and routing across networks.",
+        "Data Link: Layer 2 — MAC addressing and node-to-node frame delivery.",
+        null,
+        "Session: Layer 5 — Establishes, manages, and terminates sessions between applications."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q75",
+      "topic": "Networking",
+      "question": "A MAC address is 48 bits long. How many colon-separated hexadecimal octets does it contain?",
+      "options": ["4", "6", "8", "12"],
+      "answer": 1,
+      "explanation": "48 bits equals 6 bytes (octets), each written as 2 hex digits (e.g., 00:1A:2B:3C:4D:5E).",
+      "optionExplanations": [
+        "4: Number of decimal octets in an IPv4 address.",
+        null,
+        "8: Number of 16-bit hextets in an IPv6 address.",
+        "12: Total number of hexadecimal digits (characters) in a 48-bit MAC address."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q76",
+      "topic": "Networking",
+      "question": "Which of the following IPv4 addresses is a broadcast address for the subnet 10.0.0.0/8?",
+      "options": ["10.255.255.255", "10.0.0.0", "10.0.0.255", "10.255.0.0"],
+      "answer": 0,
+      "explanation": "Setting all 24 host bits in 10.0.0.0/8 to 1 gives 10.255.255.255.",
+      "optionExplanations": [
+        null,
+        "10.0.0.0: Network address of 10.0.0.0/8.",
+        "10.0.0.255: Broadcast address of a smaller 10.0.0.0/24 subnet, not the entire /8 block.",
+        "10.255.0.0: A host/subnet address within 10.0.0.0/8."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q77",
+      "topic": "Networking",
+      "question": "The TCP/IP model's Internet layer corresponds primarily to which OSI layer?",
+      "options": ["Physical", "Data Link", "Network", "Session"],
+      "answer": 2,
+      "explanation": "Handles logical addressing and routing of packets across networks.",
+      "optionExplanations": [
+        "Physical: Aligns closer to the TCP/IP Network Access / Link layer.",
+        "Data Link: Aligns closer to the TCP/IP Network Access / Link layer.",
+        null,
+        "Session: Aligns with the TCP/IP Application layer."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q78",
+      "topic": "Networking",
+      "question": "Which well-known port is used by the Secure Shell (SSH) protocol?",
+      "options": ["22", "23", "25", "110"],
+      "answer": 0,
+      "explanation": "SSH uses TCP port 22 for encrypted remote login and command execution.",
+      "optionExplanations": [
+        null,
+        "23: Telnet (unencrypted remote terminal).",
+        "25: SMTP (email transfer).",
+        "110: POP3 (email retrieval)."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q79",
+      "topic": "Networking",
+      "question": "What does the \"/24\" CIDR notation indicate about the subnet mask?",
+      "options": [
+        "24 host bits are available.",
+        "The mask is 255.255.255.0.",
+        "There are 24 possible subnets.",
+        "The address is an IPv6 /24 block."
+      ],
+      "answer": 1,
+      "explanation": "24 network bits (three octets of 1s) correspond to 255.255.255.0.",
+      "optionExplanations": [
+        "Leaves 32 - 24 = 8 host bits (not 24).",
+        null,
+        "There are 24 possible subnets: Depends on borrowing bits from the host portion, not /24 alone.",
+        "The address is an IPv6 /24 block: Misinterprets CIDR prefix length."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q80",
+      "topic": "Networking",
+      "question": "Which OSI layer is responsible for error detection using a Checksum/FCS?",
+      "options": ["Physical", "Data Link", "Network", "Transport"],
+      "answer": 1,
+      "explanation": "Appends the Frame Check Sequence (FCS) to frames to detect link-layer transmission errors.",
+      "optionExplanations": [
+        "Physical: Deals with raw bits/signals on physical media.",
+        null,
+        "Network: Routes IP packets.",
+        "Transport: Provides end-to-end reliability and segment checksums."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q81",
+      "topic": "Networking",
+      "question": "In Ethernet, what is the purpose of the Frame Check Sequence (FCS)?",
+      "options": [
+        "Identify the source MAC address.",
+        "Detect transmission errors.",
+        "Indicate the frame's priority.",
+        "Provide flow control."
+      ],
+      "answer": 1,
+      "explanation": "Holds a CRC value calculated over the frame so the receiver can check if bits were corrupted in transit.",
+      "optionExplanations": [
+        "Done by the Source MAC address field in the Ethernet header.",
+        null,
+        "Handled by priority bits (e.g., 802.1p/Q).",
+        "Handled by mechanisms like PAUSE frames or TCP windowing."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q82",
+      "topic": "Networking",
+      "question": "Which of the following ports is well-known for HTTP?",
+      "options": ["80", "443", "8080", "65535"],
+      "answer": 0,
+      "explanation": "Default well-known port for unencrypted HTTP web traffic.",
+      "optionExplanations": [
+        null,
+        "443: Default port for HTTPS.",
+        "8080: Common alternative/proxy HTTP port (outside the 0–1023 well-known range).",
+        "65535: Highest TCP/UDP port number (ephemeral range)."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q83",
+      "topic": "Networking",
+      "question": "An IPv4 address of 172.16.0.0/12 belongs to which address class?",
+      "options": ["Class A", "Class B", "Class C", "Class D"],
+      "answer": 1,
+      "explanation": "Addresses starting with 172.16–172.31 fall in the Class B private range (128–191 first octet).",
+      "optionExplanations": [
+        "Class A: First octet 1–126.",
+        null,
+        "Class C: First octet 192–223.",
+        "Class D: Multicast range (224–239)."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q84",
+      "topic": "Networking",
+      "question": "Which protocol translates a domain name to an IP address?",
+      "options": ["DHCP", "ARP", "DNS", "FTP"],
+      "answer": 2,
+      "explanation": "Resolves human-readable domain names (like example.com) into IP addresses.",
+      "optionExplanations": [
+        "DHCP: Dynamically assigns IP addresses and network configuration to hosts.",
+        "ARP: Resolves known IPv4 addresses to local MAC addresses.",
+        null,
+        "FTP: Transfers files between client and server over a network."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q85",
+      "topic": "Networking",
+      "question": "Which statement about a subnet mask is TRUE?",
+      "options": [
+        "It can be larger than the IP address it masks.",
+        "It determines the number of possible subnets and hosts per subnet.",
+        "It is only used in IPv6 networks.",
+        "It is the same for every network regardless of size."
+      ],
+      "answer": 1,
+      "explanation": "Dividing bits between network and host portions determines subnet and host capacity.",
+      "optionExplanations": [
+        "An IPv4 subnet mask is always 32 bits, matching the IPv4 address length.",
+        null,
+        "Subnet masks apply to IPv4 (IPv6 uses prefix lengths).",
+        "Masks vary depending on network size and subnetting needs."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q86",
+      "topic": "Networking",
+      "question": "Which TCP flag is used to gracefully terminate a connection?",
+      "options": ["SYN", "FIN", "RST", "ACK"],
+      "answer": 1,
+      "explanation": "Indicates the sender has no more data to send and is closing its side of the connection.",
+      "optionExplanations": [
+        "SYN: Initiates a TCP connection.",
+        null,
+        "RST: Abruptly resets/terminates a connection.",
+        "ACK: Acknowledges received segments."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q87",
+      "topic": "Networking",
+      "question": "The term \"port forwarding\" is most closely associated with which device?",
+      "options": ["Switch", "Router", "Hub", "Bridge"],
+      "answer": 1,
+      "explanation": "Typically configured on a NAT router to forward incoming traffic on a specific external port to an internal IP and port.",
+      "optionExplanations": [
+        "Switch: Forwards Ethernet frames within a LAN based on MAC addresses.",
+        null,
+        "Hub: Broadcasts incoming signals out of all ports at Layer 1.",
+        "Bridge: Connects and filters traffic between two LAN segments at Layer 2."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q88",
+      "topic": "Networking",
+      "question": "Which OSI layer is often associated with encryption/formatting (e.g., SSL/TLS)?",
+      "options": ["Presentation", "Session", "Transport", "Application"],
+      "answer": 2,
+      "explanation": "Exam key marks option c (Transport); in standard OSI theory, encryption and data formatting belong to the Presentation layer (Layer 6), while TLS runs above Transport (Layer 4).",
+      "optionExplanations": [
+        "Presentation: Layer 6 — Data representation, translation, compression, and encryption.",
+        "Session: Layer 5 — Session management and synchronization.",
+        null,
+        "Application: Layer 7 — End-user network applications and protocols."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q89",
+      "topic": "Networking",
+      "question": "A device with MAC address 00-1A-2B-3C-4D-5E receives a frame addressed to FF-FF-FF-FF-FF-FF. What type of frame is this?",
+      "options": ["Unicast", "Multicast", "Broadcast", "Anycast"],
+      "answer": 2,
+      "explanation": "FF:FF:FF:FF:FF:FF is the Ethernet broadcast MAC address sent to all devices on the local broadcast domain.",
+      "optionExplanations": [
+        "Unicast: Addressed to a single specific destination MAC address.",
+        "Multicast: Addressed to a specific group of interested hosts.",
+        null,
+        "Anycast: Routes traffic to the nearest/best node among a group of destinations (typically IPv6/routing)."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q90",
+      "topic": "Networking",
+      "question": "Which of the following best describes the function of the Internet layer in the TCP/IP model?",
+      "options": [
+        "Provides physical transmission of bits.",
+        "Handles logical addressing and routing of packets.",
+        "Manages end-to-end reliability and flow control.",
+        "Offers application-specific services such as email and web browsing."
+      ],
+      "answer": 1,
+      "explanation": "Uses IP addresses to route packets across interconnected networks.",
+      "optionExplanations": [
+        "Physical/Link layer responsibility.",
+        null,
+        "Transport layer responsibility.",
+        "Application layer responsibility."
+      ],
+      "answerSource": "pdf"
+    }
+  ]
+}

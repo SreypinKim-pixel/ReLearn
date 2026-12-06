@@ -1,0 +1,71 @@
+{
+  "id": "quiz-1",
+  "title": "Quiz 1: Web Fundamentals (HTML & CSS)",
+  "subject": "Web Development",
+  "difficulty": "Beginner",
+  "questions": [
+    {
+      "id": "q1",
+      "topic": "Semantic HTML",
+      "question": "Which HTML element is best suited for wrapping the main navigation links of a website?",
+      "options": ["<section>", "<nav>", "<aside>", "<header>"],
+      "correctIndex": 1,
+      "explanation": "The <nav> element semantically identifies a major block of navigation links, helping screen readers and search engines understand page structure."
+    },
+    {
+      "id": "q2",
+      "topic": "HTML Accessibility",
+      "question": "Why should decorative or meaningful images include an alt attribute?",
+      "options": [
+        "It increases image file resolution automatically",
+        "It provides text descriptions for screen readers and displays if the image fails to load",
+        "It prevents CSS from styling the image",
+        "It is required for PNG images only"
+      ],
+      "correctIndex": 1,
+      "explanation": "The alt attribute supplies accessible descriptions for assistive technologies and acts as fallback text when an image cannot load."
+    },
+    {
+      "id": "q3",
+      "topic": "CSS Box Model",
+      "question": "Which CSS property controls the space between an element's content and its border?",
+      "options": ["margin", "padding", "gap", "outline"],
+      "correctIndex": 1,
+      "explanation": "Padding sits inside the border around the content, whereas margin creates space outside the border."
+    },
+    {
+      "id": "q4",
+      "topic": "CSS Layout",
+      "question": "When using box-sizing: border-box, what does an element's width property include?",
+      "options": [
+        "Content only",
+        "Content, padding, and border",
+        "Content and margin",
+        "Padding and margin only"
+      ],
+      "correctIndex": 1,
+      "explanation": "With box-sizing: border-box, declared width and height include content, padding, and border, making responsive sizing more predictable."
+    },
+    {
+      "id": "q5",
+      "topic": "Responsive Design",
+      "question": "What is the purpose of the <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" /> tag?",
+      "options": [
+        "It loads Google Fonts faster",
+        "It tells mobile browsers to match the page width to the device screen width",
+        "It disables zooming on desktop browsers",
+        "It activates CSS Grid automatically"
+      ],
+      "correctIndex": 1,
+      "explanation": "Setting width=device-width prevents mobile browsers from shrinking a wide desktop layout down to fit a small screen."
+    },
+    {
+      "id": "q6",
+      "topic": "CSS Selectors",
+      "question": "Which selector targets all <a> elements inside an element with class \"nav-links\"?",
+      "options": [".nav-links + a", ".nav-links a", "#nav-links > a", "a.nav-links"],
+      "correctIndex": 1,
+      "explanation": "A space between selectors (.nav-links a) is the descendant combinator, matching any <a> inside .nav-links."
+    }
+  ]
+}

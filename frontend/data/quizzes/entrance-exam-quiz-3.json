@@ -1,0 +1,493 @@
+{
+  "id": "entrance-exam-quiz-3",
+  "title": "Entrance exam quiz 3",
+  "description": "SQL queries, constraints, joins, and Computer Networking (TCP/IP, OSI, subnetting, ports) practice test.",
+  "difficulty": "Easy",
+  "category": "SQL, Networking",
+  "published": true,
+  "settings": {
+    "immediateFeedback": true
+  },
+  "questions": [
+    {
+      "id": "q62",
+      "topic": "SQL",
+      "question": "Which clause is used to filter records in a SQL query?",
+      "options": ["FILTER", "WHERE", "HAVING", "CONDITION"],
+      "answer": 1,
+      "explanation": "Filters rows prior to grouping or aggregation.",
+      "optionExplanations": [
+        null,
+        null,
+        "Used specifically to filter aggregated group results after GROUP BY.",
+        "Non-existent SQL row filter keywords."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q63",
+      "topic": "SQL",
+      "question": "What does the INSERT INTO statement do?",
+      "options": [
+        "Updates existing records",
+        "Adds new records to a table",
+        "Creates a new table",
+        "Deletes records from a table"
+      ],
+      "answer": 1,
+      "explanation": "Appends new rows into specified target database table.",
+      "optionExplanations": [
+        "Performed via SQL UPDATE.",
+        null,
+        "Performed via SQL CREATE TABLE.",
+        "Performed via SQL DELETE FROM."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q64",
+      "topic": "SQL",
+      "question": "Which SQL keyword is used to sort the result set?",
+      "options": ["SORT BY", "ORDER BY", "ARRANGE BY", "GROUP BY"],
+      "answer": 1,
+      "explanation": "Orders query output ascending (`ASC`) or descending (`DESC`).",
+      "optionExplanations": [
+        null,
+        null,
+        "Invalid SQL keywords.",
+        "Aggregates records into summary rows."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q65",
+      "topic": "SQL",
+      "question": "What is the purpose of the GROUP BY clause?",
+      "options": [
+        "To group rows that have the same values in specified columns into summary rows",
+        "To select unique records",
+        "To order the results alphabetically",
+        "To join two tables together"
+      ],
+      "answer": 0,
+      "explanation": "Aggregates data across identical column values for functions like `SUM()`, `COUNT()`.",
+      "optionExplanations": [
+        null,
+        "Done using SELECT DISTINCT.",
+        "Done using ORDER BY.",
+        "Done using JOIN clauses."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q66",
+      "topic": "SQL",
+      "question": "Which type of join returns all records when there is a match in either the left or right table?",
+      "options": ["INNER JOIN", "LEFT JOIN", "RIGHT JOIN", "FULL OUTER JOIN"],
+      "answer": 3,
+      "explanation": "Retains all records from both tables, filling unmatched sides with NULLs.",
+      "optionExplanations": [
+        "Returns matching records in both tables only.",
+        "Returns all left table records and matching right table records.",
+        "Returns all right table records and matching left table records.",
+        null
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q67",
+      "topic": "SQL",
+      "question": "Which SQL function is used to count the number of rows?",
+      "options": ["COUNT()", "SUM()", "TOTAL()", "NUMBER()"],
+      "answer": 0,
+      "explanation": "Aggregate function counting total dataset records matching query criteria.",
+      "optionExplanations": [
+        null,
+        "Calculates total numeric sum of values in a column.",
+        null,
+        "Non-existent standard SQL functions."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q68",
+      "topic": "SQL",
+      "question": "What does the DELETE statement do?",
+      "options": [
+        "Removes the table structure",
+        "Deletes the database",
+        "Removes rows from a table",
+        "Erases specific columns"
+      ],
+      "answer": 2,
+      "explanation": "Removes specific data rows matching WHERE filters.",
+      "optionExplanations": [
+        "Removes table structure: Done via DROP TABLE.",
+        "Deletes database: Done via DROP DATABASE.",
+        null,
+        "Erases specific columns: Done via ALTER TABLE DROP COLUMN."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q69",
+      "topic": "SQL",
+      "question": "Which constraint ensures that a column cannot have NULL values?",
+      "options": ["NOT NULL", "UNIQUE", "PRIMARY KEY", "FOREIGN KEY"],
+      "answer": 0,
+      "explanation": "Explicitly restricts a column from storing missing/NULL values.",
+      "optionExplanations": [
+        null,
+        "Prevents duplicates, but allows NULL entries.",
+        "Combines UNIQUE and NOT NULL, but specific single column nullability constraint keyword is `NOT NULL`.",
+        "Enforces referential integrity linking to another table."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q70",
+      "topic": "SQL",
+      "question": "What is the correct syntax to update a record in a table?",
+      "options": [
+        "UPDATE table_name SET column1 = value1 WHERE condition;",
+        "MODIFY table_name SET column1 = value1;",
+        "EDIT table_name COLUMN column1 value1;",
+        "SAVE table_name SET column1 = value1;"
+      ],
+      "answer": 0,
+      "explanation": "Standard SQL DML `UPDATE table SET column = value WHERE condition;`.",
+      "optionExplanations": [
+        null,
+        null,
+        null,
+        "Invalid SQL keywords (`MODIFY`, `EDIT`, `SAVE` are not DML table update statements)."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q71",
+      "topic": "Networking",
+      "question": "Which TCP flag is used to gracefully terminate a connection?",
+      "options": ["SYN", "FIN", "RST", "ACK"],
+      "answer": 1,
+      "explanation": "Finish flag requests graceful close of connection stream.",
+      "optionExplanations": [
+        "Synchronize flag used to initiate connections (3-way handshake).",
+        null,
+        "Reset flag aborts connections immediately due to errors.",
+        "Acknowledgment flag confirming data packet receipt."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q72",
+      "topic": "Networking",
+      "question": "The default subnet mask for a Class C network is:",
+      "options": ["255.0.0.0", "255.255.0.0", "255.255.255.0", "255.255.255.255"],
+      "answer": 2,
+      "explanation": "Class C allocates 24 network bits (/24) and 8 host bits.",
+      "optionExplanations": [
+        "Class A default mask (/8).",
+        "Class B default mask (/16).",
+        null,
+        "Single host broadcast/loopback mask (/32)."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q73",
+      "topic": "Networking",
+      "question": "Which port number is officially assigned to the Simple Mail Transfer Protocol (SMTP)?",
+      "options": ["20", "25", "53", "110"],
+      "answer": 1,
+      "explanation": "Default plain text port for SMTP email routing.",
+      "optionExplanations": [
+        "FTP Data Transfer port.",
+        null,
+        "DNS service port.",
+        "POP3 incoming mail port."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q74",
+      "topic": "Networking",
+      "question": "In the OSI model, which layer provides routing and logical addressing?",
+      "options": ["Data Link layer", "Network layer", "Transport layer", "Session layer"],
+      "answer": 1,
+      "explanation": "Network layer (Layer 3) — Manages IP logical addressing and packet routing.",
+      "optionExplanations": [
+        "Layer 2, manages physical MAC addresses and frame switching.",
+        null,
+        "Layer 4, manages end-to-end ports and connection reliability (TCP/UDP).",
+        "Layer 5, manages active communication sessions."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q75",
+      "topic": "Networking",
+      "question": "A MAC address is 48 bits long. How many hexadecimal digits are required to represent it?",
+      "options": ["12", "16", "24", "48"],
+      "answer": 0,
+      "explanation": "12 digits — Each hex digit represents 4 bits. `48 bits / 4 bits = 12` hex digits (e.g. `00:1A:2B:3C:4D:5E`).",
+      "optionExplanations": [
+        null,
+        "Number of hex digits in 64-bit address.",
+        "Total bits in Organizationally Unique Identifier (OUI) half.",
+        "Total length in bits, not hex characters."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q76",
+      "topic": "Networking",
+      "question": "Which of the following IP addresses is a broadcast address for the subnet 192.168.10.0/24?",
+      "options": ["192.168.10.0", "192.168.10.255", "192.168.10.1", "192.168.9.255"],
+      "answer": 1,
+      "explanation": "Last address in a /24 subnet is reserved for broadcast messaging.",
+      "optionExplanations": [
+        "Network ID address.",
+        null,
+        "Typically assigned as router gateway IP.",
+        "Broadcast address for subnet 192.168.9.0/24."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q77",
+      "topic": "Networking",
+      "question": "The TCP/IP model's Application layer corresponds to which layers of the OSI model?",
+      "options": [
+        "Only OSI Application layer",
+        "OSI Application, Presentation, and Session layers",
+        "OSI Transport and Application layers",
+        "OSI Network and Data Link layers"
+      ],
+      "answer": 1,
+      "explanation": "OSI Layers 5, 6, and 7 (Session, Presentation, Application) are merged into the single TCP/IP Application layer.",
+      "optionExplanations": [
+        null,
+        null,
+        null,
+        "Incorrect OSI-to-TCP/IP model mappings."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q78",
+      "topic": "Networking",
+      "question": "Which well-known port is used by the Telnet protocol?",
+      "options": ["23", "21", "22", "25"],
+      "answer": 0,
+      "explanation": "Port 23 — Assigned default port for unencrypted Telnet CLI sessions.",
+      "optionExplanations": [
+        null,
+        "FTP Control command port.",
+        "Encrypted SSH terminal session port.",
+        "SMTP email service port."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q79",
+      "topic": "Networking",
+      "question": "What does the \"/16\" notation indicate in the IPv4 address 172.16.0.0/16?",
+      "options": [
+        "16 host bits are available",
+        "The subnet mask is 255.255.0.0",
+        "The network contains 16 subnets",
+        "The address is a /16-bit IPv6 address"
+      ],
+      "answer": 1,
+      "explanation": "The subnet mask is 255.255.0.0 — CIDR prefix length specifies 16 leading 1-bits in mask (255.255.0.0).",
+      "optionExplanations": [
+        "While 16 bits remain for hosts (`32 - 16 = 16`), `/16` explicitly specifies network bits.",
+        null,
+        null,
+        "Incorrect interpretations of CIDR subnet notation."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q80",
+      "topic": "Networking",
+      "question": "Which layer of the OSI model is responsible for error detection using CRC?",
+      "options": ["Physical layer", "Data Link layer", "Network layer", "Transport layer"],
+      "answer": 1,
+      "explanation": "Data Link layer (Layer 2) — Appends Cyclic Redundancy Check (CRC) to Frame Check Sequence (FCS) trailers.",
+      "optionExplanations": [
+        "Transmits raw bits over cables without frame checking.",
+        null,
+        "Uses IP header checksums, not CRC frame trailers.",
+        "Uses TCP segment checksums."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q81",
+      "topic": "Networking",
+      "question": "In Ethernet, what is the purpose of the frame check sequence (FCS)?",
+      "options": [
+        "Identify the source MAC address",
+        "Detect transmission errors",
+        "Indicate the frame's priority",
+        "Provide flow control"
+      ],
+      "answer": 1,
+      "explanation": "Detect transmission errors — Contains 4-byte CRC value to verify frame data corruption.",
+      "optionExplanations": [
+        "Identified by Ethernet Source Address header field.",
+        null,
+        "Controlled via 802.1Q VLAN tag priority flags.",
+        "Managed by TCP or 802.3x flow control pause frames."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q82",
+      "topic": "Networking",
+      "question": "Which of the following is a reserved/well-known port number?",
+      "options": ["1023", "1024", "49151", "65535"],
+      "answer": 0,
+      "explanation": "1023 — Well-known system ports range from 0 to 1023.",
+      "optionExplanations": [
+        null,
+        "Range 1024 to 49151 represents Registered User Ports.",
+        null,
+        "Dynamic/Private client ephemeral port ceiling."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q83",
+      "topic": "Networking",
+      "question": "An IPv4 address 10.0.0.0/8 belongs to which address class?",
+      "options": ["Class A", "Class B", "Class C", "Class D"],
+      "answer": 0,
+      "explanation": "Class A — First octet range 1 to 126 (10.x.x.x is private Class A space).",
+      "optionExplanations": [
+        null,
+        "First octet ranges from 128 to 191.",
+        "First octet ranges from 192 to 223.",
+        "Multicast address space ranging from 224 to 239."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q84",
+      "topic": "Networking",
+      "question": "Which protocol translates a domain name to an IP address?",
+      "options": ["DHCP", "ARP", "DNS", "FTP"],
+      "answer": 2,
+      "explanation": "DNS — Domain Name System resolves human domain names to IP addresses.",
+      "optionExplanations": [
+        "Dynamically assigns IP addresses to client hosts.",
+        "Resolves IP network addresses to local physical MAC hardware addresses.",
+        null,
+        "Protocol for transferring files between hosts."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q85",
+      "topic": "Networking",
+      "question": "Which statement about a subnet mask is TRUE?",
+      "options": [
+        "It can be larger than the IP address it masks.",
+        "It determines the number of possible subnets and hosts per subnet.",
+        "It is only used in IPv6 networks.",
+        "It is the same for every network regardless of size."
+      ],
+      "answer": 1,
+      "explanation": "Mask bit length splits IP into Network ID vs Host ID space.",
+      "optionExplanations": [
+        "Mask length is strictly identical (32 bits for IPv4).",
+        null,
+        "Subnet masks are foundational to IPv4 networks.",
+        "Subnet masks vary dynamically based on required network sizing."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q86",
+      "topic": "Networking",
+      "question": "Which TCP flag(s) are set in a packet that acknowledges receipt of data but does not contain data itself?",
+      "options": ["SYN", "FIN", "ACK", "RST"],
+      "answer": 2,
+      "explanation": "ACK — Pure Acknowledgment packet carrying ACK flag set.",
+      "optionExplanations": [
+        "Connection initiation request flag.",
+        "Graceful disconnect termination request flag.",
+        null,
+        "Emergency connection reset flag."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q87",
+      "topic": "Networking",
+      "question": "The term \"port forwarding\" is most closely associated with which device?",
+      "options": ["Switch", "Router", "Hub", "Bridge"],
+      "answer": 1,
+      "explanation": "Router — NAT routers forward external WAN port traffic to internal LAN IP ports.",
+      "optionExplanations": [
+        "Layer 2 device that forwards frames based on MAC addresses.",
+        null,
+        "Layer 1 multiport repeater with no routing capability.",
+        "Layer 2 device connecting network segments."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q88",
+      "topic": "Networking",
+      "question": "Which layer of the OSI model is responsible for end-to-end encryption and decryption (e.g., SSL/TLS)?",
+      "options": ["Presentation layer", "Session layer", "Transport layer", "Application layer"],
+      "answer": 0,
+      "explanation": "Presentation layer (Layer 6) — Handles data formatting, syntax translation, compression, and encryption/decryption.",
+      "optionExplanations": [
+        null,
+        "Establishes, maintains, and terminates application dialog sessions.",
+        "Handles segmentation, flow control, and reliable delivery (TCP/UDP).",
+        "Provides network interfaces directly for end-user software applications."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q89",
+      "topic": "Networking",
+      "question": "A device with MAC address 00-1A-2B-3C-4D-5E receives a frame addressed to FF-FF-FF-FF-FF-FF. What type of frame is this?",
+      "options": ["Unicast", "Multicast", "Broadcast", "Anycast"],
+      "answer": 2,
+      "explanation": "Broadcast — `FF-FF-FF-FF-FF-FF` is the universal Layer 2 Ethernet broadcast address targeting all hosts.",
+      "optionExplanations": [
+        "Frame addressed to one specific individual host MAC.",
+        "Frame addressed to a subscribed group (first byte LSB set to 1).",
+        null,
+        "Routing technique delivering packets to nearest destination in group."
+      ],
+      "answerSource": "pdf"
+    },
+    {
+      "id": "q90",
+      "topic": "Networking",
+      "question": "Which of the following best describes the function of the Internet layer in the TCP/IP model?",
+      "options": [
+        "Provides physical transmission of bits",
+        "Handles logical addressing and routing of packets",
+        "Manages end-to-end reliability and flow control",
+        "Offers application-specific services like email and web browsing"
+      ],
+      "answer": 1,
+      "explanation": "Corresponds to OSI Layer 3 (Network Layer), responsible for IP addressing and packet routing across networks.",
+      "optionExplanations": [
+        "Function of Network Access / Physical layer.",
+        null,
+        "Function of Transport layer (TCP).",
+        "Function of Application layer."
+      ],
+      "answerSource": "pdf"
+    }
+  ]
+}
